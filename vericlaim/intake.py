@@ -28,6 +28,7 @@ COVERAGE_ALIASES = {"dommages collision": "collision_damage", "collision": "coll
 
 
 def infer_incident_type(description: str) -> str:
+    """Guess the incident type from the description with keywords; return 'unknown' if nothing matches."""
     t = normalise(description)
     for itype, words in TYPE_KEYWORDS:
         if any(w in t for w in words):
@@ -37,6 +38,7 @@ def infer_incident_type(description: str) -> str:
 
 @dataclass
 class Attachment:
+    """One attachment of the claim: path as written, resolved path, modality (image or pdf), existence."""
     ref: str            # path as written in the claim
     path: Path          # resolved path
     modality: str       # image | pdf
@@ -45,6 +47,7 @@ class Attachment:
 
 @dataclass
 class IntakeResult:
+    """Result of the intake step: parsed claim, raw data, policy, attachments and errors."""
     claim: Optional[Claim]
     raw: dict[str, Any]
     policy: Optional[Policy]
@@ -53,10 +56,12 @@ class IntakeResult:
 
     @property
     def valid(self) -> bool:
+        """True when the claim matched the schema (policy or attachment problems are handled later)."""
         return self.claim is not None
 
 
 def load_policies(path: Path = config.POLICIES_PATH) -> dict[str, Policy]:
+    """Read a policies JSON file and return the policies indexed by policy id."""
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     return {p["policy_id"]: Policy(**p) for p in data}
 
@@ -97,6 +102,9 @@ def _inline_policy(raw: dict[str, Any]) -> Optional[Policy]:
 
 
 def run_intake(raw: dict[str, Any], base_dir: Path, policies: dict[str, Policy]) -> IntakeResult:
+    """Validate the claim, find its policy and check every attachment.
+
+    Never raises: problems are returned as invalid_input or extraction_failed errors."""
     errors: list[AgentError] = []
     try:
         claim = Claim(**_normalise(raw))
