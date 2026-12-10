@@ -33,12 +33,14 @@ NO_DAMAGE_WORDS = ["sans dommage", "intact", "intacte", "no damage", "aucun domm
 
 
 def normalise(text: str) -> str:
+    """Lower-case the text and remove accents ('Arriere' and 'arrière' become 'arriere')."""
     text = unicodedata.normalize("NFKD", text or "")
     text = "".join(c for c in text if not unicodedata.combining(c))
     return text.lower()
 
 
 def _has(text: str, word: str) -> bool:
+    """True if `word` appears in `text` as a whole word."""
     return re.search(r"(?<![a-z])" + re.escape(word) + r"(?![a-z])", text) is not None
 
 
@@ -62,12 +64,14 @@ def zones_compatible(a: dict, b: dict) -> bool:
 
 
 def zone_label(z: dict) -> str:
+    """Readable label of a zone, e.g. 'door front left'."""
     bits = [*z.get("parts", []), z.get("position") or "", z.get("side") or ""]
     label = " ".join(b for b in bits if b)
     return label or "unspecified"
 
 
 def declared_severity(text: str) -> str:
+    """Classify the declared damage as 'high', 'low' or 'medium' from its wording."""
     t = normalise(text)
     if any(w in t for w in HIGH_SEVERITY_WORDS):
         return "high"
@@ -77,5 +81,6 @@ def declared_severity(text: str) -> str:
 
 
 def slug(text: str) -> str:
+    """Turn a text (e.g. a file name) into an id fragment made of a-z, 0-9 and dashes."""
     s = re.sub(r"[^a-z0-9]+", "-", normalise(text)).strip("-")
     return s or "item"
