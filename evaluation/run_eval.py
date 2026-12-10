@@ -22,6 +22,7 @@ from vericlaim.pipeline import process_claim  # noqa: E402
 
 
 def official_set():
+    """Claims, labels, policies and folder of the 4 official synthetic cases."""
     claims = json.loads((config.SYNTHETIC_DIR / "claims.json").read_text(encoding="utf-8"))
     exp = json.loads((config.SYNTHETIC_DIR / "expected-results.json").read_text(encoding="utf-8"))
     labels = [{"claim_id": e["claim_id"], "scenario": "official", "decision": e["coverage_decision"],
@@ -32,6 +33,7 @@ def official_set():
 
 
 def generated_set(folder: Path):
+    """Claims, labels, policies and folder of a generated set."""
     claims = json.loads((folder / "claims.json").read_text(encoding="utf-8"))
     labels = json.loads((folder / "labels.json").read_text(encoding="utf-8"))
     policies = load_policies(folder / "policies.json")
@@ -39,10 +41,12 @@ def generated_set(folder: Path):
 
 
 def pct(x: float) -> float:
+    """Fraction to percentage rounded to one decimal."""
     return round(100 * x, 1)
 
 
 def evaluate(claims, labels, policies, base_dir) -> tuple[dict, list[dict]]:
+    """Run every claim and compare it with its label; return (metrics, per-claim rows)."""
     by_id = {l["claim_id"]: l for l in labels}
     rows = []
     for raw in claims:
@@ -75,6 +79,7 @@ def evaluate(claims, labels, policies, base_dir) -> tuple[dict, list[dict]]:
 
 
 def metrics(rows: list[dict]) -> dict:
+    """Compute accuracy, routing, review rates, citations, fraud, extraction, latency and errors."""
     n = len(rows)
     dec_ok = [r["exp_decision"] == r["pred_decision"] for r in rows]
     route_ok = [r["exp_route"] == r["pred_route"] for r in rows]
@@ -139,6 +144,7 @@ def metrics(rows: list[dict]) -> dict:
 
 
 def write(out: Path, m: dict, rows: list[dict]) -> None:
+    """Save metrics.json, predictions.json and errors.md in the output folder."""
     out.mkdir(parents=True, exist_ok=True)
     (out / "metrics.json").write_text(json.dumps(m, indent=2), encoding="utf-8")
     (out / "predictions.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
