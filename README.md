@@ -4,6 +4,8 @@
 
 > **Project report (PDF): [VeriClaim_Report_MandMs.pdf](VeriClaim_Report_MandMs.pdf)**
 > (also in [`docs/`](docs/VeriClaim_Report_MandMs.pdf); LaTeX source in [`docs/report/`](docs/report/report.tex))
+>
+> **Presentation: [PowerPoint](docs/presentation/VeriClaim_Presentation_MandMs.pptx) · [PDF](docs/presentation/VeriClaim_Presentation_MandMs.pdf)**
 
 VeriClaim receives an automobile insurance claim (declaration form, damage images, repair estimate),
 turns every finding into a cited piece of evidence, retrieves the applicable contract clauses,
@@ -201,7 +203,7 @@ Everything else was written by the team.
 │   └── generated/            training set (420), development set (86) and held-out test set (140)
 │
 ├── results/                  outputs of the official claims, metrics and errors
-├── docs/                     PDF report, its LaTeX source, original starter README
+├── docs/                     PDF report, presentation (PPTX and PDF), LaTeX source, starter README
 │
 ├── contracts/                (starter) official EvidenceStore JSON schema
 ├── BRIEF.md                  (starter) the subject
