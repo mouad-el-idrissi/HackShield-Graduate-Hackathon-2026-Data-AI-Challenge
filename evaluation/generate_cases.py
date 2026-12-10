@@ -50,6 +50,7 @@ THEFT = ["Vehicle stolen from the street overnight.", "Vol du vehicule devant le
 
 
 def _svg(path: Path, zone, damaged: bool, english: bool, rng: random.Random) -> None:
+    """Draw a synthetic car SVG, damaged (red area on `zone`) or intact, in French or English."""
     side, pos, part, fr, en = zone
     if damaged:
         title = "Damage photo (synthetic)" if english else "Illustration synthetique d'un dommage"
@@ -70,6 +71,7 @@ def _svg(path: Path, zone, damaged: bool, english: bool, rng: random.Random) -> 
 
 
 def _photo(path: Path, rng: random.Random, kind: str) -> None:
+    """Draw a raster photo: sharp, blurry or dark (to test the quality gate)."""
     h, w = 480, 640
     img = np.full((h, w, 3), 200, np.uint8)
     for _ in range(60):
@@ -84,6 +86,7 @@ def _photo(path: Path, rng: random.Random, kind: str) -> None:
 
 
 def _estimate_text(zone, amount: float, d: date, fmt: int, ref: str) -> str:
+    """Text of a repair estimate in one of three layouts (French ISO, English, French decimals)."""
     _, _, _, fr, en = zone
     if fmt == 0:
         return (f"DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION\nReference: {ref}\nVehicule: modele fictif\n"
@@ -98,6 +101,7 @@ def _estimate_text(zone, amount: float, d: date, fmt: int, ref: str) -> str:
 
 
 def _write_estimate(folder: Path, name: str, zone, amount, d, rng: random.Random, pdf: bool) -> str:
+    """Write the estimate as a TXT file or a real PDF; return the file name."""
     text = _estimate_text(zone, amount, d, rng.randint(0, 2), f"DEV-{rng.randint(100, 999)}")
     if pdf:
         from reportlab.lib.pagesizes import A4
@@ -116,6 +120,7 @@ def _write_estimate(folder: Path, name: str, zone, amount, d, rng: random.Random
 
 
 def _policy(pid: str, rng: random.Random, coverage=None, start=date(2026, 1, 1), end=date(2026, 12, 31)):
+    """Random policy (product, coverage, deductible) with the given period."""
     return {"policy_id": pid, "product": rng.choice(["auto-basic", "auto-standard", "auto-premium"]),
             "effective_from": start.isoformat(), "effective_to": end.isoformat(),
             "coverage": coverage or rng.choice([["collision_damage"], ["collision_damage", "theft", "glass"],
@@ -149,6 +154,7 @@ SCENARIOS = {
 
 
 def generate(out: Path, seed: int, scale: float = 1.0) -> dict:
+    """Generate the labelled set for every scenario into `out`; the same seed gives the same set."""
     rng = random.Random(seed)
     np.random.seed(seed)
     if out.exists():
