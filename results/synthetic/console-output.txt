@@ -1,0 +1,38 @@
+
+=== CLM-SYN-001 ===
+decision : covered  |  route: automatic  |  confidence: 0.9
+fraud    : score 0.0 (low)
+amount   : 1550 EUR
+citations: ev-form-incident-date, ev-form-incident-type, ev-policy-period, ev-policy-coverage, ev-pdf-repair-estimate-amount, ev-image-damage-left-side, ev-policy-deductible, C-01, C-05
+why      : Covered collision. Eligible amount = estimate 1850 EUR - deductible 300 EUR = 1550 EUR.
+time     : 6.12 ms
+
+=== CLM-SYN-002 ===
+decision : undetermined  |  route: human_review  |  confidence: 0.85
+fraud    : score 0.0 (unknown)
+citations: C-03, ev-form-attachments, ev-image-damage-front-bumper
+why      : Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.
+states   : needs_human_review
+time     : 2.77 ms
+
+=== CLM-SYN-003 ===
+decision : undetermined  |  route: fraud_review  |  confidence: 0.9
+fraud    : score 1.0 (high)
+           - The repair estimate is dated 2026-11-18, before the declared incident (2026-11-25).
+           - Declared amount (9800 EUR) and estimate (1850 EUR) differ by a factor 5.3.
+           - Major damage is declared but the estimate/images show moderate damage.
+           - High declared amount (9800 EUR).
+citations: C-04, C-01, ev-form-declared-amount, ev-form-description, ev-form-incident-date, ev-image-damage-left-side, ev-pdf-repair-estimate-amount, ev-pdf-repair-estimate-date
+why      : Sent to fraud review: The repair estimate is dated 2026-11-18, before the declared incident (2026-11-25). Declared amount (9800 EUR) and estimate (1850 EUR) differ by a factor 5.3. Major damage is declared but the estimate/images show moderate damage. High declared amount (9800 EUR). These signals are not proof of fraud.
+states   : needs_human_review
+time     : 3.51 ms
+
+=== CLM-SYN-004 ===
+decision : not_covered  |  route: automatic  |  confidence: 1.0
+fraud    : score 0.0 (low)
+amount   : 0 EUR
+citations: ev-form-incident-type, ev-policy-coverage, C-02
+why      : Not covered: 'mechanical failure' without a collision is excluded (clause C-02).
+time     : 2.7 ms
+
+Full results written to results/synthetic
