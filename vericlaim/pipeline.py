@@ -21,6 +21,7 @@ from .schemas import AgentError, DecisionRecord
 
 
 def _timed(timings: dict, name: str, fn: Callable, *args):
+    """Call fn(*args) and store its duration in milliseconds under `name`."""
     t0 = time.perf_counter()
     try:
         return fn(*args)
@@ -42,6 +43,11 @@ def _run_specialist(fn: Callable, path: Path, ref: str, agent: str, retries: int
 
 def process_claim(raw: dict[str, Any], base_dir: Path, policies: Optional[dict] = None,
                   arbiter_fn: Callable[[dict], DecisionRecord] = arbiter.decide) -> dict[str, Any]:
+    """Process one claim end to end and return decision, EvidenceStore, letter, trace and timings.
+
+    Steps: intake, form and policy agents, image and document agents in parallel,
+    clause retrieval, consistency and fraud, schema check, blind arbiter on a JSON copy,
+    citation check (reject, record, regenerate, human review) and draft letter."""
     t_start = time.perf_counter()
     timings: dict[str, float] = {}
     trace: list[str] = []
@@ -132,6 +138,7 @@ def process_claim(raw: dict[str, Any], base_dir: Path, policies: Optional[dict] 
 
 
 def process_claim_file(path: Path) -> dict[str, Any]:
+    """Load a claim JSON file and process it (attachments relative to the file)."""
     path = Path(path)
     try:
         raw = json.loads(path.read_text(encoding="utf-8"))
