@@ -6,6 +6,8 @@ from ..text_utils import declared_severity, extract_zone, zone_label
 
 
 def run(claim: Claim) -> list[Evidence]:
+    """Turn the claim form into evidence: incident date, type, description, declared amount,
+    attachments and declaration date (ids ev-form-*)."""
     inc = claim.incident
     zone = extract_zone(f"{inc.description} {inc.location or ''}")
     severity = declared_severity(inc.description)
