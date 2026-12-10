@@ -27,11 +27,13 @@ TEST_DIR = ROOT / "data" / "generated" / "test"
 
 @st.cache_data
 def official_claims():
+    """The 4 official synthetic claims (cached)."""
     return json.loads((config.SYNTHETIC_DIR / "claims.json").read_text(encoding="utf-8"))
 
 
 @st.cache_data
 def generated_claims():
+    """Claims and labels of the held-out test set (cached); empty if not generated."""
     if not (TEST_DIR / "claims.json").exists():
         return [], []
     return (json.loads((TEST_DIR / "claims.json").read_text(encoding="utf-8")),
@@ -72,6 +74,7 @@ def apply_perturbation(raw: dict, base: Path, kind: str) -> tuple[dict, Path]:
 
 
 def show_result(res: dict) -> None:
+    """Display decision, reasoning, citations, fraud signals, EvidenceStore, trace and letter."""
     d = res["decision"]
     colour = {"automatic": "green", "human_review": "orange", "fraud_review": "red"}[d["route"]]
     c1, c2, c3, c4 = st.columns(4)
@@ -181,6 +184,7 @@ ACTIONS = {"approve": "Approved (claim accepted)", "decline": "Declined (claim r
 
 
 def load_reviews() -> dict:
+    """Reviewer decisions saved on disk (empty if none)."""
     try:
         return json.loads(REVIEW_FILE.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
@@ -188,6 +192,7 @@ def load_reviews() -> dict:
 
 
 def save_review(d: dict, action: str, note: str) -> None:
+    """Save a reviewer decision (action, note, system route and reason) for a claim."""
     from datetime import datetime
     reviews = load_reviews()
     reviews[d["claim_id"]] = {"claim_id": d["claim_id"], "reviewer_action": ACTIONS[action],
