@@ -62,9 +62,9 @@
   },
   "latency_ms": {
     "mean": 4.47,
-    "p50": 3.27,
-    "p95": 6.81,
-    "max": 81.58
+    "p50": 3.42,
+    "p95": 6.29,
+    "max": 85.1
   },
   "agent_error_counts": {
     "document_agent": 6,
@@ -99,5 +99,29 @@
     "invalid_input": "4/4",
     "unknown_policy": "3/3"
   },
-  "estimated_cost_eur_per_claim": 0.0
+  "estimated_cost_eur_per_claim": 0.0,
+  "fraud_rules_vs_ml": {
+    "claims_scored": 136,
+    "rules": {
+      "auc": 0.869,
+      "tp": 21,
+      "fp": 0,
+      "fn": 6,
+      "tn": 109,
+      "precision_pct": 100.0,
+      "recall_pct": 77.8,
+      "f1_pct": 87.5
+    },
+    "ml_logistic_regression": {
+      "auc": 0.922,
+      "tp": 21,
+      "fp": 0,
+      "fn": 6,
+      "tn": 109,
+      "precision_pct": 100.0,
+      "recall_pct": 77.8,
+      "f1_pct": 87.5
+    },
+    "note": "threshold 0.5 for both; the ML model is advisory and does not change routing"
+  }
 }

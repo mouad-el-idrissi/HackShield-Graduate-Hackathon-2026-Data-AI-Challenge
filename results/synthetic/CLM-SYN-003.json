@@ -52,6 +52,24 @@
           "ev-pdf-repair-estimate-date"
         ]
       }
+    ],
+    "ml_fraud_probability": 1.0,
+    "ml_top_factors": [
+      {
+        "factor": "estimate dated before the incident",
+        "effect": "raises",
+        "weight": 4.5
+      },
+      {
+        "factor": "size of the amount gap",
+        "effect": "raises",
+        "weight": 4.49
+      },
+      {
+        "factor": "declared severity higher than observed",
+        "effect": "lowers",
+        "weight": -2.98
+      }
     ]
   },
   "evidence_store": {
@@ -344,7 +362,29 @@
             "ev-form-declared-amount"
           ]
         }
-      ]
+      ],
+      "ml_model": {
+        "probability": 1.0,
+        "top_factors": [
+          {
+            "factor": "estimate dated before the incident",
+            "effect": "raises",
+            "weight": 4.5
+          },
+          {
+            "factor": "size of the amount gap",
+            "effect": "raises",
+            "weight": 4.49
+          },
+          {
+            "factor": "declared severity higher than observed",
+            "effect": "lowers",
+            "weight": -2.98
+          }
+        ],
+        "model": "fraud_logreg_v1",
+        "role": "advisory: the decision is taken by the deterministic rules"
+      }
     },
     "consistency": {
       "status": "inconsistent",
@@ -367,17 +407,19 @@
     "image_agent: ../sample-claim/damage-left-side.svg -> 1 evidence(s), errors=[]",
     "document_agent: ../sample-claim/repair-estimate.txt -> 4 evidence(s), errors=[]",
     "fraud: score=1.0 consistency=inconsistent",
+    "ml_fraud: probability=1.0 (advisory)",
     "evidence_store: 18 evidences, schema_errors=0",
     "arbiter: decision=undetermined route=fraud_review"
   ],
   "timings_ms": {
-    "intake": 0.11,
-    "form_agent": 0.15,
-    "specialists_parallel": 1.55,
-    "contract_rag": 0.29,
-    "consistency_fraud": 0.12,
-    "arbiter": 0.17,
-    "letter": 0.02,
-    "total": 3.51
+    "intake": 0.1,
+    "form_agent": 0.1,
+    "specialists_parallel": 1.36,
+    "contract_rag": 0.28,
+    "consistency_fraud": 0.08,
+    "ml_fraud": 0.02,
+    "arbiter": 0.09,
+    "letter": 0.01,
+    "total": 3.15
   }
 }

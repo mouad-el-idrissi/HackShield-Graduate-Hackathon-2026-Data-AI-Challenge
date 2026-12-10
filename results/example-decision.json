@@ -47,5 +47,23 @@
         "C-05"
       ]
     }
+  ],
+  "ml_fraud_probability": 0.16,
+  "ml_top_factors": [
+    {
+      "factor": "size of the amount gap",
+      "effect": "lowers",
+      "weight": -0.57
+    },
+    {
+      "factor": "estimate dated before the incident",
+      "effect": "lowers",
+      "weight": -0.28
+    },
+    {
+      "factor": "recent policy",
+      "effect": "raises",
+      "weight": 0.23
+    }
   ]
 }

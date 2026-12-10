@@ -48,6 +48,24 @@
           "C-05"
         ]
       }
+    ],
+    "ml_fraud_probability": 0.16,
+    "ml_top_factors": [
+      {
+        "factor": "size of the amount gap",
+        "effect": "lowers",
+        "weight": -0.57
+      },
+      {
+        "factor": "estimate dated before the incident",
+        "effect": "lowers",
+        "weight": -0.28
+      },
+      {
+        "factor": "recent policy",
+        "effect": "raises",
+        "weight": 0.23
+      }
     ]
   },
   "evidence_store": {
@@ -300,7 +318,29 @@
     "fraud": {
       "score": 0,
       "signals": [],
-      "signal_details": []
+      "signal_details": [],
+      "ml_model": {
+        "probability": 0.16,
+        "top_factors": [
+          {
+            "factor": "size of the amount gap",
+            "effect": "lowers",
+            "weight": -0.57
+          },
+          {
+            "factor": "estimate dated before the incident",
+            "effect": "lowers",
+            "weight": -0.28
+          },
+          {
+            "factor": "recent policy",
+            "effect": "raises",
+            "weight": 0.23
+          }
+        ],
+        "model": "fraud_logreg_v1",
+        "role": "advisory: the decision is taken by the deterministic rules"
+      }
     },
     "consistency": {
       "status": "consistent",
@@ -319,17 +359,19 @@
     "image_agent: ../sample-claim/damage-left-side.svg -> 1 evidence(s), errors=[]",
     "document_agent: ../sample-claim/repair-estimate.txt -> 4 evidence(s), errors=[]",
     "fraud: score=0 consistency=consistent",
+    "ml_fraud: probability=0.16 (advisory)",
     "evidence_store: 18 evidences, schema_errors=0",
     "arbiter: decision=covered route=automatic"
   ],
   "timings_ms": {
-    "intake": 0.09,
-    "form_agent": 1.36,
-    "specialists_parallel": 1.62,
-    "contract_rag": 0.9,
+    "intake": 0.1,
+    "form_agent": 1.65,
+    "specialists_parallel": 2.89,
+    "contract_rag": 0.8,
     "consistency_fraud": 0.04,
-    "arbiter": 0.13,
+    "ml_fraud": 0.11,
+    "arbiter": 0.11,
     "letter": 0.02,
-    "total": 6.12
+    "total": 7.07
   }
 }

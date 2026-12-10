@@ -37,6 +37,24 @@
           "ev-image-damage-front-bumper"
         ]
       }
+    ],
+    "ml_fraud_probability": 0.192,
+    "ml_top_factors": [
+      {
+        "factor": "size of the amount gap",
+        "effect": "lowers",
+        "weight": -0.57
+      },
+      {
+        "factor": "estimate dated before the incident",
+        "effect": "lowers",
+        "weight": -0.28
+      },
+      {
+        "factor": "recent policy",
+        "effect": "raises",
+        "weight": 0.23
+      }
     ]
   },
   "evidence_store": {
@@ -239,7 +257,29 @@
     "fraud": {
       "score": 0,
       "signals": [],
-      "signal_details": []
+      "signal_details": [],
+      "ml_model": {
+        "probability": 0.192,
+        "top_factors": [
+          {
+            "factor": "size of the amount gap",
+            "effect": "lowers",
+            "weight": -0.57
+          },
+          {
+            "factor": "estimate dated before the incident",
+            "effect": "lowers",
+            "weight": -0.28
+          },
+          {
+            "factor": "recent policy",
+            "effect": "raises",
+            "weight": 0.23
+          }
+        ],
+        "model": "fraud_logreg_v1",
+        "role": "advisory: the decision is taken by the deterministic rules"
+      }
     },
     "consistency": {
       "status": "ambiguous",
@@ -259,17 +299,19 @@
     "intake: valid=True, attachments=1, errors=[]",
     "image_agent: ../sample-claim/damage-front-bumper.svg -> 1 evidence(s), errors=[]",
     "fraud: score=0 consistency=ambiguous",
+    "ml_fraud: probability=0.192 (advisory)",
     "evidence_store: 14 evidences, schema_errors=0",
     "arbiter: decision=undetermined route=human_review"
   ],
   "timings_ms": {
     "intake": 0.08,
     "form_agent": 0.12,
-    "specialists_parallel": 0.97,
-    "contract_rag": 0.51,
+    "specialists_parallel": 1.05,
+    "contract_rag": 0.35,
     "consistency_fraud": 0.02,
-    "arbiter": 0.08,
+    "ml_fraud": 0.02,
+    "arbiter": 0.09,
     "letter": 0.02,
-    "total": 2.77
+    "total": 2.71
   }
 }

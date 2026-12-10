@@ -31,23 +31,25 @@
   "exp_amount": 1550.0,
   "pred_amount": 1550.0,
   "error_states": [],
-  "latency_ms": 6.54,
+  "latency_ms": 8.16,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 1.65,
-   "specialists_parallel": 2.22,
-   "contract_rag": 0.81,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.38,
-   "letter": 0.02,
-   "total": 6.54
+   "intake": 0.17,
+   "form_agent": 1.62,
+   "specialists_parallel": 2.61,
+   "contract_rag": 1.13,
+   "consistency_fraud": 0.05,
+   "ml_fraud": 0.16,
+   "arbiter": 0.6,
+   "letter": 0.03,
+   "total": 8.16
   },
   "explanation": "Covered collision. Eligible amount = estimate 1850 EUR - deductible 300 EUR = 1550 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": 1850.0,
-  "attachment_format": null
+  "attachment_format": null,
+  "ml_probability": 0.16
  },
  {
   "claim_id": "CLM-SYN-002",
@@ -76,23 +78,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.27,
+  "latency_ms": 3.05,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.1,
-   "specialists_parallel": 0.85,
-   "contract_rag": 0.28,
+   "intake": 0.14,
+   "form_agent": 0.15,
+   "specialists_parallel": 0.83,
+   "contract_rag": 0.44,
    "consistency_fraud": 0.02,
-   "arbiter": 0.08,
-   "letter": 0.02,
-   "total": 2.27
+   "ml_fraud": 0.02,
+   "arbiter": 0.13,
+   "letter": 0.08,
+   "total": 3.05
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": null
+  "attachment_format": null,
+  "ml_probability": 0.192
  },
  {
   "claim_id": "CLM-SYN-003",
@@ -127,23 +131,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.43,
+  "latency_ms": 4.13,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.44,
-   "contract_rag": 0.38,
+   "intake": 0.15,
+   "form_agent": 0.15,
+   "specialists_parallel": 1.91,
+   "contract_rag": 0.32,
    "consistency_fraud": 0.06,
-   "arbiter": 0.12,
+   "ml_fraud": 0.02,
+   "arbiter": 0.14,
    "letter": 0.02,
-   "total": 3.43
+   "total": 4.13
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-11-18, before the declared incident (2026-11-25). Declared amount (9800 EUR) and estimate (1850 EUR) differ by a factor 5.3. Major damage is declared but the estimate/images show moderate damage. High declared amount (9800 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": 1850.0,
-  "attachment_format": null
+  "attachment_format": null,
+  "ml_probability": 1.0
  },
  {
   "claim_id": "CLM-SYN-004",
@@ -170,22 +176,24 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.43,
+  "latency_ms": 2.9,
   "timings": {
    "intake": 0.1,
-   "form_agent": 0.12,
-   "specialists_parallel": 0.63,
-   "contract_rag": 0.41,
-   "consistency_fraud": 0.02,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.87,
+   "contract_rag": 0.5,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
-   "letter": 0.02,
-   "total": 2.43
+   "letter": 0.03,
+   "total": 2.9
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": 1850.0,
-  "attachment_format": null
+  "attachment_format": null,
+  "ml_probability": 0.18
  }
 ]

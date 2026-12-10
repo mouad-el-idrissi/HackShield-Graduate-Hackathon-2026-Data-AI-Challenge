@@ -31,23 +31,25 @@
   "exp_amount": 4450.0,
   "pred_amount": 4450.0,
   "error_states": [],
-  "latency_ms": 5.89,
+  "latency_ms": 6.06,
   "timings": {
    "intake": 0.15,
-   "form_agent": 1.39,
-   "specialists_parallel": 2.07,
-   "contract_rag": 0.75,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.15,
+   "form_agent": 1.52,
+   "specialists_parallel": 1.91,
+   "contract_rag": 0.86,
+   "consistency_fraud": 0.05,
+   "ml_fraud": 0.11,
+   "arbiter": 0.12,
    "letter": 0.02,
-   "total": 5.89
+   "total": 6.06
   },
   "explanation": "Covered collision. Eligible amount = estimate 4450 EUR - deductible 0 EUR = 4450 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4450.0,
   "estimate_amount_pred": 4450.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.343
  },
  {
   "claim_id": "CLM-GEN-026-002",
@@ -81,23 +83,25 @@
   "exp_amount": 3150.0,
   "pred_amount": 3150.0,
   "error_states": [],
-  "latency_ms": 3.36,
+  "latency_ms": 3.18,
   "timings": {
-   "intake": 0.13,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.6,
-   "contract_rag": 0.33,
+   "intake": 0.16,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.59,
+   "contract_rag": 0.28,
    "consistency_fraud": 0.03,
-   "arbiter": 0.15,
+   "ml_fraud": 0.01,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 3.36
+   "total": 3.18
   },
   "explanation": "Covered collision. Eligible amount = estimate 3650 EUR - deductible 500 EUR = 3150 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3650.0,
   "estimate_amount_pred": 3650.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.2
  },
  {
   "claim_id": "CLM-GEN-026-003",
@@ -131,23 +135,25 @@
   "exp_amount": 2100.0,
   "pred_amount": 2100.0,
   "error_states": [],
-  "latency_ms": 2.67,
+  "latency_ms": 2.61,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.01,
-   "contract_rag": 0.32,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.1,
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.21,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.11,
    "letter": 0.01,
-   "total": 2.67
+   "total": 2.61
   },
   "explanation": "Covered collision. Eligible amount = estimate 2850 EUR - deductible 750 EUR = 2100 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2850.0,
   "estimate_amount_pred": 2850.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.237
  },
  {
   "claim_id": "CLM-GEN-026-004",
@@ -181,23 +187,25 @@
   "exp_amount": 3200.0,
   "pred_amount": 3200.0,
   "error_states": [],
-  "latency_ms": 2.53,
+  "latency_ms": 2.86,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.11,
-   "specialists_parallel": 0.96,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.05,
-   "arbiter": 0.08,
+   "intake": 0.09,
+   "form_agent": 0.15,
+   "specialists_parallel": 1.17,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 2.53
+   "total": 2.86
   },
   "explanation": "Covered collision. Eligible amount = estimate 3700 EUR - deductible 500 EUR = 3200 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3700.0,
   "estimate_amount_pred": 3700.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.294
  },
  {
   "claim_id": "CLM-GEN-026-005",
@@ -231,23 +239,25 @@
   "exp_amount": 3450.0,
   "pred_amount": 3450.0,
   "error_states": [],
-  "latency_ms": 2.53,
+  "latency_ms": 2.83,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.09,
-   "specialists_parallel": 0.82,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.12,
-   "letter": 0.02,
-   "total": 2.53
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 1.2,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.83
   },
   "explanation": "Covered collision. Eligible amount = estimate 3950 EUR - deductible 500 EUR = 3450 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3950.0,
   "estimate_amount_pred": 3950.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.263
  },
  {
   "claim_id": "CLM-GEN-026-006",
@@ -281,23 +291,25 @@
   "exp_amount": 3450.0,
   "pred_amount": 3450.0,
   "error_states": [],
-  "latency_ms": 3.04,
+  "latency_ms": 2.96,
   "timings": {
-   "intake": 0.13,
-   "form_agent": 0.18,
-   "specialists_parallel": 1.32,
-   "contract_rag": 0.32,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "intake": 0.11,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.34,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.04
+   "total": 2.96
   },
   "explanation": "Covered collision. Eligible amount = estimate 3450 EUR - deductible 0 EUR = 3450 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3450.0,
   "estimate_amount_pred": 3450.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.225
  },
  {
   "claim_id": "CLM-GEN-026-007",
@@ -331,23 +343,25 @@
   "exp_amount": 3250.0,
   "pred_amount": 3250.0,
   "error_states": [],
-  "latency_ms": 2.85,
+  "latency_ms": 2.86,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.22,
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 1.18,
    "contract_rag": 0.27,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.08,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 2.85
+   "total": 2.86
   },
   "explanation": "Covered collision. Eligible amount = estimate 3750 EUR - deductible 500 EUR = 3250 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3750.0,
   "estimate_amount_pred": 3750.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.249
  },
  {
   "claim_id": "CLM-GEN-026-008",
@@ -381,23 +395,25 @@
   "exp_amount": 5800.0,
   "pred_amount": 5800.0,
   "error_states": [],
-  "latency_ms": 2.95,
+  "latency_ms": 2.88,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.13,
-   "specialists_parallel": 1.17,
-   "contract_rag": 0.26,
+   "intake": 0.12,
+   "form_agent": 0.2,
+   "specialists_parallel": 1.16,
+   "contract_rag": 0.27,
    "consistency_fraud": 0.02,
-   "arbiter": 0.28,
+   "ml_fraud": 0.01,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 2.95
+   "total": 2.88
   },
   "explanation": "Covered collision. Eligible amount = estimate 5800 EUR - deductible 0 EUR = 5800 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5800.0,
   "estimate_amount_pred": 5800.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.282
  },
  {
   "claim_id": "CLM-GEN-026-009",
@@ -431,23 +447,25 @@
   "exp_amount": 2850.0,
   "pred_amount": 2850.0,
   "error_states": [],
-  "latency_ms": 2.9,
+  "latency_ms": 2.86,
   "timings": {
-   "intake": 0.16,
-   "form_agent": 0.1,
+   "intake": 0.11,
+   "form_agent": 0.13,
    "specialists_parallel": 1.21,
-   "contract_rag": 0.31,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.08,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 2.9
+   "total": 2.86
   },
   "explanation": "Covered collision. Eligible amount = estimate 3600 EUR - deductible 750 EUR = 2850 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3600.0,
   "estimate_amount_pred": 3600.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.27
  },
  {
   "claim_id": "CLM-GEN-026-010",
@@ -481,23 +499,25 @@
   "exp_amount": 1100.0,
   "pred_amount": 1100.0,
   "error_states": [],
-  "latency_ms": 3.23,
+  "latency_ms": 3.27,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.54,
-   "contract_rag": 0.3,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.12,
-   "letter": 0.01,
-   "total": 3.23
+   "intake": 0.14,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.5,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.1,
+   "letter": 0.04,
+   "total": 3.27
   },
   "explanation": "Covered collision. Eligible amount = estimate 1400 EUR - deductible 300 EUR = 1100 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1400.0,
   "estimate_amount_pred": 1400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.195
  },
  {
   "claim_id": "CLM-GEN-026-011",
@@ -531,23 +551,25 @@
   "exp_amount": 3100.0,
   "pred_amount": 3100.0,
   "error_states": [],
-  "latency_ms": 2.59,
+  "latency_ms": 3.16,
   "timings": {
-   "intake": 0.1,
+   "intake": 0.11,
    "form_agent": 0.1,
-   "specialists_parallel": 0.98,
-   "contract_rag": 0.28,
+   "specialists_parallel": 1.24,
+   "contract_rag": 0.36,
    "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.01,
-   "total": 2.59
+   "ml_fraud": 0.02,
+   "arbiter": 0.34,
+   "letter": 0.02,
+   "total": 3.16
   },
   "explanation": "Covered collision. Eligible amount = estimate 3400 EUR - deductible 300 EUR = 3100 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3400.0,
   "estimate_amount_pred": 3400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.189
  },
  {
   "claim_id": "CLM-GEN-026-012",
@@ -581,23 +603,25 @@
   "exp_amount": 850.0,
   "pred_amount": 850.0,
   "error_states": [],
-  "latency_ms": 2.89,
+  "latency_ms": 3.09,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.36,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.07,
+   "intake": 0.12,
+   "form_agent": 0.2,
+   "specialists_parallel": 1.31,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
    "letter": 0.01,
-   "total": 2.89
+   "total": 3.09
   },
   "explanation": "Covered collision. Eligible amount = estimate 850 EUR - deductible 0 EUR = 850 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 850.0,
   "estimate_amount_pred": 850.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.227
  },
  {
   "claim_id": "CLM-GEN-026-013",
@@ -631,23 +655,25 @@
   "exp_amount": 5500.0,
   "pred_amount": 5500.0,
   "error_states": [],
-  "latency_ms": 3.01,
+  "latency_ms": 3.05,
   "timings": {
-   "intake": 0.16,
+   "intake": 0.14,
    "form_agent": 0.1,
-   "specialists_parallel": 1.6,
+   "specialists_parallel": 1.38,
    "contract_rag": 0.28,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.07,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 3.01
+   "total": 3.05
   },
   "explanation": "Covered collision. Eligible amount = estimate 6000 EUR - deductible 500 EUR = 5500 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 6000.0,
   "estimate_amount_pred": 6000.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.252
  },
  {
   "claim_id": "CLM-GEN-026-014",
@@ -681,23 +707,25 @@
   "exp_amount": 5150.0,
   "pred_amount": 5150.0,
   "error_states": [],
-  "latency_ms": 2.52,
+  "latency_ms": 3.12,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.08,
-   "specialists_parallel": 0.96,
-   "contract_rag": 0.29,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.31,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 2.52
+   "total": 3.12
   },
   "explanation": "Covered collision. Eligible amount = estimate 5900 EUR - deductible 750 EUR = 5150 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5900.0,
   "estimate_amount_pred": 5900.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.234
  },
  {
   "claim_id": "CLM-GEN-026-015",
@@ -731,23 +759,25 @@
   "exp_amount": 1550.0,
   "pred_amount": 1550.0,
   "error_states": [],
-  "latency_ms": 3.32,
+  "latency_ms": 3.53,
   "timings": {
-   "intake": 0.14,
+   "intake": 0.16,
    "form_agent": 0.1,
-   "specialists_parallel": 1.57,
-   "contract_rag": 0.28,
-   "consistency_fraud": 0.03,
+   "specialists_parallel": 1.83,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.32
+   "total": 3.53
   },
   "explanation": "Covered collision. Eligible amount = estimate 1850 EUR - deductible 300 EUR = 1550 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1850.0,
   "estimate_amount_pred": 1850.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.238
  },
  {
   "claim_id": "CLM-GEN-026-016",
@@ -781,23 +811,25 @@
   "exp_amount": 2400.0,
   "pred_amount": 2400.0,
   "error_states": [],
-  "latency_ms": 81.58,
+  "latency_ms": 85.1,
   "timings": {
    "intake": 0.14,
    "form_agent": 0.09,
-   "specialists_parallel": 79.64,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.05,
-   "arbiter": 0.13,
+   "specialists_parallel": 82.93,
+   "contract_rag": 0.6,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.12,
    "letter": 0.02,
-   "total": 81.58
+   "total": 85.1
   },
   "explanation": "Covered collision. Eligible amount = estimate 2550 EUR - deductible 150 EUR = 2400 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2550.0,
   "estimate_amount_pred": 2550.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.248
  },
  {
   "claim_id": "CLM-GEN-026-017",
@@ -831,23 +863,25 @@
   "exp_amount": 4050.0,
   "pred_amount": 4050.0,
   "error_states": [],
-  "latency_ms": 7.89,
+  "latency_ms": 4.84,
   "timings": {
-   "intake": 0.2,
-   "form_agent": 0.12,
-   "specialists_parallel": 3.22,
-   "contract_rag": 0.41,
+   "intake": 0.44,
+   "form_agent": 0.14,
+   "specialists_parallel": 2.98,
+   "contract_rag": 0.26,
    "consistency_fraud": 0.03,
-   "arbiter": 0.12,
-   "letter": 0.02,
-   "total": 7.89
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 4.84
   },
   "explanation": "Covered collision. Eligible amount = estimate 4050 EUR - deductible 0 EUR = 4050 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4050.0,
   "estimate_amount_pred": 4050.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.235
  },
  {
   "claim_id": "CLM-GEN-026-018",
@@ -881,23 +915,25 @@
   "exp_amount": 2400.0,
   "pred_amount": 2400.0,
   "error_states": [],
-  "latency_ms": 3.42,
+  "latency_ms": 2.86,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.11,
-   "specialists_parallel": 1.59,
-   "contract_rag": 0.4,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.02,
-   "total": 3.42
+   "intake": 0.1,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.38,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.86
   },
   "explanation": "Covered collision. Eligible amount = estimate 2700 EUR - deductible 300 EUR = 2400 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2700.0,
   "estimate_amount_pred": 2700.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.259
  },
  {
   "claim_id": "CLM-GEN-026-019",
@@ -931,23 +967,25 @@
   "exp_amount": 750.0,
   "pred_amount": 750.0,
   "error_states": [],
-  "latency_ms": 2.89,
+  "latency_ms": 2.62,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.31,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.3,
+   "contract_rag": 0.21,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.89
+   "total": 2.62
   },
   "explanation": "Covered collision. Eligible amount = estimate 1500 EUR - deductible 750 EUR = 750 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1500.0,
   "estimate_amount_pred": 1500.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.178
  },
  {
   "claim_id": "CLM-GEN-026-020",
@@ -981,23 +1019,25 @@
   "exp_amount": 5250.0,
   "pred_amount": 5250.0,
   "error_states": [],
-  "latency_ms": 2.86,
+  "latency_ms": 3.42,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.16,
-   "contract_rag": 0.38,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.1,
+   "intake": 0.09,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.1,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.05,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.86
+   "total": 3.42
   },
   "explanation": "Covered collision. Eligible amount = estimate 5400 EUR - deductible 150 EUR = 5250 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5400.0,
   "estimate_amount_pred": 5400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.235
  },
  {
   "claim_id": "CLM-GEN-026-021",
@@ -1031,23 +1071,25 @@
   "exp_amount": 4000.0,
   "pred_amount": 4000.0,
   "error_states": [],
-  "latency_ms": 4.79,
+  "latency_ms": 3.94,
   "timings": {
    "intake": 0.12,
-   "form_agent": 0.14,
-   "specialists_parallel": 2.65,
-   "contract_rag": 0.41,
+   "form_agent": 0.07,
+   "specialists_parallel": 2.27,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.03,
-   "arbiter": 0.17,
-   "letter": 0.02,
-   "total": 4.79
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 3.94
   },
   "explanation": "Covered collision. Eligible amount = estimate 4500 EUR - deductible 500 EUR = 4000 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4500.0,
   "estimate_amount_pred": 4500.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.301
  },
  {
   "claim_id": "CLM-GEN-026-022",
@@ -1081,23 +1123,25 @@
   "exp_amount": 6000.0,
   "pred_amount": 6000.0,
   "error_states": [],
-  "latency_ms": 3.27,
+  "latency_ms": 2.59,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.14,
-   "specialists_parallel": 1.22,
-   "contract_rag": 0.41,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.14,
-   "letter": 0.02,
-   "total": 3.27
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.01,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.59
   },
   "explanation": "Covered collision. Eligible amount = estimate 6000 EUR - deductible 0 EUR = 6000 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 6000.0,
   "estimate_amount_pred": 6000.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.382
  },
  {
   "claim_id": "CLM-GEN-026-023",
@@ -1131,23 +1175,25 @@
   "exp_amount": 4100.0,
   "pred_amount": 4100.0,
   "error_states": [],
-  "latency_ms": 3.27,
+  "latency_ms": 2.84,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.21,
-   "specialists_parallel": 1.42,
-   "contract_rag": 0.31,
+   "intake": 0.11,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.2,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.03,
-   "arbiter": 0.11,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.27
+   "total": 2.84
   },
   "explanation": "Covered collision. Eligible amount = estimate 4850 EUR - deductible 750 EUR = 4100 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4850.0,
   "estimate_amount_pred": 4850.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.217
  },
  {
   "claim_id": "CLM-GEN-026-024",
@@ -1181,23 +1227,25 @@
   "exp_amount": 1000.0,
   "pred_amount": 1000.0,
   "error_states": [],
-  "latency_ms": 3.32,
+  "latency_ms": 3.92,
   "timings": {
-   "intake": 0.11,
+   "intake": 0.12,
    "form_agent": 0.1,
-   "specialists_parallel": 1.67,
-   "contract_rag": 0.29,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.1,
+   "specialists_parallel": 1.74,
+   "contract_rag": 0.47,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.13,
    "letter": 0.02,
-   "total": 3.32
+   "total": 3.92
   },
   "explanation": "Covered collision. Eligible amount = estimate 1300 EUR - deductible 300 EUR = 1000 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1300.0,
   "estimate_amount_pred": 1300.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.295
  },
  {
   "claim_id": "CLM-GEN-026-025",
@@ -1231,23 +1279,25 @@
   "exp_amount": 1300.0,
   "pred_amount": 1300.0,
   "error_states": [],
-  "latency_ms": 5.8,
+  "latency_ms": 3.91,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.13,
-   "specialists_parallel": 3.49,
-   "contract_rag": 0.41,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.14,
-   "letter": 0.03,
-   "total": 5.8
+   "intake": 0.24,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.42,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.91
   },
   "explanation": "Covered collision. Eligible amount = estimate 1450 EUR - deductible 150 EUR = 1300 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1450.0,
   "estimate_amount_pred": 1450.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.182
  },
  {
   "claim_id": "CLM-GEN-026-026",
@@ -1281,23 +1331,25 @@
   "exp_amount": 5800.0,
   "pred_amount": 5800.0,
   "error_states": [],
-  "latency_ms": 4.77,
+  "latency_ms": 3.58,
   "timings": {
-   "intake": 0.19,
-   "form_agent": 0.15,
-   "specialists_parallel": 2.27,
-   "contract_rag": 0.51,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.14,
-   "letter": 0.02,
-   "total": 4.77
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.23,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.58
   },
   "explanation": "Covered collision. Eligible amount = estimate 5950 EUR - deductible 150 EUR = 5800 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5950.0,
   "estimate_amount_pred": 5950.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.391
  },
  {
   "claim_id": "CLM-GEN-026-027",
@@ -1331,23 +1383,25 @@
   "exp_amount": 2400.0,
   "pred_amount": 2400.0,
   "error_states": [],
-  "latency_ms": 6.66,
+  "latency_ms": 6.01,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.15,
-   "specialists_parallel": 4.21,
-   "contract_rag": 0.43,
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 4.27,
+   "contract_rag": 0.31,
    "consistency_fraud": 0.03,
-   "arbiter": 0.17,
-   "letter": 0.02,
-   "total": 6.66
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 6.01
   },
   "explanation": "Covered collision. Eligible amount = estimate 2400 EUR - deductible 0 EUR = 2400 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2400.0,
   "estimate_amount_pred": 2400.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.245
  },
  {
   "claim_id": "CLM-GEN-026-028",
@@ -1381,23 +1435,25 @@
   "exp_amount": 3300.0,
   "pred_amount": 3300.0,
   "error_states": [],
-  "latency_ms": 5.34,
+  "latency_ms": 5.04,
   "timings": {
-   "intake": 0.16,
-   "form_agent": 0.16,
-   "specialists_parallel": 3.05,
-   "contract_rag": 0.46,
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.9,
+   "contract_rag": 0.35,
    "consistency_fraud": 0.03,
-   "arbiter": 0.14,
+   "ml_fraud": 0.01,
+   "arbiter": 0.52,
    "letter": 0.02,
-   "total": 5.34
+   "total": 5.04
   },
   "explanation": "Covered collision. Eligible amount = estimate 3800 EUR - deductible 500 EUR = 3300 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3800.0,
   "estimate_amount_pred": 3800.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.344
  },
  {
   "claim_id": "CLM-GEN-026-029",
@@ -1431,23 +1487,25 @@
   "exp_amount": 3900.0,
   "pred_amount": 3900.0,
   "error_states": [],
-  "latency_ms": 3.44,
+  "latency_ms": 3.78,
   "timings": {
-   "intake": 0.21,
-   "form_agent": 0.15,
-   "specialists_parallel": 1.68,
-   "contract_rag": 0.3,
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.86,
+   "contract_rag": 0.38,
    "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.44
+   "total": 3.78
   },
   "explanation": "Covered collision. Eligible amount = estimate 4050 EUR - deductible 150 EUR = 3900 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4050.0,
   "estimate_amount_pred": 4050.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.256
  },
  {
   "claim_id": "CLM-GEN-026-030",
@@ -1481,23 +1539,25 @@
   "exp_amount": 4450.0,
   "pred_amount": 4450.0,
   "error_states": [],
-  "latency_ms": 6.54,
+  "latency_ms": 6.81,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.1,
-   "specialists_parallel": 3.48,
-   "contract_rag": 0.43,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.13,
-   "letter": 0.02,
-   "total": 6.54
+   "intake": 0.17,
+   "form_agent": 0.13,
+   "specialists_parallel": 4.81,
+   "contract_rag": 0.39,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 6.81
   },
   "explanation": "Covered collision. Eligible amount = estimate 5200 EUR - deductible 750 EUR = 4450 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5200.0,
   "estimate_amount_pred": 5200.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.289
  },
  {
   "claim_id": "CLM-GEN-026-031",
@@ -1526,23 +1586,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 18.82,
+  "latency_ms": 2.56,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.16,
-   "specialists_parallel": 17.15,
-   "contract_rag": 0.42,
+   "intake": 0.1,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.92,
+   "contract_rag": 0.34,
    "consistency_fraud": 0.02,
-   "arbiter": 0.07,
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
    "letter": 0.01,
-   "total": 18.82
+   "total": 2.56
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.192
  },
  {
   "claim_id": "CLM-GEN-026-032",
@@ -1572,23 +1634,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.28,
+  "latency_ms": 2.67,
   "timings": {
    "intake": 0.12,
    "form_agent": 0.1,
-   "specialists_parallel": 1.44,
-   "contract_rag": 0.44,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.1,
-   "letter": 0.02,
-   "total": 3.28
+   "specialists_parallel": 1.22,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.67
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.227
  },
  {
   "claim_id": "CLM-GEN-026-033",
@@ -1617,23 +1681,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.43,
+  "latency_ms": 2.19,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.12,
-   "specialists_parallel": 0.77,
-   "contract_rag": 0.39,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.08,
-   "letter": 0.02,
-   "total": 2.43
+   "intake": 0.08,
+   "form_agent": 0.09,
+   "specialists_parallel": 0.91,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.19
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.212
  },
  {
   "claim_id": "CLM-GEN-026-034",
@@ -1662,23 +1728,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.32,
+  "latency_ms": 1.96,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.13,
-   "specialists_parallel": 0.66,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.08,
+   "intake": 0.08,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.78,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
    "letter": 0.01,
-   "total": 2.32
+   "total": 1.96
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.154
  },
  {
   "claim_id": "CLM-GEN-026-035",
@@ -1707,23 +1775,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.39,
+  "latency_ms": 2.09,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.12,
-   "specialists_parallel": 0.71,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "intake": 0.07,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.84,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 2.39
+   "total": 2.09
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.193
  },
  {
   "claim_id": "CLM-GEN-026-036",
@@ -1752,23 +1822,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.47,
+  "latency_ms": 2.03,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.13,
-   "specialists_parallel": 0.76,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.09,
+   "intake": 0.07,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.86,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
    "letter": 0.01,
-   "total": 2.47
+   "total": 2.03
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.166
  },
  {
   "claim_id": "CLM-GEN-026-037",
@@ -1797,23 +1869,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.18,
+  "latency_ms": 2.22,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.12,
-   "specialists_parallel": 0.68,
-   "contract_rag": 0.36,
-   "consistency_fraud": 0.02,
+   "intake": 0.07,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.07,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
    "arbiter": 0.06,
    "letter": 0.01,
-   "total": 2.18
+   "total": 2.22
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.244
  },
  {
   "claim_id": "CLM-GEN-026-038",
@@ -1842,23 +1916,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.04,
+  "latency_ms": 1.93,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.11,
-   "specialists_parallel": 0.66,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.06,
+   "intake": 0.07,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.78,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
+   "arbiter": 0.05,
    "letter": 0.01,
-   "total": 2.04
+   "total": 1.93
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.209
  },
  {
   "claim_id": "CLM-GEN-026-039",
@@ -1886,23 +1962,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.19,
+  "latency_ms": 3.53,
   "timings": {
-   "intake": 0.08,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.72,
-   "contract_rag": 0.25,
+   "intake": 0.07,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.24,
+   "contract_rag": 0.23,
    "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
    "arbiter": 0.07,
    "letter": 0.01,
-   "total": 3.19
+   "total": 3.53
   },
   "explanation": "Human review: missing an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3700.0,
   "estimate_amount_pred": 3700.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.287
  },
  {
   "claim_id": "CLM-GEN-026-040",
@@ -1930,23 +2008,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.42,
+  "latency_ms": 2.75,
   "timings": {
-   "intake": 0.08,
-   "form_agent": 0.09,
-   "specialists_parallel": 0.74,
-   "contract_rag": 0.34,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.09,
+   "intake": 0.07,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.96,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.06,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 2.42
+   "total": 2.75
   },
   "explanation": "Human review: missing an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1400.0,
   "estimate_amount_pred": 1400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.268
  },
  {
   "claim_id": "CLM-GEN-026-041",
@@ -1974,23 +2054,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.53,
+  "latency_ms": 2.81,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.15,
-   "specialists_parallel": 0.74,
-   "contract_rag": 0.37,
+   "intake": 0.09,
+   "form_agent": 0.11,
+   "specialists_parallel": 0.91,
+   "contract_rag": 0.48,
    "consistency_fraud": 0.03,
-   "arbiter": 0.09,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 2.53
+   "total": 2.81
   },
   "explanation": "Human review: missing an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2700.0,
   "estimate_amount_pred": 2700.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.248
  },
  {
   "claim_id": "CLM-GEN-026-042",
@@ -2018,23 +2100,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.47,
+  "latency_ms": 2.69,
   "timings": {
    "intake": 0.09,
-   "form_agent": 0.12,
-   "specialists_parallel": 0.68,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.01,
-   "total": 2.47
+   "form_agent": 0.1,
+   "specialists_parallel": 0.8,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.16,
+   "letter": 0.02,
+   "total": 2.69
   },
   "explanation": "Human review: missing an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2400.0,
   "estimate_amount_pred": 2400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.217
  },
  {
   "claim_id": "CLM-GEN-026-043",
@@ -2062,23 +2146,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.35,
+  "latency_ms": 5.46,
   "timings": {
    "intake": 0.1,
-   "form_agent": 0.12,
-   "specialists_parallel": 2.35,
-   "contract_rag": 0.39,
+   "form_agent": 0.11,
+   "specialists_parallel": 3.56,
+   "contract_rag": 0.43,
    "consistency_fraud": 0.03,
-   "arbiter": 0.1,
-   "letter": 0.02,
-   "total": 4.35
+   "ml_fraud": 0.02,
+   "arbiter": 0.12,
+   "letter": 0.01,
+   "total": 5.46
   },
   "explanation": "Human review: missing an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1150.0,
   "estimate_amount_pred": 1150.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.206
  },
  {
   "claim_id": "CLM-GEN-026-044",
@@ -2106,23 +2192,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.39,
+  "latency_ms": 2.68,
   "timings": {
-   "intake": 0.09,
-   "form_agent": 0.13,
-   "specialists_parallel": 0.67,
-   "contract_rag": 0.28,
+   "intake": 0.11,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.93,
+   "contract_rag": 0.34,
    "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 2.39
+   "total": 2.68
   },
   "explanation": "Human review: missing an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2000.0,
   "estimate_amount_pred": 2000.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.241
  },
  {
   "claim_id": "CLM-GEN-026-045",
@@ -2150,23 +2238,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 1.24,
+  "latency_ms": 1.42,
   "timings": {
    "intake": 0.02,
    "form_agent": 0.1,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.06,
-   "arbiter": 0.06,
-   "letter": 0.01,
-   "total": 1.24
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 1.42
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.229
  },
  {
   "claim_id": "CLM-GEN-026-046",
@@ -2194,23 +2284,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 1.2,
+  "latency_ms": 1.43,
   "timings": {
-   "intake": 0.02,
-   "form_agent": 0.11,
+   "intake": 0.03,
+   "form_agent": 0.13,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.24,
+   "contract_rag": 0.27,
    "consistency_fraud": 0.01,
-   "arbiter": 0.06,
+   "ml_fraud": 0.02,
+   "arbiter": 0.07,
    "letter": 0.01,
-   "total": 1.2
+   "total": 1.43
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.231
  },
  {
   "claim_id": "CLM-GEN-026-047",
@@ -2238,23 +2330,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 1.09,
+  "latency_ms": 1.3,
   "timings": {
    "intake": 0.02,
-   "form_agent": 0.08,
+   "form_agent": 0.11,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.26,
+   "contract_rag": 0.31,
    "consistency_fraud": 0.01,
-   "arbiter": 0.05,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 1.09
+   "total": 1.3
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.215
  },
  {
   "claim_id": "CLM-GEN-026-048",
@@ -2282,23 +2376,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 1.16,
+  "latency_ms": 1.24,
   "timings": {
    "intake": 0.01,
    "form_agent": 0.08,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.22,
+   "contract_rag": 0.27,
    "consistency_fraud": 0.01,
-   "arbiter": 0.05,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 1.16
+   "total": 1.24
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.225
  },
  {
   "claim_id": "CLM-GEN-026-049",
@@ -2328,16 +2424,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 2.69,
+  "latency_ms": 2.72,
   "timings": {
    "intake": 0.11,
-   "form_agent": 0.08,
+   "form_agent": 0.09,
    "specialists_parallel": 1.26,
-   "contract_rag": 0.32,
-   "consistency_fraud": 0.02,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
    "arbiter": 0.07,
    "letter": 0.01,
-   "total": 2.69
+   "total": 2.72
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-049/estimate.pdf (Could not read document: PdfStreamError).",
   "agent_errors": [
@@ -2349,7 +2446,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.227
  },
  {
   "claim_id": "CLM-GEN-026-050",
@@ -2379,16 +2477,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 2.5,
+  "latency_ms": 2.96,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.13,
-   "specialists_parallel": 0.95,
-   "contract_rag": 0.35,
+   "intake": 0.21,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.16,
+   "contract_rag": 0.4,
    "consistency_fraud": 0.02,
-   "arbiter": 0.07,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 2.5
+   "total": 2.96
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-050/estimate.txt (Document is empty or unreadable).",
   "agent_errors": [
@@ -2400,7 +2499,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.188
  },
  {
   "claim_id": "CLM-GEN-026-051",
@@ -2431,16 +2531,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 2.89,
+  "latency_ms": 3.6,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.54,
-   "contract_rag": 0.24,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.06,
+   "intake": 0.18,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.26,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.01,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.89
+   "total": 3.6
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-051/estimate.txt (Document is empty or unreadable).",
   "agent_errors": [
@@ -2452,7 +2553,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.18
  },
  {
   "claim_id": "CLM-GEN-026-052",
@@ -2482,16 +2584,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 2.41,
+  "latency_ms": 3.41,
   "timings": {
    "intake": 0.1,
-   "form_agent": 0.08,
-   "specialists_parallel": 1.0,
-   "contract_rag": 0.27,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.5,
+   "contract_rag": 0.48,
    "consistency_fraud": 0.02,
-   "arbiter": 0.08,
-   "letter": 0.01,
-   "total": 2.41
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
+   "letter": 0.02,
+   "total": 3.41
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-052/estimate.pdf (Could not read document: PdfStreamError).",
   "agent_errors": [
@@ -2503,7 +2606,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.172
  },
  {
   "claim_id": "CLM-GEN-026-053",
@@ -2534,16 +2638,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 3.18,
+  "latency_ms": 3.7,
   "timings": {
-   "intake": 0.19,
+   "intake": 0.14,
    "form_agent": 0.1,
-   "specialists_parallel": 1.66,
-   "contract_rag": 0.29,
+   "specialists_parallel": 2.0,
+   "contract_rag": 0.44,
    "consistency_fraud": 0.02,
-   "arbiter": 0.07,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 3.18
+   "total": 3.7
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-053/estimate.pdf (Could not read document: PdfStreamError).",
   "agent_errors": [
@@ -2555,7 +2660,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.208
  },
  {
   "claim_id": "CLM-GEN-026-054",
@@ -2585,16 +2691,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 2.49,
+  "latency_ms": 2.48,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.13,
-   "specialists_parallel": 0.96,
-   "contract_rag": 0.32,
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.73,
+   "contract_rag": 0.28,
    "consistency_fraud": 0.02,
-   "arbiter": 0.07,
-   "letter": 0.01,
-   "total": 2.49
+   "ml_fraud": 0.01,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 2.48
   },
   "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-054/estimate.pdf (Could not read document: EmptyFileError).",
   "agent_errors": [
@@ -2606,7 +2713,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.225
  },
  {
   "claim_id": "CLM-GEN-026-055",
@@ -2636,16 +2744,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 46.6,
+  "latency_ms": 45.3,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.13,
-   "specialists_parallel": 44.47,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.15,
+   "intake": 0.15,
+   "form_agent": 0.2,
+   "specialists_parallel": 42.45,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.05,
+   "ml_fraud": 0.02,
+   "arbiter": 0.12,
    "letter": 0.02,
-   "total": 46.6
+   "total": 45.3
   },
   "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-055/photo.jpg (image blurry (sharpness 6); image too dark).",
   "agent_errors": [
@@ -2657,7 +2766,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 2600.0,
   "estimate_amount_pred": 2600.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.281
  },
  {
   "claim_id": "CLM-GEN-026-056",
@@ -2687,16 +2797,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 5.35,
+  "latency_ms": 5.08,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.3,
-   "specialists_parallel": 3.27,
-   "contract_rag": 0.3,
-   "consistency_fraud": 0.03,
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 3.41,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
-   "letter": 0.02,
-   "total": 5.35
+   "letter": 0.01,
+   "total": 5.08
   },
   "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-056/photo.jpg (image blurry (sharpness 1)).",
   "agent_errors": [
@@ -2708,7 +2819,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 2450.0,
   "estimate_amount_pred": 2450.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.2
  },
  {
   "claim_id": "CLM-GEN-026-057",
@@ -2738,16 +2850,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 7.3,
+  "latency_ms": 4.43,
   "timings": {
-   "intake": 0.13,
-   "form_agent": 0.12,
-   "specialists_parallel": 5.6,
-   "contract_rag": 0.28,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.02,
-   "total": 7.3
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 3.1,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 4.43
   },
   "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-057/photo.jpg (image blurry (sharpness 1)).",
   "agent_errors": [
@@ -2759,7 +2872,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 750.0,
   "estimate_amount_pred": 750.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.248
  },
  {
   "claim_id": "CLM-GEN-026-058",
@@ -2789,16 +2903,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 4.52,
+  "latency_ms": 3.81,
   "timings": {
-   "intake": 0.13,
-   "form_agent": 0.11,
-   "specialists_parallel": 2.84,
-   "contract_rag": 0.3,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.13,
-   "letter": 0.01,
-   "total": 4.52
+   "intake": 0.17,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.97,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 3.81
   },
   "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-058/photo.jpg (image blurry (sharpness 7); image too dark).",
   "agent_errors": [
@@ -2810,7 +2925,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 4900.0,
   "estimate_amount_pred": 4900.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.209
  },
  {
   "claim_id": "CLM-GEN-026-059",
@@ -2840,16 +2956,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 6.22,
+  "latency_ms": 7.11,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.11,
-   "specialists_parallel": 4.54,
-   "contract_rag": 0.31,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.1,
+   "intake": 0.18,
+   "form_agent": 0.1,
+   "specialists_parallel": 5.53,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 6.22
+   "total": 7.11
   },
   "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-059/photo.jpg (image blurry (sharpness 1)).",
   "agent_errors": [
@@ -2861,7 +2978,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 550.0,
   "estimate_amount_pred": 550.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.137
  },
  {
   "claim_id": "CLM-GEN-026-060",
@@ -2891,16 +3009,17 @@
    "low_quality",
    "needs_human_review"
   ],
-  "latency_ms": 6.5,
+  "latency_ms": 6.7,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.11,
-   "specialists_parallel": 4.71,
-   "contract_rag": 0.29,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.11,
-   "letter": 0.03,
-   "total": 6.5
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 5.35,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.06,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 6.7
   },
   "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-060/photo.jpg (image blurry (sharpness 9); image too dark).",
   "agent_errors": [
@@ -2912,7 +3031,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 2500.0,
   "estimate_amount_pred": 2500.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.289
  },
  {
   "claim_id": "CLM-GEN-026-061",
@@ -2943,16 +3063,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 3.72,
+  "latency_ms": 5.69,
   "timings": {
-   "intake": 0.24,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.93,
-   "contract_rag": 0.28,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.01,
-   "total": 3.72
+   "intake": 1.34,
+   "form_agent": 0.12,
+   "specialists_parallel": 2.17,
+   "contract_rag": 0.43,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
+   "letter": 0.02,
+   "total": 5.69
   },
   "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-061/estimate-missing.pdf (Attachment referenced in the claim was not found).",
   "agent_errors": [
@@ -2964,7 +3085,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 1950.0,
   "estimate_amount_pred": 1950.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.298
  },
  {
   "claim_id": "CLM-GEN-026-062",
@@ -2994,16 +3116,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 4.51,
+  "latency_ms": 5.13,
   "timings": {
-   "intake": 0.17,
+   "intake": 0.45,
    "form_agent": 0.11,
-   "specialists_parallel": 2.68,
-   "contract_rag": 0.3,
+   "specialists_parallel": 2.94,
+   "contract_rag": 0.33,
    "consistency_fraud": 0.03,
-   "arbiter": 0.11,
-   "letter": 0.01,
-   "total": 4.51
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 5.13
   },
   "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-062/estimate-missing.pdf (Attachment referenced in the claim was not found).",
   "agent_errors": [
@@ -3015,7 +3138,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 1500.0,
   "estimate_amount_pred": 1500.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.186
  },
  {
   "claim_id": "CLM-GEN-026-063",
@@ -3046,16 +3170,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 3.41,
+  "latency_ms": 4.13,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.15,
-   "specialists_parallel": 1.61,
-   "contract_rag": 0.31,
+   "intake": 0.53,
+   "form_agent": 0.13,
+   "specialists_parallel": 1.76,
+   "contract_rag": 0.3,
    "consistency_fraud": 0.03,
-   "arbiter": 0.12,
+   "ml_fraud": 0.06,
+   "arbiter": 0.11,
    "letter": 0.01,
-   "total": 3.41
+   "total": 4.13
   },
   "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-063/estimate-missing.pdf (Attachment referenced in the claim was not found).",
   "agent_errors": [
@@ -3067,7 +3192,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 5850.0,
   "estimate_amount_pred": 5850.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.348
  },
  {
   "claim_id": "CLM-GEN-026-064",
@@ -3097,16 +3223,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 3.17,
+  "latency_ms": 3.41,
   "timings": {
-   "intake": 0.16,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.52,
-   "contract_rag": 0.3,
+   "intake": 0.41,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.33,
+   "contract_rag": 0.31,
    "consistency_fraud": 0.02,
-   "arbiter": 0.08,
+   "ml_fraud": 0.01,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 3.17
+   "total": 3.41
   },
   "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-064/estimate-missing.pdf (Attachment referenced in the claim was not found).",
   "agent_errors": [
@@ -3118,7 +3245,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 5950.0,
   "estimate_amount_pred": 5950.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.341
  },
  {
   "claim_id": "CLM-GEN-026-065",
@@ -3148,16 +3276,17 @@
    "extraction_failed",
    "needs_human_review"
   ],
-  "latency_ms": 3.41,
+  "latency_ms": 4.73,
   "timings": {
-   "intake": 0.16,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.32,
-   "contract_rag": 0.39,
+   "intake": 0.35,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.7,
+   "contract_rag": 0.68,
    "consistency_fraud": 0.03,
-   "arbiter": 0.11,
-   "letter": 0.02,
-   "total": 3.41
+   "ml_fraud": 0.21,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 4.73
   },
   "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-065/estimate-missing.pdf (Attachment referenced in the claim was not found).",
   "agent_errors": [
@@ -3169,7 +3298,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 4200.0,
   "estimate_amount_pred": 4200.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.313
  },
  {
   "claim_id": "CLM-GEN-026-066",
@@ -3196,23 +3326,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 4.85,
+  "latency_ms": 5.12,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.15,
-   "specialists_parallel": 3.18,
-   "contract_rag": 0.26,
+   "intake": 0.12,
+   "form_agent": 0.14,
+   "specialists_parallel": 3.32,
+   "contract_rag": 0.35,
    "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 4.85
+   "total": 5.12
   },
   "explanation": "Not covered: the incident (2026-05-14) is outside the policy period (2026-01-01 to 2026-05-06).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2250.0,
   "estimate_amount_pred": 2250.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.265
  },
  {
   "claim_id": "CLM-GEN-026-067",
@@ -3239,23 +3371,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.86,
+  "latency_ms": 3.11,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.19,
-   "contract_rag": 0.33,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.02,
-   "total": 2.86
+   "intake": 0.13,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.32,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.06,
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 3.11
   },
   "explanation": "Not covered: the incident (2026-07-08) is outside the policy period (2026-08-17 to 2026-12-31).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5400.0,
   "estimate_amount_pred": 5400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.291
  },
  {
   "claim_id": "CLM-GEN-026-068",
@@ -3282,23 +3416,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 3.54,
+  "latency_ms": 3.8,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.12,
-   "specialists_parallel": 1.65,
-   "contract_rag": 0.26,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.13,
-   "letter": 0.02,
-   "total": 3.54
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.02,
+   "contract_rag": 0.34,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.8
   },
   "explanation": "Not covered: the incident (2026-09-08) is outside the policy period (2026-01-01 to 2026-08-05).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5700.0,
   "estimate_amount_pred": 5700.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.373
  },
  {
   "claim_id": "CLM-GEN-026-069",
@@ -3325,23 +3461,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 3.65,
+  "latency_ms": 4.16,
   "timings": {
-   "intake": 0.13,
+   "intake": 0.16,
    "form_agent": 0.1,
-   "specialists_parallel": 1.8,
-   "contract_rag": 0.34,
+   "specialists_parallel": 2.33,
+   "contract_rag": 0.38,
    "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.65
+   "total": 4.16
   },
   "explanation": "Not covered: the incident (2026-06-07) is outside the policy period (2026-01-01 to 2026-04-30).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4500.0,
   "estimate_amount_pred": 4500.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.202
  },
  {
   "claim_id": "CLM-GEN-026-070",
@@ -3368,23 +3506,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 3.57,
+  "latency_ms": 3.22,
   "timings": {
    "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.42,
-   "contract_rag": 0.46,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.13,
-   "letter": 0.02,
-   "total": 3.57
+   "form_agent": 0.1,
+   "specialists_parallel": 1.74,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.22
   },
   "explanation": "Not covered: the incident (2026-04-07) is outside the policy period (2026-01-01 to 2026-03-20).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4150.0,
   "estimate_amount_pred": 4150.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.273
  },
  {
   "claim_id": "CLM-GEN-026-071",
@@ -3411,23 +3551,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 6.41,
+  "latency_ms": 5.76,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.14,
-   "specialists_parallel": 4.23,
-   "contract_rag": 0.44,
-   "consistency_fraud": 0.03,
+   "intake": 0.12,
+   "form_agent": 0.09,
+   "specialists_parallel": 4.27,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
    "arbiter": 0.11,
    "letter": 0.02,
-   "total": 6.41
+   "total": 5.76
   },
   "explanation": "Not covered: the incident (2026-08-23) is outside the policy period (2026-01-01 to 2026-07-26).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3850.0,
   "estimate_amount_pred": 3850.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.29
  },
  {
   "claim_id": "CLM-GEN-026-072",
@@ -3454,23 +3596,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 5.58,
+  "latency_ms": 5.72,
   "timings": {
-   "intake": 0.2,
-   "form_agent": 0.17,
-   "specialists_parallel": 3.62,
-   "contract_rag": 0.32,
+   "intake": 0.16,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.85,
+   "contract_rag": 0.41,
    "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
    "letter": 0.01,
-   "total": 5.58
+   "total": 5.72
   },
   "explanation": "Not covered: the incident (2026-05-06) is outside the policy period (2026-05-23 to 2026-12-31).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4950.0,
   "estimate_amount_pred": 4950.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.226
  },
  {
   "claim_id": "CLM-GEN-026-073",
@@ -3497,23 +3641,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.88,
+  "latency_ms": 3.49,
   "timings": {
    "intake": 0.12,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.31,
-   "contract_rag": 0.27,
+   "form_agent": 0.38,
+   "specialists_parallel": 1.46,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.03,
-   "arbiter": 0.07,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.88
+   "total": 3.49
   },
   "explanation": "Not covered: the incident (2026-09-02) is outside the policy period (2026-09-20 to 2026-12-31).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4350.0,
   "estimate_amount_pred": 4350.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.291
  },
  {
   "claim_id": "CLM-GEN-026-074",
@@ -3540,23 +3686,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.05,
+  "latency_ms": 2.5,
   "timings": {
    "intake": 0.09,
-   "form_agent": 0.14,
-   "specialists_parallel": 0.55,
-   "contract_rag": 0.27,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.84,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.02,
-   "arbiter": 0.08,
-   "letter": 0.01,
-   "total": 2.05
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
+   "letter": 0.03,
+   "total": 2.5
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4100.0,
   "estimate_amount_pred": 4100.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.358
  },
  {
   "claim_id": "CLM-GEN-026-075",
@@ -3583,23 +3731,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.14,
+  "latency_ms": 2.5,
   "timings": {
-   "intake": 0.08,
-   "form_agent": 0.09,
-   "specialists_parallel": 0.73,
-   "contract_rag": 0.27,
+   "intake": 0.09,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.06,
+   "contract_rag": 0.28,
    "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
    "arbiter": 0.07,
    "letter": 0.01,
-   "total": 2.14
+   "total": 2.5
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1350.0,
   "estimate_amount_pred": 1350.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.218
  },
  {
   "claim_id": "CLM-GEN-026-076",
@@ -3626,23 +3776,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 3.35,
+  "latency_ms": 4.49,
   "timings": {
    "intake": 0.09,
    "form_agent": 0.09,
-   "specialists_parallel": 1.87,
-   "contract_rag": 0.32,
+   "specialists_parallel": 2.84,
+   "contract_rag": 0.3,
    "consistency_fraud": 0.02,
-   "arbiter": 0.06,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.35
+   "total": 4.49
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1200.0,
   "estimate_amount_pred": 1200.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.155
  },
  {
   "claim_id": "CLM-GEN-026-077",
@@ -3669,23 +3821,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.14,
+  "latency_ms": 2.69,
   "timings": {
-   "intake": 0.08,
-   "form_agent": 0.08,
-   "specialists_parallel": 0.77,
-   "contract_rag": 0.29,
+   "intake": 0.09,
+   "form_agent": 0.26,
+   "specialists_parallel": 0.93,
+   "contract_rag": 0.35,
    "consistency_fraud": 0.02,
-   "arbiter": 0.06,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.14
+   "total": 2.69
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5950.0,
   "estimate_amount_pred": 5950.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.305
  },
  {
   "claim_id": "CLM-GEN-026-078",
@@ -3712,23 +3866,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 11.89,
+  "latency_ms": 13.94,
   "timings": {
-   "intake": 0.08,
+   "intake": 0.1,
    "form_agent": 0.1,
-   "specialists_parallel": 10.22,
-   "contract_rag": 0.36,
+   "specialists_parallel": 12.29,
+   "contract_rag": 0.31,
    "consistency_fraud": 0.02,
-   "arbiter": 0.09,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 11.89
+   "total": 13.94
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3750.0,
   "estimate_amount_pred": 3750.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.3
  },
  {
   "claim_id": "CLM-GEN-026-079",
@@ -3755,23 +3911,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 6.07,
+  "latency_ms": 3.01,
   "timings": {
-   "intake": 0.09,
-   "form_agent": 0.09,
-   "specialists_parallel": 3.41,
-   "contract_rag": 0.32,
-   "consistency_fraud": 0.02,
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 1.02,
+   "contract_rag": 0.38,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
-   "letter": 0.03,
-   "total": 6.07
+   "letter": 0.02,
+   "total": 3.01
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3750.0,
   "estimate_amount_pred": 3750.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.235
  },
  {
   "claim_id": "CLM-GEN-026-080",
@@ -3798,23 +3956,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.18,
+  "latency_ms": 2.59,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.1,
-   "specialists_parallel": 0.8,
-   "contract_rag": 0.3,
+   "intake": 0.12,
+   "form_agent": 0.16,
+   "specialists_parallel": 0.96,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
    "arbiter": 0.06,
    "letter": 0.01,
-   "total": 2.18
+   "total": 2.59
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2300.0,
   "estimate_amount_pred": 2300.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.293
  },
  {
   "claim_id": "CLM-GEN-026-081",
@@ -3841,23 +4001,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 2.43,
+  "latency_ms": 1.97,
   "timings": {
-   "intake": 0.08,
-   "form_agent": 0.08,
-   "specialists_parallel": 0.88,
-   "contract_rag": 0.29,
+   "intake": 0.07,
+   "form_agent": 0.07,
+   "specialists_parallel": 0.7,
+   "contract_rag": 0.24,
    "consistency_fraud": 0.02,
-   "arbiter": 0.08,
+   "ml_fraud": 0.02,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 2.43
+   "total": 1.97
   },
   "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4400.0,
   "estimate_amount_pred": 4400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.289
  },
  {
   "claim_id": "CLM-GEN-026-082",
@@ -3881,23 +4043,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 1.16,
+  "latency_ms": 1.27,
   "timings": {
    "intake": 0.02,
-   "form_agent": 0.1,
+   "form_agent": 0.08,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.24,
-   "consistency_fraud": 0.05,
-   "arbiter": 0.05,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.05,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 1.16
+   "total": 1.27
   },
   "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.209
  },
  {
   "claim_id": "CLM-GEN-026-083",
@@ -3921,23 +4085,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 1.07,
+  "latency_ms": 1.14,
   "timings": {
-   "intake": 0.01,
-   "form_agent": 0.08,
-   "specialists_parallel": 0.01,
-   "contract_rag": 0.26,
+   "intake": 0.02,
+   "form_agent": 0.07,
+   "specialists_parallel": 0.04,
+   "contract_rag": 0.2,
    "consistency_fraud": 0.01,
-   "arbiter": 0.05,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 1.07
+   "total": 1.14
   },
   "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.179
  },
  {
   "claim_id": "CLM-GEN-026-084",
@@ -3961,23 +4127,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 1.06,
+  "latency_ms": 1.22,
   "timings": {
-   "intake": 0.01,
-   "form_agent": 0.1,
+   "intake": 0.02,
+   "form_agent": 0.12,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.21,
+   "contract_rag": 0.26,
    "consistency_fraud": 0.01,
-   "arbiter": 0.05,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 1.06
+   "total": 1.22
   },
   "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.144
  },
  {
   "claim_id": "CLM-GEN-026-085",
@@ -4001,23 +4169,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 1.12,
+  "latency_ms": 1.14,
   "timings": {
    "intake": 0.02,
-   "form_agent": 0.11,
+   "form_agent": 0.07,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.22,
+   "contract_rag": 0.21,
    "consistency_fraud": 0.01,
-   "arbiter": 0.05,
+   "ml_fraud": 0.02,
+   "arbiter": 0.07,
    "letter": 0.01,
-   "total": 1.12
+   "total": 1.14
   },
   "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.178
  },
  {
   "claim_id": "CLM-GEN-026-086",
@@ -4041,23 +4211,25 @@
   "exp_amount": null,
   "pred_amount": 0.0,
   "error_states": [],
-  "latency_ms": 1.16,
+  "latency_ms": 1.06,
   "timings": {
-   "intake": 0.01,
-   "form_agent": 0.09,
+   "intake": 0.02,
+   "form_agent": 0.08,
    "specialists_parallel": 0.01,
-   "contract_rag": 0.23,
+   "contract_rag": 0.2,
    "consistency_fraud": 0.01,
-   "arbiter": 0.06,
+   "ml_fraud": 0.01,
+   "arbiter": 0.05,
    "letter": 0.01,
-   "total": 1.16
+   "total": 1.06
   },
   "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.181
  },
  {
   "claim_id": "CLM-GEN-026-087",
@@ -4087,23 +4259,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.38,
+  "latency_ms": 3.58,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.98,
-   "contract_rag": 0.22,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "intake": 0.12,
+   "form_agent": 0.07,
+   "specialists_parallel": 1.77,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.38
+   "total": 3.58
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-03-06, before the declared incident (2026-04-02). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5400.0,
   "estimate_amount_pred": 5400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.999
  },
  {
   "claim_id": "CLM-GEN-026-088",
@@ -4133,23 +4307,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.44,
+  "latency_ms": 4.82,
   "timings": {
    "intake": 0.15,
-   "form_agent": 0.08,
-   "specialists_parallel": 3.02,
-   "contract_rag": 0.23,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.07,
-   "letter": 0.01,
-   "total": 4.44
+   "form_agent": 0.14,
+   "specialists_parallel": 2.91,
+   "contract_rag": 0.34,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.36,
+   "letter": 0.02,
+   "total": 4.82
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-05-31, before the declared incident (2026-06-03). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5700.0,
   "estimate_amount_pred": 5700.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.985
  },
  {
   "claim_id": "CLM-GEN-026-089",
@@ -4179,23 +4355,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.18,
+  "latency_ms": 2.57,
   "timings": {
    "intake": 0.09,
    "form_agent": 0.08,
-   "specialists_parallel": 0.83,
-   "contract_rag": 0.26,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.08,
+   "specialists_parallel": 1.18,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
    "letter": 0.01,
-   "total": 2.18
+   "total": 2.57
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-02-12, before the declared incident (2026-03-12). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5400.0,
   "estimate_amount_pred": 5400.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.999
  },
  {
   "claim_id": "CLM-GEN-026-090",
@@ -4225,23 +4403,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.15,
+  "latency_ms": 3.27,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.08,
-   "specialists_parallel": 1.57,
-   "contract_rag": 0.27,
+   "intake": 0.19,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.47,
+   "contract_rag": 0.31,
    "consistency_fraud": 0.03,
-   "arbiter": 0.07,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 3.15
+   "total": 3.27
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-04-30, before the declared incident (2026-05-29). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1900.0,
   "estimate_amount_pred": 1900.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.999
  },
  {
   "claim_id": "CLM-GEN-026-091",
@@ -4271,23 +4451,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.85,
+  "latency_ms": 3.52,
   "timings": {
-   "intake": 0.14,
+   "intake": 0.11,
    "form_agent": 0.09,
-   "specialists_parallel": 1.16,
-   "contract_rag": 0.28,
+   "specialists_parallel": 1.76,
+   "contract_rag": 0.35,
    "consistency_fraud": 0.03,
-   "arbiter": 0.09,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.85
+   "total": 3.52
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-06-17, before the declared incident (2026-07-05). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3850.0,
   "estimate_amount_pred": 3850.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.997
  },
  {
   "claim_id": "CLM-GEN-026-092",
@@ -4317,23 +4499,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.35,
+  "latency_ms": 5.32,
   "timings": {
-   "intake": 0.19,
+   "intake": 0.16,
    "form_agent": 0.13,
-   "specialists_parallel": 2.61,
-   "contract_rag": 0.3,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
-   "letter": 0.01,
-   "total": 4.35
+   "specialists_parallel": 3.28,
+   "contract_rag": 0.4,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 5.32
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-08-26, before the declared incident (2026-08-30). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3850.0,
   "estimate_amount_pred": 3850.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.984
  },
  {
   "claim_id": "CLM-GEN-026-093",
@@ -4363,23 +4547,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 6.81,
+  "latency_ms": 4.48,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.14,
-   "specialists_parallel": 4.72,
-   "contract_rag": 0.43,
-   "consistency_fraud": 0.03,
+   "intake": 0.14,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.68,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
-   "letter": 0.01,
-   "total": 6.81
+   "letter": 0.05,
+   "total": 4.48
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-03-11, before the declared incident (2026-03-22). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3450.0,
   "estimate_amount_pred": 3450.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.993
  },
  {
   "claim_id": "CLM-GEN-026-094",
@@ -4409,23 +4595,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.79,
+  "latency_ms": 5.26,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.11,
-   "specialists_parallel": 3.08,
-   "contract_rag": 0.29,
-   "consistency_fraud": 0.07,
-   "arbiter": 0.11,
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 3.44,
+   "contract_rag": 0.36,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 4.79
+   "total": 5.26
   },
   "explanation": "Sent to fraud review: The repair estimate is dated 2026-09-29, before the declared incident (2026-10-02). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2150.0,
   "estimate_amount_pred": 2150.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.985
  },
  {
   "claim_id": "CLM-GEN-026-095",
@@ -4455,23 +4643,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.16,
+  "latency_ms": 4.58,
   "timings": {
    "intake": 0.12,
-   "form_agent": 0.11,
-   "specialists_parallel": 2.42,
-   "contract_rag": 0.29,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "form_agent": 0.1,
+   "specialists_parallel": 3.1,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 4.16
+   "total": 4.58
   },
   "explanation": "Sent to fraud review: Declared amount (16142 EUR) and estimate (4600 EUR) differ by a factor 3.5. High declared amount (16142 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4600.0,
   "estimate_amount_pred": 4600.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.996
  },
  {
   "claim_id": "CLM-GEN-026-096",
@@ -4501,23 +4691,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.83,
+  "latency_ms": 4.23,
   "timings": {
-   "intake": 0.17,
-   "form_agent": 0.1,
-   "specialists_parallel": 2.41,
-   "contract_rag": 0.23,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.06,
-   "letter": 0.02,
-   "total": 3.83
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.46,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 4.23
   },
   "explanation": "Sent to fraud review: Declared amount (24174 EUR) and estimate (5350 EUR) differ by a factor 4.5. High declared amount (24174 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5350.0,
   "estimate_amount_pred": 5350.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.998
  },
  {
   "claim_id": "CLM-GEN-026-097",
@@ -4547,23 +4739,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.7,
+  "latency_ms": 4.63,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.16,
-   "specialists_parallel": 1.27,
-   "contract_rag": 0.22,
-   "consistency_fraud": 0.02,
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.6,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
    "arbiter": 0.09,
    "letter": 0.01,
-   "total": 2.7
+   "total": 4.63
   },
   "explanation": "Sent to fraud review: Declared amount (7877 EUR) and estimate (2350 EUR) differ by a factor 3.4. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2350.0,
   "estimate_amount_pred": 2350.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.996
  },
  {
   "claim_id": "CLM-GEN-026-098",
@@ -4593,23 +4787,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.7,
+  "latency_ms": 3.86,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.08,
-   "specialists_parallel": 2.39,
-   "contract_rag": 0.27,
+   "intake": 0.11,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.44,
+   "contract_rag": 0.24,
    "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
    "arbiter": 0.07,
-   "letter": 0.01,
-   "total": 3.7
+   "letter": 0.02,
+   "total": 3.86
   },
   "explanation": "Sent to fraud review: Declared amount (14373 EUR) and estimate (2750 EUR) differ by a factor 5.2. High declared amount (14373 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2750.0,
   "estimate_amount_pred": 2750.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.999
  },
  {
   "claim_id": "CLM-GEN-026-099",
@@ -4639,23 +4835,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.89,
+  "latency_ms": 2.41,
   "timings": {
-   "intake": 0.15,
+   "intake": 0.1,
    "form_agent": 0.08,
-   "specialists_parallel": 1.17,
-   "contract_rag": 0.37,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "specialists_parallel": 1.11,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 2.89
+   "total": 2.41
   },
   "explanation": "Sent to fraud review: Declared amount (26516 EUR) and estimate (5200 EUR) differ by a factor 5.1. High declared amount (26516 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5200.0,
   "estimate_amount_pred": 5200.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.999
  },
  {
   "claim_id": "CLM-GEN-026-100",
@@ -4685,23 +4883,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.24,
+  "latency_ms": 4.69,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.1,
-   "specialists_parallel": 2.19,
-   "contract_rag": 0.4,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.1,
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 3.03,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 4.24
+   "total": 4.69
   },
   "explanation": "Sent to fraud review: Declared amount (12625 EUR) and estimate (3000 EUR) differ by a factor 4.2. High declared amount (12625 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3000.0,
   "estimate_amount_pred": 3000.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.997
  },
  {
   "claim_id": "CLM-GEN-026-101",
@@ -4731,23 +4931,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.69,
+  "latency_ms": 4.41,
   "timings": {
-   "intake": 0.5,
-   "form_agent": 0.18,
-   "specialists_parallel": 2.75,
-   "contract_rag": 0.32,
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.57,
+   "contract_rag": 0.33,
    "consistency_fraud": 0.03,
-   "arbiter": 0.06,
-   "letter": 0.04,
-   "total": 4.69
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 4.41
   },
   "explanation": "Sent to fraud review: Declared amount (17058 EUR) and estimate (4800 EUR) differ by a factor 3.6. High declared amount (17058 EUR). These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4800.0,
   "estimate_amount_pred": 4800.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.995
  },
  {
   "claim_id": "CLM-GEN-026-102",
@@ -4777,23 +4979,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.64,
+  "latency_ms": 2.68,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.32,
-   "contract_rag": 0.22,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.07,
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.24,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
    "letter": 0.01,
-   "total": 2.64
+   "total": 2.68
   },
   "explanation": "Sent to fraud review: Declared amount (3222 EUR) and estimate (550 EUR) differ by a factor 5.9. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 550.0,
   "estimate_amount_pred": 550.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.999
  },
  {
   "claim_id": "CLM-GEN-026-103",
@@ -4823,23 +5027,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.22,
+  "latency_ms": 3.31,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.14,
-   "specialists_parallel": 1.67,
-   "contract_rag": 0.27,
+   "intake": 0.23,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.52,
+   "contract_rag": 0.33,
    "consistency_fraud": 0.03,
-   "arbiter": 0.11,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.22
+   "total": 3.31
   },
   "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5750.0,
   "estimate_amount_pred": 5750.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.994
  },
  {
   "claim_id": "CLM-GEN-026-104",
@@ -4869,23 +5075,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.6,
+  "latency_ms": 2.55,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.08,
-   "specialists_parallel": 1.14,
-   "contract_rag": 0.25,
+   "intake": 0.16,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.11,
+   "contract_rag": 0.24,
    "consistency_fraud": 0.03,
-   "arbiter": 0.07,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 2.6
+   "total": 2.55
   },
   "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2200.0,
   "estimate_amount_pred": 2200.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.996
  },
  {
   "claim_id": "CLM-GEN-026-105",
@@ -4915,23 +5123,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.66,
+  "latency_ms": 2.57,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.14,
-   "specialists_parallel": 1.15,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.04,
+   "intake": 0.12,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.13,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
    "arbiter": 0.07,
    "letter": 0.01,
-   "total": 2.66
+   "total": 2.57
   },
   "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 600.0,
   "estimate_amount_pred": 600.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.992
  },
  {
   "claim_id": "CLM-GEN-026-106",
@@ -4964,23 +5174,25 @@
   "exp_amount": null,
   "pred_amount": 3700.0,
   "error_states": [],
-  "latency_ms": 5.77,
+  "latency_ms": 4.65,
   "timings": {
    "intake": 0.13,
-   "form_agent": 0.09,
-   "specialists_parallel": 3.06,
-   "contract_rag": 0.36,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.12,
-   "letter": 0.02,
-   "total": 5.77
+   "form_agent": 0.08,
+   "specialists_parallel": 3.27,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 4.65
   },
   "explanation": "Covered collision. Eligible amount = estimate 3700 EUR - deductible 0 EUR = 3700 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3700.0,
   "estimate_amount_pred": 3700.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.368
  },
  {
   "claim_id": "CLM-GEN-026-107",
@@ -5010,23 +5222,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.64,
+  "latency_ms": 2.98,
   "timings": {
-   "intake": 0.22,
-   "form_agent": 0.16,
-   "specialists_parallel": 1.5,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.1,
-   "letter": 0.02,
-   "total": 3.64
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.57,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.98
   },
   "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 600.0,
   "estimate_amount_pred": 600.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.993
  },
  {
   "claim_id": "CLM-GEN-026-108",
@@ -5056,23 +5270,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 6.57,
+  "latency_ms": 3.9,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.12,
-   "specialists_parallel": 4.48,
-   "contract_rag": 0.36,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.13,
-   "letter": 0.02,
-   "total": 6.57
+   "intake": 0.09,
+   "form_agent": 0.07,
+   "specialists_parallel": 2.58,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 3.9
   },
   "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2650.0,
   "estimate_amount_pred": 2650.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.995
  },
  {
   "claim_id": "CLM-GEN-026-109",
@@ -5099,23 +5315,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 5.86,
+  "latency_ms": 4.16,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.1,
-   "specialists_parallel": 3.25,
-   "contract_rag": 0.41,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.65,
-   "letter": 0.02,
-   "total": 5.86
+   "intake": 0.09,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.4,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.44,
+   "letter": 0.01,
+   "total": 4.16
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Declared amount (1143 EUR) and estimate (600 EUR) differ by a factor 1.9.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 600.0,
   "estimate_amount_pred": 600.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.012
  },
  {
   "claim_id": "CLM-GEN-026-110",
@@ -5142,23 +5360,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.27,
+  "latency_ms": 2.91,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.11,
+   "intake": 0.13,
+   "form_agent": 0.08,
    "specialists_parallel": 1.55,
-   "contract_rag": 0.3,
+   "contract_rag": 0.22,
    "consistency_fraud": 0.03,
-   "arbiter": 0.09,
+   "ml_fraud": 0.01,
+   "arbiter": 0.07,
    "letter": 0.01,
-   "total": 3.27
+   "total": 2.91
   },
   "explanation": "Human review (fraud score 0.2, not proof of fraud): Declared amount (11500 EUR) and estimate (5600 EUR) differ by a factor 2.1. High declared amount (11500 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5600.0,
   "estimate_amount_pred": 5600.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.016
  },
  {
   "claim_id": "CLM-GEN-026-111",
@@ -5185,23 +5405,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.12,
+  "latency_ms": 2.67,
   "timings": {
-   "intake": 0.17,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.31,
-   "contract_rag": 0.32,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.08,
-   "letter": 0.02,
-   "total": 3.12
+   "intake": 0.1,
+   "form_agent": 0.07,
+   "specialists_parallel": 1.36,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.67
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Declared amount (4123 EUR) and estimate (2150 EUR) differ by a factor 1.9.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2150.0,
   "estimate_amount_pred": 2150.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.014
  },
  {
   "claim_id": "CLM-GEN-026-112",
@@ -5228,23 +5450,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.18,
+  "latency_ms": 3.51,
   "timings": {
-   "intake": 0.14,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.46,
-   "contract_rag": 0.28,
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.77,
+   "contract_rag": 0.3,
    "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "ml_fraud": 0.03,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.18
+   "total": 3.51
   },
   "explanation": "Human review (fraud score 0.2, not proof of fraud): Declared amount (10522 EUR) and estimate (6050 EUR) differ by a factor 1.7. High declared amount (10522 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 6050.0,
   "estimate_amount_pred": 6050.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.011
  },
  {
   "claim_id": "CLM-GEN-026-113",
@@ -5271,23 +5495,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.06,
+  "latency_ms": 4.2,
   "timings": {
    "intake": 0.12,
-   "form_agent": 0.1,
-   "specialists_parallel": 2.47,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.53,
    "contract_rag": 0.3,
    "consistency_fraud": 0.03,
-   "arbiter": 0.1,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 4.06
+   "total": 4.2
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Declared amount (3479 EUR) and estimate (2000 EUR) differ by a factor 1.7.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 2000.0,
   "estimate_amount_pred": 2000.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.012
  },
  {
   "claim_id": "CLM-GEN-026-114",
@@ -5315,23 +5541,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 2.83,
+  "latency_ms": 2.96,
   "timings": {
    "intake": 0.11,
-   "form_agent": 0.11,
-   "specialists_parallel": 1.24,
-   "contract_rag": 0.26,
-   "consistency_fraud": 0.05,
-   "arbiter": 0.09,
-   "letter": 0.04,
-   "total": 2.83
+   "form_agent": 0.09,
+   "specialists_parallel": 1.31,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.96
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1700.0,
   "estimate_amount_pred": 1700.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.01
  },
  {
   "claim_id": "CLM-GEN-026-115",
@@ -5359,23 +5587,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.03,
+  "latency_ms": 4.35,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.09,
-   "specialists_parallel": 2.65,
-   "contract_rag": 0.25,
+   "intake": 0.11,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.73,
+   "contract_rag": 0.28,
    "consistency_fraud": 0.03,
-   "arbiter": 0.07,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 4.03
+   "total": 4.35
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1700.0,
   "estimate_amount_pred": 1700.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.013
  },
  {
   "claim_id": "CLM-GEN-026-116",
@@ -5403,23 +5633,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.32,
+  "latency_ms": 5.57,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.08,
-   "specialists_parallel": 2.95,
-   "contract_rag": 0.23,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.07,
+   "intake": 0.17,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.8,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 4.32
+   "total": 5.57
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1400.0,
   "estimate_amount_pred": 1400.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.017
  },
  {
   "claim_id": "CLM-GEN-026-117",
@@ -5447,23 +5679,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.58,
+  "latency_ms": 3.36,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.08,
-   "specialists_parallel": 1.74,
-   "contract_rag": 0.28,
-   "consistency_fraud": 0.06,
-   "arbiter": 0.12,
-   "letter": 0.02,
-   "total": 3.58
+   "intake": 0.17,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.6,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.36
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1000.0,
   "estimate_amount_pred": 1000.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.011
  },
  {
   "claim_id": "CLM-GEN-026-118",
@@ -5491,23 +5725,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.75,
+  "latency_ms": 3.43,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.14,
-   "specialists_parallel": 1.57,
-   "contract_rag": 0.4,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.16,
-   "letter": 0.02,
-   "total": 3.75
+   "intake": 0.17,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.69,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.43
   },
   "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1900.0,
   "estimate_amount_pred": 1900.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.015
  },
  {
   "claim_id": "CLM-GEN-026-119",
@@ -5541,23 +5777,25 @@
   "exp_amount": 3750.0,
   "pred_amount": 3750.0,
   "error_states": [],
-  "latency_ms": 4.71,
+  "latency_ms": 4.89,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.13,
-   "specialists_parallel": 2.89,
-   "contract_rag": 0.29,
+   "intake": 0.15,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.19,
+   "contract_rag": 0.28,
    "consistency_fraud": 0.03,
-   "arbiter": 0.1,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 4.71
+   "total": 4.89
   },
   "explanation": "Covered collision. Eligible amount = estimate 4250 EUR - deductible 500 EUR = 3750 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 4250.0,
   "estimate_amount_pred": 4250.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.015
  },
  {
   "claim_id": "CLM-GEN-026-120",
@@ -5591,23 +5829,25 @@
   "exp_amount": 1200.0,
   "pred_amount": 1200.0,
   "error_states": [],
-  "latency_ms": 4.16,
+  "latency_ms": 4.68,
   "timings": {
    "intake": 0.12,
    "form_agent": 0.1,
-   "specialists_parallel": 2.55,
-   "contract_rag": 0.29,
+   "specialists_parallel": 2.91,
+   "contract_rag": 0.36,
    "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 4.16
+   "total": 4.68
   },
   "explanation": "Covered collision. Eligible amount = estimate 1200 EUR - deductible 0 EUR = 1200 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1200.0,
   "estimate_amount_pred": 1200.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.008
  },
  {
   "claim_id": "CLM-GEN-026-121",
@@ -5641,23 +5881,25 @@
   "exp_amount": 5250.0,
   "pred_amount": 5250.0,
   "error_states": [],
-  "latency_ms": 4.7,
+  "latency_ms": 4.98,
   "timings": {
    "intake": 0.14,
-   "form_agent": 0.09,
-   "specialists_parallel": 3.25,
-   "contract_rag": 0.26,
+   "form_agent": 0.11,
+   "specialists_parallel": 3.18,
+   "contract_rag": 0.37,
    "consistency_fraud": 0.03,
-   "arbiter": 0.1,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 4.7
+   "total": 4.98
   },
   "explanation": "Covered collision. Eligible amount = estimate 5750 EUR - deductible 500 EUR = 5250 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5750.0,
   "estimate_amount_pred": 5750.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.018
  },
  {
   "claim_id": "CLM-GEN-026-122",
@@ -5691,23 +5933,25 @@
   "exp_amount": 3400.0,
   "pred_amount": 3400.0,
   "error_states": [],
-  "latency_ms": 3.02,
+  "latency_ms": 3.29,
   "timings": {
-   "intake": 0.1,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.35,
-   "contract_rag": 0.35,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.11,
+   "intake": 0.11,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.53,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.04,
+   "ml_fraud": 0.01,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.02
+   "total": 3.29
   },
   "explanation": "Covered collision. Eligible amount = estimate 3550 EUR - deductible 150 EUR = 3400 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3550.0,
   "estimate_amount_pred": 3550.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.015
  },
  {
   "claim_id": "CLM-GEN-026-123",
@@ -5741,23 +5985,25 @@
   "exp_amount": 1300.0,
   "pred_amount": 1300.0,
   "error_states": [],
-  "latency_ms": 3.33,
+  "latency_ms": 4.01,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.12,
-   "specialists_parallel": 1.56,
-   "contract_rag": 0.3,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.13,
+   "intake": 0.18,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.8,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 3.33
+   "total": 4.01
   },
   "explanation": "Covered collision. Eligible amount = estimate 1800 EUR - deductible 500 EUR = 1300 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1800.0,
   "estimate_amount_pred": 1800.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.009
  },
  {
   "claim_id": "CLM-GEN-026-124",
@@ -5789,23 +6035,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.16,
+  "latency_ms": 3.48,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.15,
-   "specialists_parallel": 1.34,
-   "contract_rag": 0.38,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.1,
+   "intake": 0.11,
+   "form_agent": 0.18,
+   "specialists_parallel": 1.62,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.09,
    "letter": 0.01,
-   "total": 3.16
+   "total": 3.48
   },
   "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 20 days after the policy start. The claim was declared 59 days after the incident. High declared amount (11809 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 10900.0,
   "estimate_amount_pred": 10900.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.011
  },
  {
   "claim_id": "CLM-GEN-026-125",
@@ -5837,23 +6085,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.96,
+  "latency_ms": 5.3,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.11,
-   "specialists_parallel": 2.15,
-   "contract_rag": 0.31,
-   "consistency_fraud": 0.04,
-   "arbiter": 0.11,
+   "intake": 0.14,
+   "form_agent": 0.09,
+   "specialists_parallel": 2.65,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.99,
    "letter": 0.02,
-   "total": 3.96
+   "total": 5.3
   },
   "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 18 days after the policy start. The claim was declared 42 days after the incident. High declared amount (13076 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 11600.0,
   "estimate_amount_pred": 11600.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.007
  },
  {
   "claim_id": "CLM-GEN-026-126",
@@ -5885,23 +6135,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 4.16,
+  "latency_ms": 6.24,
   "timings": {
    "intake": 0.12,
-   "form_agent": 0.09,
-   "specialists_parallel": 2.43,
-   "contract_rag": 0.3,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.63,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.03,
-   "arbiter": 0.09,
-   "letter": 0.01,
-   "total": 4.16
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 6.24
   },
   "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 10 days after the policy start. The claim was declared 57 days after the incident. High declared amount (8841 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 8500.0,
   "estimate_amount_pred": 8500.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.008
  },
  {
   "claim_id": "CLM-GEN-026-127",
@@ -5933,23 +6185,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 5.36,
+  "latency_ms": 6.29,
   "timings": {
-   "intake": 0.15,
-   "form_agent": 0.12,
-   "specialists_parallel": 3.79,
-   "contract_rag": 0.24,
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 4.29,
+   "contract_rag": 0.29,
    "consistency_fraud": 0.03,
-   "arbiter": 0.08,
+   "ml_fraud": 0.02,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 5.36
+   "total": 6.29
   },
   "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 21 days after the policy start. The claim was declared 64 days after the incident. High declared amount (11603 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 10800.0,
   "estimate_amount_pred": 10800.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.013
  },
  {
   "claim_id": "CLM-GEN-026-128",
@@ -5981,23 +6235,25 @@
   "error_states": [
    "needs_human_review"
   ],
-  "latency_ms": 3.56,
+  "latency_ms": 4.94,
   "timings": {
-   "intake": 0.12,
-   "form_agent": 0.08,
-   "specialists_parallel": 1.99,
-   "contract_rag": 0.25,
+   "intake": 0.35,
+   "form_agent": 0.12,
+   "specialists_parallel": 3.09,
+   "contract_rag": 0.27,
    "consistency_fraud": 0.03,
-   "arbiter": 0.07,
+   "ml_fraud": 0.01,
+   "arbiter": 0.08,
    "letter": 0.01,
-   "total": 3.56
+   "total": 4.94
   },
   "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 16 days after the policy start. The claim was declared 47 days after the incident. High declared amount (11437 EUR).",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 10500.0,
   "estimate_amount_pred": 10500.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.007
  },
  {
   "claim_id": "CLM-GEN-026-129",
@@ -6030,23 +6286,25 @@
   "exp_amount": null,
   "pred_amount": 3650.0,
   "error_states": [],
-  "latency_ms": 3.3,
+  "latency_ms": 6.17,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 1.79,
-   "contract_rag": 0.3,
-   "consistency_fraud": 0.05,
-   "arbiter": 0.08,
+   "intake": 0.18,
+   "form_agent": 0.1,
+   "specialists_parallel": 3.9,
+   "contract_rag": 0.37,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.13,
    "letter": 0.01,
-   "total": 3.3
+   "total": 6.17
   },
   "explanation": "Covered collision. Eligible amount = estimate 3650 EUR - deductible 0 EUR = 3650 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3650.0,
   "estimate_amount_pred": 3650.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.297
  },
  {
   "claim_id": "CLM-GEN-026-130",
@@ -6079,23 +6337,25 @@
   "exp_amount": null,
   "pred_amount": 2550.0,
   "error_states": [],
-  "latency_ms": 4.96,
+  "latency_ms": 4.54,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 2.51,
-   "contract_rag": 1.17,
-   "consistency_fraud": 0.03,
+   "intake": 0.12,
+   "form_agent": 0.13,
+   "specialists_parallel": 2.87,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.02,
    "arbiter": 0.08,
-   "letter": 0.02,
-   "total": 4.96
+   "letter": 0.01,
+   "total": 4.54
   },
   "explanation": "Covered collision. Eligible amount = estimate 3050 EUR - deductible 500 EUR = 2550 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 3050.0,
   "estimate_amount_pred": 3050.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.192
  },
  {
   "claim_id": "CLM-GEN-026-131",
@@ -6128,23 +6388,25 @@
   "exp_amount": null,
   "pred_amount": 1000.0,
   "error_states": [],
-  "latency_ms": 3.05,
+  "latency_ms": 3.0,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.1,
-   "specialists_parallel": 1.34,
-   "contract_rag": 0.37,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.09,
+   "intake": 0.15,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.16,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.04,
+   "arbiter": 0.1,
    "letter": 0.01,
-   "total": 3.05
+   "total": 3.0
   },
   "explanation": "Covered collision. Eligible amount = estimate 1750 EUR - deductible 750 EUR = 1000 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 1750.0,
   "estimate_amount_pred": 1750.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.192
  },
  {
   "claim_id": "CLM-GEN-026-132",
@@ -6177,23 +6439,25 @@
   "exp_amount": null,
   "pred_amount": 5400.0,
   "error_states": [],
-  "latency_ms": 2.65,
+  "latency_ms": 3.02,
   "timings": {
-   "intake": 0.14,
+   "intake": 0.13,
    "form_agent": 0.1,
-   "specialists_parallel": 1.1,
+   "specialists_parallel": 1.33,
    "contract_rag": 0.29,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.08,
-   "letter": 0.01,
-   "total": 2.65
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.11,
+   "letter": 0.02,
+   "total": 3.02
   },
   "explanation": "Covered collision. Eligible amount = estimate 5900 EUR - deductible 500 EUR = 5400 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5900.0,
   "estimate_amount_pred": 5900.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.214
  },
  {
   "claim_id": "CLM-GEN-026-133",
@@ -6226,23 +6490,25 @@
   "exp_amount": null,
   "pred_amount": 4800.0,
   "error_states": [],
-  "latency_ms": 4.03,
+  "latency_ms": 4.97,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.09,
-   "specialists_parallel": 2.47,
-   "contract_rag": 0.31,
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.38,
+   "contract_rag": 0.44,
    "consistency_fraud": 0.03,
-   "arbiter": 0.12,
-   "letter": 0.01,
-   "total": 4.03
+   "ml_fraud": 0.02,
+   "arbiter": 0.63,
+   "letter": 0.03,
+   "total": 4.97
   },
   "explanation": "Covered collision. Eligible amount = estimate 5100 EUR - deductible 300 EUR = 4800 EUR.",
   "agent_errors": [],
   "schema_errors": 0,
   "estimate_amount_truth": 5100.0,
   "estimate_amount_pred": 5100.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.362
  },
  {
   "claim_id": "CLM-GEN-026-134",
@@ -6266,12 +6532,12 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 0.2,
+  "latency_ms": 0.28,
   "timings": {
-   "intake": 0.05,
-   "arbiter": 0.02,
+   "intake": 0.07,
+   "arbiter": 0.03,
    "letter": 0.01,
-   "total": 0.2
+   "total": 0.28
   },
   "explanation": "Invalid claim file: Claim does not match the expected schema: estimated_amount_eur",
   "agent_errors": [
@@ -6283,7 +6549,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": null
  },
  {
   "claim_id": "CLM-GEN-026-135",
@@ -6307,12 +6574,12 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 0.13,
+  "latency_ms": 0.17,
   "timings": {
-   "intake": 0.02,
-   "arbiter": 0.01,
+   "intake": 0.03,
+   "arbiter": 0.02,
    "letter": 0.01,
-   "total": 0.13
+   "total": 0.17
   },
   "explanation": "Invalid claim file: Claim does not match the expected schema: estimated_amount_eur",
   "agent_errors": [
@@ -6324,7 +6591,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": null
  },
  {
   "claim_id": "CLM-GEN-026-136",
@@ -6348,12 +6616,12 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 0.12,
+  "latency_ms": 0.19,
   "timings": {
    "intake": 0.02,
-   "arbiter": 0.01,
-   "letter": 0.0,
-   "total": 0.12
+   "arbiter": 0.02,
+   "letter": 0.04,
+   "total": 0.19
   },
   "explanation": "Invalid claim file: Claim does not match the expected schema: policy_id",
   "agent_errors": [
@@ -6365,7 +6633,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": null
  },
  {
   "claim_id": "CLM-GEN-026-137",
@@ -6389,12 +6658,12 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 0.13,
+  "latency_ms": 0.17,
   "timings": {
    "intake": 0.02,
-   "arbiter": 0.01,
-   "letter": 0.0,
-   "total": 0.13
+   "arbiter": 0.03,
+   "letter": 0.01,
+   "total": 0.17
   },
   "explanation": "Invalid claim file: Claim does not match the expected schema: incident.date",
   "agent_errors": [
@@ -6406,7 +6675,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": null,
   "estimate_amount_pred": null,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": null
  },
  {
   "claim_id": "CLM-GEN-026-138",
@@ -6432,16 +6702,17 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 5.33,
+  "latency_ms": 5.0,
   "timings": {
-   "intake": 0.18,
-   "form_agent": 0.09,
-   "specialists_parallel": 3.25,
-   "contract_rag": 0.28,
+   "intake": 0.16,
+   "form_agent": 0.13,
+   "specialists_parallel": 3.16,
+   "contract_rag": 0.37,
    "consistency_fraud": 0.02,
-   "arbiter": 0.23,
+   "ml_fraud": 0.02,
+   "arbiter": 0.16,
    "letter": 0.02,
-   "total": 5.33
+   "total": 5.0
   },
   "explanation": "The policy referenced by the claim is unknown; a handler must identify it.",
   "agent_errors": [
@@ -6453,7 +6724,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 5050.0,
   "estimate_amount_pred": 5050.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.279
  },
  {
   "claim_id": "CLM-GEN-026-139",
@@ -6479,16 +6751,17 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 4.0,
+  "latency_ms": 5.17,
   "timings": {
-   "intake": 0.12,
+   "intake": 0.15,
    "form_agent": 0.13,
-   "specialists_parallel": 2.57,
-   "contract_rag": 0.25,
-   "consistency_fraud": 0.02,
-   "arbiter": 0.06,
-   "letter": 0.01,
-   "total": 4.0
+   "specialists_parallel": 3.45,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "ml_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.02,
+   "total": 5.17
   },
   "explanation": "The policy referenced by the claim is unknown; a handler must identify it.",
   "agent_errors": [
@@ -6500,7 +6773,8 @@
   "schema_errors": 0,
   "estimate_amount_truth": 3400.0,
   "estimate_amount_pred": 3400.0,
-  "attachment_format": "pdf"
+  "attachment_format": "pdf",
+  "ml_probability": 0.301
  },
  {
   "claim_id": "CLM-GEN-026-140",
@@ -6526,16 +6800,17 @@
    "invalid_input",
    "needs_human_review"
   ],
-  "latency_ms": 2.71,
+  "latency_ms": 3.46,
   "timings": {
-   "intake": 0.11,
-   "form_agent": 0.13,
-   "specialists_parallel": 0.88,
-   "contract_rag": 0.38,
-   "consistency_fraud": 0.03,
-   "arbiter": 0.12,
-   "letter": 0.02,
-   "total": 2.71
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.8,
+   "contract_rag": 0.45,
+   "consistency_fraud": 0.02,
+   "ml_fraud": 0.01,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 3.46
   },
   "explanation": "The policy referenced by the claim is unknown; a handler must identify it.",
   "agent_errors": [
@@ -6547,6 +6822,7 @@
   "schema_errors": 0,
   "estimate_amount_truth": 3200.0,
   "estimate_amount_pred": 3200.0,
-  "attachment_format": "txt"
+  "attachment_format": "txt",
+  "ml_probability": 0.242
  }
 ]

@@ -248,7 +248,29 @@
   "fraud": {
     "score": 0,
     "signals": [],
-    "signal_details": []
+    "signal_details": [],
+    "ml_model": {
+      "probability": 0.16,
+      "top_factors": [
+        {
+          "factor": "size of the amount gap",
+          "effect": "lowers",
+          "weight": -0.57
+        },
+        {
+          "factor": "estimate dated before the incident",
+          "effect": "lowers",
+          "weight": -0.28
+        },
+        {
+          "factor": "recent policy",
+          "effect": "raises",
+          "weight": 0.23
+        }
+      ],
+      "model": "fraud_logreg_v1",
+      "role": "advisory: the decision is taken by the deterministic rules"
+    }
   },
   "consistency": {
     "status": "consistent",

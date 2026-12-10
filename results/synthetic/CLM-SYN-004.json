@@ -25,6 +25,24 @@
           "C-02"
         ]
       }
+    ],
+    "ml_fraud_probability": 0.18,
+    "ml_top_factors": [
+      {
+        "factor": "size of the amount gap",
+        "effect": "lowers",
+        "weight": -0.57
+      },
+      {
+        "factor": "estimate dated before the incident",
+        "effect": "lowers",
+        "weight": -0.28
+      },
+      {
+        "factor": "recent policy",
+        "effect": "raises",
+        "weight": 0.23
+      }
     ]
   },
   "evidence_store": {
@@ -242,7 +260,29 @@
     "fraud": {
       "score": 0,
       "signals": [],
-      "signal_details": []
+      "signal_details": [],
+      "ml_model": {
+        "probability": 0.18,
+        "top_factors": [
+          {
+            "factor": "size of the amount gap",
+            "effect": "lowers",
+            "weight": -0.57
+          },
+          {
+            "factor": "estimate dated before the incident",
+            "effect": "lowers",
+            "weight": -0.28
+          },
+          {
+            "factor": "recent policy",
+            "effect": "raises",
+            "weight": 0.23
+          }
+        ],
+        "model": "fraud_logreg_v1",
+        "role": "advisory: the decision is taken by the deterministic rules"
+      }
     },
     "consistency": {
       "status": "ambiguous",
@@ -262,17 +302,19 @@
     "intake: valid=True, attachments=1, errors=[]",
     "document_agent: ../sample-claim/repair-estimate.txt -> 4 evidence(s), errors=[]",
     "fraud: score=0 consistency=ambiguous",
+    "ml_fraud: probability=0.18 (advisory)",
     "evidence_store: 16 evidences, schema_errors=0",
     "arbiter: decision=not_covered route=automatic"
   ],
   "timings_ms": {
-    "intake": 0.08,
-    "form_agent": 0.11,
-    "specialists_parallel": 1.04,
-    "contract_rag": 0.37,
-    "consistency_fraud": 0.04,
+    "intake": 0.1,
+    "form_agent": 0.09,
+    "specialists_parallel": 0.85,
+    "contract_rag": 0.29,
+    "consistency_fraud": 0.02,
+    "ml_fraud": 0.01,
     "arbiter": 0.08,
     "letter": 0.01,
-    "total": 2.7
+    "total": 2.47
   }
 }
