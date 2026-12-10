@@ -1,0 +1,51 @@
+{
+  "claim_id": "CLM-SYN-001",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "fraud_signals": [],
+  "eligible_amount_eur": 1550.0,
+  "citations": [
+    "ev-form-incident-date",
+    "ev-form-incident-type",
+    "ev-policy-period",
+    "ev-policy-coverage",
+    "ev-pdf-repair-estimate-amount",
+    "ev-image-damage-left-side",
+    "ev-policy-deductible",
+    "C-01",
+    "C-05"
+  ],
+  "confidence": 0.9,
+  "needs_human_review": false,
+  "error_states": [],
+  "explanation": "Covered collision. Eligible amount = estimate 1850 EUR - deductible 300 EUR = 1550 EUR.",
+  "reasoning": [
+    {
+      "statement": "The incident (collision) falls within the policy period and the 'collision_damage' guarantee.",
+      "cites": [
+        "ev-form-incident-date",
+        "ev-form-incident-type",
+        "ev-policy-period",
+        "ev-policy-coverage",
+        "C-01"
+      ]
+    },
+    {
+      "statement": "The damage is documented by the image and the estimate (1850 EUR).",
+      "cites": [
+        "ev-pdf-repair-estimate-amount",
+        "ev-image-damage-left-side"
+      ]
+    },
+    {
+      "statement": "Clause C-05: the deductible of 300 EUR is subtracted: eligible amount 1550 EUR.",
+      "cites": [
+        "ev-pdf-repair-estimate-amount",
+        "ev-policy-deductible",
+        "C-05"
+      ]
+    }
+  ]
+}
