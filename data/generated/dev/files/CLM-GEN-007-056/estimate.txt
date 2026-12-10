@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-728
+Damaged area: front bumper
+Labour: 2,180.00 EUR
+Total amount: 5,450.00 EUR
+Quote date: 16/03/2026

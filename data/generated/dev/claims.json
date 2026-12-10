@@ -1,0 +1,1375 @@
+[
+ {
+  "claim_id": "CLM-GEN-007-001",
+  "policy_id": "POL-GEN-007-001",
+  "incident": {
+   "date": "2026-04-09",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 3424,
+  "attachments": [
+   "files/CLM-GEN-007-001/damage.svg",
+   "files/CLM-GEN-007-001/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-09"
+ },
+ {
+  "claim_id": "CLM-GEN-007-002",
+  "policy_id": "POL-GEN-007-002",
+  "incident": {
+   "date": "2026-09-29",
+   "type": "collision",
+   "description": "Collision damaged the front left door."
+  },
+  "estimated_amount_eur": 820,
+  "attachments": [
+   "files/CLM-GEN-007-002/damage.svg",
+   "files/CLM-GEN-007-002/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-29"
+ },
+ {
+  "claim_id": "CLM-GEN-007-003",
+  "policy_id": "POL-GEN-007-003",
+  "incident": {
+   "date": "2026-07-23",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 3120,
+  "attachments": [
+   "files/CLM-GEN-007-003/damage.svg",
+   "files/CLM-GEN-007-003/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-004",
+  "policy_id": "POL-GEN-007-004",
+  "incident": {
+   "date": "2026-06-02",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, coffre endommagee."
+  },
+  "estimated_amount_eur": 4596,
+  "attachments": [
+   "files/CLM-GEN-007-004/view-other.svg",
+   "files/CLM-GEN-007-004/damage.svg",
+   "files/CLM-GEN-007-004/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-07"
+ },
+ {
+  "claim_id": "CLM-GEN-007-005",
+  "policy_id": "POL-GEN-007-005",
+  "incident": {
+   "date": "2026-04-09",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, pare-chocs avant endommagee."
+  },
+  "estimated_amount_eur": 4261,
+  "attachments": [
+   "files/CLM-GEN-007-005/damage.svg",
+   "files/CLM-GEN-007-005/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-13"
+ },
+ {
+  "claim_id": "CLM-GEN-007-006",
+  "policy_id": "POL-GEN-007-006",
+  "incident": {
+   "date": "2026-03-17",
+   "type": "collision",
+   "description": "Choc sur la portiere avant droite lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 5953,
+  "attachments": [
+   "files/CLM-GEN-007-006/view-other.svg",
+   "files/CLM-GEN-007-006/damage.svg",
+   "files/CLM-GEN-007-006/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-03-22"
+ },
+ {
+  "claim_id": "CLM-GEN-007-007",
+  "policy_id": "POL-GEN-007-007",
+  "incident": {
+   "date": "2026-04-26",
+   "type": "collision",
+   "description": "Collision a faible vitesse dans un embouteillage."
+  },
+  "estimated_amount_eur": 3600,
+  "attachments": [
+   "files/CLM-GEN-007-007/damage.svg",
+   "files/CLM-GEN-007-007/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-30"
+ },
+ {
+  "claim_id": "CLM-GEN-007-008",
+  "policy_id": "POL-GEN-007-008",
+  "incident": {
+   "date": "2026-08-23",
+   "type": "collision",
+   "description": "Collision a faible vitesse dans un embouteillage."
+  },
+  "estimated_amount_eur": 4482,
+  "attachments": [
+   "files/CLM-GEN-007-008/view-other.svg",
+   "files/CLM-GEN-007-008/damage.svg",
+   "files/CLM-GEN-007-008/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-24"
+ },
+ {
+  "claim_id": "CLM-GEN-007-009",
+  "policy_id": "POL-GEN-007-009",
+  "incident": {
+   "date": "2026-04-03",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, pare-chocs avant endommagee."
+  },
+  "estimated_amount_eur": 3690,
+  "attachments": [
+   "files/CLM-GEN-007-009/damage.svg",
+   "files/CLM-GEN-007-009/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-03"
+ },
+ {
+  "claim_id": "CLM-GEN-007-010",
+  "policy_id": "POL-GEN-007-010",
+  "incident": {
+   "date": "2026-03-30",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 4815,
+  "attachments": [
+   "files/CLM-GEN-007-010/damage.svg",
+   "files/CLM-GEN-007-010/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-03-30"
+ },
+ {
+  "claim_id": "CLM-GEN-007-011",
+  "policy_id": "POL-GEN-007-011",
+  "incident": {
+   "date": "2026-07-01",
+   "type": "collision",
+   "description": "Choc sur la pare-chocs avant lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 3464,
+  "attachments": [
+   "files/CLM-GEN-007-011/damage.svg",
+   "files/CLM-GEN-007-011/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-06"
+ },
+ {
+  "claim_id": "CLM-GEN-007-012",
+  "policy_id": "POL-GEN-007-012",
+  "incident": {
+   "date": "2026-04-08",
+   "type": "collision",
+   "description": "Choc sur la pare-chocs avant lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 5331,
+  "attachments": [
+   "files/CLM-GEN-007-012/damage.svg",
+   "files/CLM-GEN-007-012/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-12"
+ },
+ {
+  "claim_id": "CLM-GEN-007-013",
+  "policy_id": "POL-GEN-007-013",
+  "incident": {
+   "date": "2026-08-11",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 5252,
+  "attachments": [
+   "files/CLM-GEN-007-013/damage.svg",
+   "files/CLM-GEN-007-013/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-13"
+ },
+ {
+  "claim_id": "CLM-GEN-007-014",
+  "policy_id": "POL-GEN-007-014",
+  "incident": {
+   "date": "2026-06-24",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 3680,
+  "attachments": [
+   "files/CLM-GEN-007-014/damage.svg",
+   "files/CLM-GEN-007-014/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-28"
+ },
+ {
+  "claim_id": "CLM-GEN-007-015",
+  "policy_id": "POL-GEN-007-015",
+  "incident": {
+   "date": "2026-07-02",
+   "type": "collision",
+   "description": "Collision with another vehicle at a roundabout."
+  },
+  "estimated_amount_eur": 5608,
+  "attachments": [
+   "files/CLM-GEN-007-015/view-other.svg",
+   "files/CLM-GEN-007-015/damage.svg",
+   "files/CLM-GEN-007-015/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-07"
+ },
+ {
+  "claim_id": "CLM-GEN-007-016",
+  "policy_id": "POL-GEN-007-016",
+  "incident": {
+   "date": "2026-08-05",
+   "type": "collision",
+   "description": "Collision damaged the front left wing."
+  },
+  "estimated_amount_eur": 714,
+  "attachments": [
+   "files/CLM-GEN-007-016/damage.svg",
+   "files/CLM-GEN-007-016/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-05"
+ },
+ {
+  "claim_id": "CLM-GEN-007-017",
+  "policy_id": "POL-GEN-007-017",
+  "incident": {
+   "date": "2026-04-25",
+   "type": "collision",
+   "description": "Choc sur la pare-chocs arriere lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 4741,
+  "attachments": [
+   "files/CLM-GEN-007-017/damage.svg",
+   "files/CLM-GEN-007-017/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-30"
+ },
+ {
+  "claim_id": "CLM-GEN-007-018",
+  "policy_id": "POL-GEN-007-018",
+  "incident": {
+   "date": "2026-07-14",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 5409,
+  "attachments": [
+   "files/CLM-GEN-007-018/damage.svg",
+   "files/CLM-GEN-007-018/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-18"
+ },
+ {
+  "claim_id": "CLM-GEN-007-019",
+  "policy_id": "POL-GEN-007-019",
+  "incident": {
+   "date": "2026-10-14",
+   "type": "collision",
+   "description": "Choc sur la portiere avant droite lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 1286,
+  "attachments": [
+   "files/CLM-GEN-007-019/damage.svg"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-17"
+ },
+ {
+  "claim_id": "CLM-GEN-007-020",
+  "policy_id": "POL-GEN-007-020",
+  "incident": {
+   "date": "2026-06-25",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, pare-chocs arriere endommagee."
+  },
+  "estimated_amount_eur": 4723,
+  "attachments": [
+   "files/CLM-GEN-007-020/view-other.svg",
+   "files/CLM-GEN-007-020/damage.svg"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-01"
+ },
+ {
+  "claim_id": "CLM-GEN-007-021",
+  "policy_id": "POL-GEN-007-021",
+  "incident": {
+   "date": "2026-08-20",
+   "type": "collision",
+   "description": "Choc sur la portiere avant droite lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 1478,
+  "attachments": [
+   "files/CLM-GEN-007-021/view-other.svg",
+   "files/CLM-GEN-007-021/damage.svg"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-25"
+ },
+ {
+  "claim_id": "CLM-GEN-007-022",
+  "policy_id": "POL-GEN-007-022",
+  "incident": {
+   "date": "2026-10-14",
+   "type": "collision",
+   "description": "Choc sur la capot lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 3944,
+  "attachments": [
+   "files/CLM-GEN-007-022/view-other.svg",
+   "files/CLM-GEN-007-022/damage.svg"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-16"
+ },
+ {
+  "claim_id": "CLM-GEN-007-023",
+  "policy_id": "POL-GEN-007-023",
+  "incident": {
+   "date": "2026-06-22",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 3640,
+  "attachments": [
+   "files/CLM-GEN-007-023/view-other.svg",
+   "files/CLM-GEN-007-023/damage.svg"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-22"
+ },
+ {
+  "claim_id": "CLM-GEN-007-024",
+  "policy_id": "POL-GEN-007-024",
+  "incident": {
+   "date": "2026-10-05",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 4815,
+  "attachments": [
+   "files/CLM-GEN-007-024/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-07"
+ },
+ {
+  "claim_id": "CLM-GEN-007-025",
+  "policy_id": "POL-GEN-007-025",
+  "incident": {
+   "date": "2026-10-17",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 970,
+  "attachments": [
+   "files/CLM-GEN-007-025/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-20"
+ },
+ {
+  "claim_id": "CLM-GEN-007-026",
+  "policy_id": "POL-GEN-007-026",
+  "incident": {
+   "date": "2026-10-25",
+   "type": "collision",
+   "description": "Collision a faible vitesse dans un embouteillage."
+  },
+  "estimated_amount_eur": 1234,
+  "attachments": [
+   "files/CLM-GEN-007-026/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-26"
+ },
+ {
+  "claim_id": "CLM-GEN-007-027",
+  "policy_id": "POL-GEN-007-027",
+  "incident": {
+   "date": "2026-05-15",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 2005,
+  "attachments": [
+   "files/CLM-GEN-007-027/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-05-19"
+ },
+ {
+  "claim_id": "CLM-GEN-007-028",
+  "policy_id": "POL-GEN-007-028",
+  "incident": {
+   "date": "2026-10-27",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 3527,
+  "attachments": [],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-29"
+ },
+ {
+  "claim_id": "CLM-GEN-007-029",
+  "policy_id": "POL-GEN-007-029",
+  "incident": {
+   "date": "2026-06-13",
+   "type": "collision",
+   "description": "Impact on the front left wing at low speed."
+  },
+  "estimated_amount_eur": 2148,
+  "attachments": [],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-18"
+ },
+ {
+  "claim_id": "CLM-GEN-007-030",
+  "policy_id": "POL-GEN-007-030",
+  "incident": {
+   "date": "2026-08-02",
+   "type": "collision",
+   "description": "Collision damaged the rear bumper."
+  },
+  "estimated_amount_eur": 2140,
+  "attachments": [
+   "files/CLM-GEN-007-030/damage.svg",
+   "files/CLM-GEN-007-030/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-04"
+ },
+ {
+  "claim_id": "CLM-GEN-007-031",
+  "policy_id": "POL-GEN-007-031",
+  "incident": {
+   "date": "2026-10-24",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, aile avant gauche endommagee."
+  },
+  "estimated_amount_eur": 3605,
+  "attachments": [
+   "files/CLM-GEN-007-031/damage.svg",
+   "files/CLM-GEN-007-031/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-032",
+  "policy_id": "POL-GEN-007-032",
+  "incident": {
+   "date": "2026-04-19",
+   "type": "collision",
+   "description": "Collision with another vehicle at a roundabout."
+  },
+  "estimated_amount_eur": 5708,
+  "attachments": [
+   "files/CLM-GEN-007-032/view-other.svg",
+   "files/CLM-GEN-007-032/damage.svg",
+   "files/CLM-GEN-007-032/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-22"
+ },
+ {
+  "claim_id": "CLM-GEN-007-033",
+  "policy_id": "POL-GEN-007-033",
+  "incident": {
+   "date": "2026-05-08",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 1070,
+  "attachments": [
+   "files/CLM-GEN-007-033/view-other.svg",
+   "files/CLM-GEN-007-033/damage.svg",
+   "files/CLM-GEN-007-033/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-05-13"
+ },
+ {
+  "claim_id": "CLM-GEN-007-034",
+  "policy_id": "POL-GEN-007-034",
+  "incident": {
+   "date": "2026-09-05",
+   "type": "collision",
+   "description": "Collision with another vehicle at a roundabout."
+  },
+  "estimated_amount_eur": 4893,
+  "attachments": [
+   "files/CLM-GEN-007-034/photo.jpg",
+   "files/CLM-GEN-007-034/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-05"
+ },
+ {
+  "claim_id": "CLM-GEN-007-035",
+  "policy_id": "POL-GEN-007-035",
+  "incident": {
+   "date": "2026-07-04",
+   "type": "collision",
+   "description": "Collision with another vehicle at a roundabout."
+  },
+  "estimated_amount_eur": 2369,
+  "attachments": [
+   "files/CLM-GEN-007-035/photo.jpg",
+   "files/CLM-GEN-007-035/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-06"
+ },
+ {
+  "claim_id": "CLM-GEN-007-036",
+  "policy_id": "POL-GEN-007-036",
+  "incident": {
+   "date": "2026-09-17",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 3507,
+  "attachments": [
+   "files/CLM-GEN-007-036/photo.jpg",
+   "files/CLM-GEN-007-036/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-20"
+ },
+ {
+  "claim_id": "CLM-GEN-007-037",
+  "policy_id": "POL-GEN-007-037",
+  "incident": {
+   "date": "2026-03-17",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 5209,
+  "attachments": [
+   "files/CLM-GEN-007-037/photo.jpg",
+   "files/CLM-GEN-007-037/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-03-23"
+ },
+ {
+  "claim_id": "CLM-GEN-007-038",
+  "policy_id": "POL-GEN-007-038",
+  "incident": {
+   "date": "2026-06-30",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 4845,
+  "attachments": [
+   "files/CLM-GEN-007-038/damage.svg",
+   "files/CLM-GEN-007-038/estimate.txt",
+   "files/CLM-GEN-007-038/estimate-missing.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-04"
+ },
+ {
+  "claim_id": "CLM-GEN-007-039",
+  "policy_id": "POL-GEN-007-039",
+  "incident": {
+   "date": "2026-06-04",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, capot endommagee."
+  },
+  "estimated_amount_eur": 5420,
+  "attachments": [
+   "files/CLM-GEN-007-039/damage.svg",
+   "files/CLM-GEN-007-039/estimate.pdf",
+   "files/CLM-GEN-007-039/estimate-missing.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-09"
+ },
+ {
+  "claim_id": "CLM-GEN-007-040",
+  "policy_id": "POL-GEN-007-040",
+  "incident": {
+   "date": "2026-07-15",
+   "type": "collision",
+   "description": "Collision a faible vitesse dans un embouteillage."
+  },
+  "estimated_amount_eur": 1783,
+  "attachments": [
+   "files/CLM-GEN-007-040/damage.svg",
+   "files/CLM-GEN-007-040/estimate.pdf",
+   "files/CLM-GEN-007-040/estimate-missing.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-16"
+ },
+ {
+  "claim_id": "CLM-GEN-007-041",
+  "policy_id": "POL-GEN-007-041",
+  "incident": {
+   "date": "2026-07-21",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, aile arriere droite endommagee."
+  },
+  "estimated_amount_eur": 4460,
+  "attachments": [
+   "files/CLM-GEN-007-041/damage.svg",
+   "files/CLM-GEN-007-041/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-21"
+ },
+ {
+  "claim_id": "CLM-GEN-007-042",
+  "policy_id": "POL-GEN-007-042",
+  "incident": {
+   "date": "2026-07-19",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 3000,
+  "attachments": [
+   "files/CLM-GEN-007-042/damage.svg",
+   "files/CLM-GEN-007-042/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-21"
+ },
+ {
+  "claim_id": "CLM-GEN-007-043",
+  "policy_id": "POL-GEN-007-043",
+  "incident": {
+   "date": "2026-07-24",
+   "type": "collision",
+   "description": "Choc sur la aile arriere droite lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 3114,
+  "attachments": [
+   "files/CLM-GEN-007-043/damage.svg",
+   "files/CLM-GEN-007-043/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-25"
+ },
+ {
+  "claim_id": "CLM-GEN-007-044",
+  "policy_id": "POL-GEN-007-044",
+  "incident": {
+   "date": "2026-07-20",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, pare-chocs avant endommagee."
+  },
+  "estimated_amount_eur": 2165,
+  "attachments": [
+   "files/CLM-GEN-007-044/damage.svg",
+   "files/CLM-GEN-007-044/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-20"
+ },
+ {
+  "claim_id": "CLM-GEN-007-045",
+  "policy_id": "POL-GEN-007-045",
+  "incident": {
+   "date": "2026-10-11",
+   "type": "collision",
+   "description": "Choc sur la pare-chocs arriere lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 2654,
+  "attachments": [
+   "files/CLM-GEN-007-045/damage.svg",
+   "files/CLM-GEN-007-045/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-11"
+ },
+ {
+  "claim_id": "CLM-GEN-007-046",
+  "policy_id": "POL-GEN-007-046",
+  "incident": {
+   "date": "2026-10-03",
+   "type": "mechanical_failure",
+   "description": "Panne moteur sur autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 4656,
+  "attachments": [
+   "files/CLM-GEN-007-046/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-04"
+ },
+ {
+  "claim_id": "CLM-GEN-007-047",
+  "policy_id": "POL-GEN-007-047",
+  "incident": {
+   "date": "2026-04-25",
+   "type": "mechanical_failure",
+   "description": "Panne moteur sur autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 2617,
+  "attachments": [
+   "files/CLM-GEN-007-047/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-28"
+ },
+ {
+  "claim_id": "CLM-GEN-007-048",
+  "policy_id": "POL-GEN-007-048",
+  "incident": {
+   "date": "2026-10-12",
+   "type": "mechanical_failure",
+   "description": "Panne moteur sur autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 2859,
+  "attachments": [
+   "files/CLM-GEN-007-048/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-14"
+ },
+ {
+  "claim_id": "CLM-GEN-007-049",
+  "policy_id": "POL-GEN-007-049",
+  "incident": {
+   "date": "2026-10-11",
+   "type": "mechanical_failure",
+   "description": "Gearbox breakdown while driving."
+  },
+  "estimated_amount_eur": 2787,
+  "attachments": [
+   "files/CLM-GEN-007-049/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-16"
+ },
+ {
+  "claim_id": "CLM-GEN-007-050",
+  "policy_id": "POL-GEN-007-050",
+  "incident": {
+   "date": "2026-07-10",
+   "type": "mechanical_failure",
+   "description": "Gearbox breakdown while driving."
+  },
+  "estimated_amount_eur": 3019,
+  "attachments": [
+   "files/CLM-GEN-007-050/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-12"
+ },
+ {
+  "claim_id": "CLM-GEN-007-051",
+  "policy_id": "POL-GEN-007-051",
+  "incident": {
+   "date": "2026-05-30",
+   "type": "theft",
+   "description": "Vehicle stolen from the street overnight."
+  },
+  "estimated_amount_eur": 3739,
+  "attachments": [],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-05"
+ },
+ {
+  "claim_id": "CLM-GEN-007-052",
+  "policy_id": "POL-GEN-007-052",
+  "incident": {
+   "date": "2026-04-07",
+   "type": "theft",
+   "description": "Vehicle stolen from the street overnight."
+  },
+  "estimated_amount_eur": 4617,
+  "attachments": [],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-11"
+ },
+ {
+  "claim_id": "CLM-GEN-007-053",
+  "policy_id": "POL-GEN-007-053",
+  "incident": {
+   "date": "2026-07-28",
+   "type": "theft",
+   "description": "Vol du vehicule devant le domicile."
+  },
+  "estimated_amount_eur": 6128,
+  "attachments": [],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-29"
+ },
+ {
+  "claim_id": "CLM-GEN-007-054",
+  "policy_id": "POL-GEN-007-054",
+  "incident": {
+   "date": "2026-09-12",
+   "type": "collision",
+   "description": "Collision damaged the front left door."
+  },
+  "estimated_amount_eur": 922,
+  "attachments": [
+   "files/CLM-GEN-007-054/view-other.svg",
+   "files/CLM-GEN-007-054/damage.svg",
+   "files/CLM-GEN-007-054/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-14"
+ },
+ {
+  "claim_id": "CLM-GEN-007-055",
+  "policy_id": "POL-GEN-007-055",
+  "incident": {
+   "date": "2026-09-25",
+   "type": "collision",
+   "description": "Choc sur la portiere avant droite lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 5253,
+  "attachments": [
+   "files/CLM-GEN-007-055/damage.svg",
+   "files/CLM-GEN-007-055/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-26"
+ },
+ {
+  "claim_id": "CLM-GEN-007-056",
+  "policy_id": "POL-GEN-007-056",
+  "incident": {
+   "date": "2026-04-15",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, pare-chocs avant endommagee."
+  },
+  "estimated_amount_eur": 6793,
+  "attachments": [
+   "files/CLM-GEN-007-056/view-other.svg",
+   "files/CLM-GEN-007-056/damage.svg",
+   "files/CLM-GEN-007-056/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-17"
+ },
+ {
+  "claim_id": "CLM-GEN-007-057",
+  "policy_id": "POL-GEN-007-057",
+  "incident": {
+   "date": "2026-04-11",
+   "type": "collision",
+   "description": "Choc sur la pare-chocs avant lors d'une manoeuvre."
+  },
+  "estimated_amount_eur": 6133,
+  "attachments": [
+   "files/CLM-GEN-007-057/damage.svg",
+   "files/CLM-GEN-007-057/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-14"
+ },
+ {
+  "claim_id": "CLM-GEN-007-058",
+  "policy_id": "POL-GEN-007-058",
+  "incident": {
+   "date": "2026-09-07",
+   "type": "collision",
+   "description": "Collision damaged the rear right wing."
+  },
+  "estimated_amount_eur": 2739,
+  "attachments": [
+   "files/CLM-GEN-007-058/view-other.svg",
+   "files/CLM-GEN-007-058/damage.svg",
+   "files/CLM-GEN-007-058/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-11"
+ },
+ {
+  "claim_id": "CLM-GEN-007-059",
+  "policy_id": "POL-GEN-007-059",
+  "incident": {
+   "date": "2026-04-09",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 2853,
+  "attachments": [
+   "files/CLM-GEN-007-059/view-other.svg",
+   "files/CLM-GEN-007-059/damage.svg",
+   "files/CLM-GEN-007-059/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-13"
+ },
+ {
+  "claim_id": "CLM-GEN-007-060",
+  "policy_id": "POL-GEN-007-060",
+  "incident": {
+   "date": "2026-07-15",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 7597,
+  "attachments": [
+   "files/CLM-GEN-007-060/damage.svg",
+   "files/CLM-GEN-007-060/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-18"
+ },
+ {
+  "claim_id": "CLM-GEN-007-061",
+  "policy_id": "POL-GEN-007-061",
+  "incident": {
+   "date": "2026-03-17",
+   "type": "collision",
+   "description": "Impact on the front bumper at low speed."
+  },
+  "estimated_amount_eur": 18222,
+  "attachments": [
+   "files/CLM-GEN-007-061/damage.svg",
+   "files/CLM-GEN-007-061/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-03-19"
+ },
+ {
+  "claim_id": "CLM-GEN-007-062",
+  "policy_id": "POL-GEN-007-062",
+  "incident": {
+   "date": "2026-07-25",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 8949,
+  "attachments": [
+   "files/CLM-GEN-007-062/damage.svg",
+   "files/CLM-GEN-007-062/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-28"
+ },
+ {
+  "claim_id": "CLM-GEN-007-063",
+  "policy_id": "POL-GEN-007-063",
+  "incident": {
+   "date": "2026-10-05",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 8999,
+  "attachments": [
+   "files/CLM-GEN-007-063/view-other.svg",
+   "files/CLM-GEN-007-063/damage.svg",
+   "files/CLM-GEN-007-063/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-10"
+ },
+ {
+  "claim_id": "CLM-GEN-007-064",
+  "policy_id": "POL-GEN-007-064",
+  "incident": {
+   "date": "2026-03-26",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 5769,
+  "attachments": [
+   "files/CLM-GEN-007-064/view-other.svg",
+   "files/CLM-GEN-007-064/damage.svg",
+   "files/CLM-GEN-007-064/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-03-30"
+ },
+ {
+  "claim_id": "CLM-GEN-007-065",
+  "policy_id": "POL-GEN-007-065",
+  "incident": {
+   "date": "2026-10-16",
+   "type": "collision",
+   "description": "Collision a faible vitesse dans un embouteillage."
+  },
+  "estimated_amount_eur": 1284,
+  "attachments": [
+   "files/CLM-GEN-007-065/damage.svg",
+   "files/CLM-GEN-007-065/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-21"
+ },
+ {
+  "claim_id": "CLM-GEN-007-066",
+  "policy_id": "POL-GEN-007-066",
+  "incident": {
+   "date": "2026-04-26",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 2087,
+  "attachments": [
+   "files/CLM-GEN-007-066/damage.svg",
+   "files/CLM-GEN-007-066/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-067",
+  "policy_id": "POL-GEN-007-067",
+  "incident": {
+   "date": "2026-08-16",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 6472,
+  "attachments": [
+   "files/CLM-GEN-007-067/damage.svg",
+   "files/CLM-GEN-007-067/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-20"
+ },
+ {
+  "claim_id": "CLM-GEN-007-068",
+  "policy_id": "POL-GEN-007-068",
+  "incident": {
+   "date": "2026-08-04",
+   "type": "collision",
+   "description": "Collision while parking."
+  },
+  "estimated_amount_eur": 14299,
+  "attachments": [
+   "files/CLM-GEN-007-068/view-other.svg",
+   "files/CLM-GEN-007-068/damage.svg",
+   "files/CLM-GEN-007-068/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-10"
+ },
+ {
+  "claim_id": "CLM-GEN-007-069",
+  "policy_id": "POL-GEN-007-069",
+  "incident": {
+   "date": "2026-06-26",
+   "type": "collision",
+   "description": "Impact on the front bumper at low speed."
+  },
+  "estimated_amount_eur": 7332,
+  "attachments": [
+   "files/CLM-GEN-007-069/view-other.svg",
+   "files/CLM-GEN-007-069/damage.svg",
+   "files/CLM-GEN-007-069/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-06-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-070",
+  "policy_id": "POL-GEN-007-070",
+  "incident": {
+   "date": "2026-10-24",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 13387,
+  "attachments": [
+   "files/CLM-GEN-007-070/view-other.svg",
+   "files/CLM-GEN-007-070/damage.svg",
+   "files/CLM-GEN-007-070/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-28"
+ },
+ {
+  "claim_id": "CLM-GEN-007-071",
+  "policy_id": "POL-GEN-007-071",
+  "incident": {
+   "date": "2026-09-26",
+   "type": "collision",
+   "description": "Severe impact, the front left wing is heavily damaged."
+  },
+  "estimated_amount_eur": 974,
+  "attachments": [
+   "files/CLM-GEN-007-071/view-other.svg",
+   "files/CLM-GEN-007-071/damage.svg",
+   "files/CLM-GEN-007-071/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-02"
+ },
+ {
+  "claim_id": "CLM-GEN-007-072",
+  "policy_id": "POL-GEN-007-072",
+  "incident": {
+   "date": "2026-08-18",
+   "type": "collision",
+   "description": "Major damage after a collision on the trunk."
+  },
+  "estimated_amount_eur": 1001,
+  "attachments": [
+   "files/CLM-GEN-007-072/damage.svg",
+   "files/CLM-GEN-007-072/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-24"
+ },
+ {
+  "claim_id": "CLM-GEN-007-073",
+  "policy_id": "POL-GEN-007-073",
+  "incident": {
+   "date": "2026-09-23",
+   "type": "collision",
+   "description": "Degats majeurs suite a un choc sur la pare-chocs avant."
+  },
+  "estimated_amount_eur": 1657,
+  "attachments": [
+   "files/CLM-GEN-007-073/view-other.svg",
+   "files/CLM-GEN-007-073/damage.svg",
+   "files/CLM-GEN-007-073/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-28"
+ },
+ {
+  "claim_id": "CLM-GEN-007-074",
+  "policy_id": "POL-GEN-007-074",
+  "incident": {
+   "date": "2026-04-22",
+   "type": "collision",
+   "description": "Collision a faible vitesse dans un embouteillage."
+  },
+  "estimated_amount_eur": 797,
+  "attachments": [
+   "files/CLM-GEN-007-074/damage.svg",
+   "files/CLM-GEN-007-074/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-075",
+  "policy_id": "POL-GEN-007-075",
+  "incident": {
+   "date": "2026-10-24",
+   "type": "collision",
+   "description": "Impact on the front left wing at low speed."
+  },
+  "estimated_amount_eur": 2532,
+  "attachments": [
+   "files/CLM-GEN-007-075/damage.svg",
+   "files/CLM-GEN-007-075/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-076",
+  "policy_id": "POL-GEN-007-076",
+  "incident": {
+   "date": "2026-08-28",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 3021,
+  "attachments": [
+   "files/CLM-GEN-007-076/view-other.svg",
+   "files/CLM-GEN-007-076/damage.svg",
+   "files/CLM-GEN-007-076/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-02"
+ },
+ {
+  "claim_id": "CLM-GEN-007-077",
+  "policy_id": "POL-GEN-007-077",
+  "incident": {
+   "date": "2026-09-15",
+   "type": "collision",
+   "description": "Choc avec un poteau en sortant du parking."
+  },
+  "estimated_amount_eur": 10250,
+  "attachments": [
+   "files/CLM-GEN-007-077/damage.svg",
+   "files/CLM-GEN-007-077/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-11-18"
+ },
+ {
+  "claim_id": "CLM-GEN-007-078",
+  "policy_id": "POL-GEN-007-078",
+  "incident": {
+   "date": "2026-10-03",
+   "type": "collision",
+   "description": "Collision with another vehicle at a roundabout."
+  },
+  "estimated_amount_eur": 12419,
+  "attachments": [
+   "files/CLM-GEN-007-078/damage.svg",
+   "files/CLM-GEN-007-078/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-11-24"
+ },
+ {
+  "claim_id": "CLM-GEN-007-079",
+  "policy_id": "POL-GEN-007-079",
+  "incident": {
+   "date": "2026-05-19",
+   "type": "collision",
+   "description": "Collision damaged the front left door."
+  },
+  "estimated_amount_eur": 12896,
+  "attachments": [
+   "files/CLM-GEN-007-079/damage.svg",
+   "files/CLM-GEN-007-079/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-07-16"
+ },
+ {
+  "claim_id": "CLM-GEN-007-080",
+  "policy_id": "POL-GEN-007-080",
+  "incident": {
+   "date": "2026-09-04",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, portiere avant gauche endommagee."
+  },
+  "estimated_amount_eur": 5523,
+  "attachments": [
+   "files/CLM-GEN-007-080/view-other.svg",
+   "files/CLM-GEN-007-080/damage.svg",
+   "files/CLM-GEN-007-080/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-10"
+ },
+ {
+  "claim_id": "CLM-GEN-007-081",
+  "policy_id": "POL-GEN-007-081",
+  "incident": {
+   "date": "2026-10-12",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, aile arriere droite endommagee."
+  },
+  "estimated_amount_eur": 967,
+  "attachments": [
+   "files/CLM-GEN-007-081/view-other.svg",
+   "files/CLM-GEN-007-081/damage.svg",
+   "files/CLM-GEN-007-081/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-10-18"
+ },
+ {
+  "claim_id": "CLM-GEN-007-082",
+  "policy_id": "POL-GEN-007-082",
+  "incident": {
+   "date": "2026-09-23",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 1961,
+  "attachments": [
+   "files/CLM-GEN-007-082/damage.svg",
+   "files/CLM-GEN-007-082/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-29"
+ },
+ {
+  "claim_id": "CLM-GEN-007-083",
+  "policy_id": "POL-GEN-007-083",
+  "incident": {
+   "type": "collision",
+   "description": "Collision damaged the hood."
+  },
+  "estimated_amount_eur": 2789,
+  "attachments": [
+   "files/CLM-GEN-007-083/damage.svg",
+   "files/CLM-GEN-007-083/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-04-15"
+ },
+ {
+  "claim_id": "CLM-GEN-007-084",
+  "policy_id": "POL-GEN-007-084",
+  "incident": {
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 1475,
+  "attachments": [
+   "files/CLM-GEN-007-084/view-other.svg",
+   "files/CLM-GEN-007-084/damage.svg",
+   "files/CLM-GEN-007-084/estimate.pdf"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-27"
+ },
+ {
+  "claim_id": "CLM-GEN-007-085",
+  "policy_id": "POL-GEN-007-085",
+  "incident": {
+   "date": "2026-09-30",
+   "type": "collision",
+   "description": "Accrochage avec un autre vehicule, portiere avant gauche endommagee."
+  },
+  "estimated_amount_eur": 3941,
+  "attachments": [
+   "files/CLM-GEN-007-085/damage.svg",
+   "files/CLM-GEN-007-085/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-09-30"
+ },
+ {
+  "claim_id": "CLM-GEN-007-086",
+  "policy_id": "POL-GEN-007-086",
+  "incident": {
+   "date": "2026-08-02",
+   "type": "collision",
+   "description": "Accrochage lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 6068,
+  "attachments": [
+   "files/CLM-GEN-007-086/damage.svg",
+   "files/CLM-GEN-007-086/estimate.txt"
+  ],
+  "reported_by": "policyholder",
+  "declared_at": "2026-08-02"
+ }
+]

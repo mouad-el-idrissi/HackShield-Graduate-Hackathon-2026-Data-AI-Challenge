@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-522
+Vehicule: modele fictif
+Zone: aile avant gauche
+Montant total TTC: 3350 EUR
+Date du devis: 2026-09-20

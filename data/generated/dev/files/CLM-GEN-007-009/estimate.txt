@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-551
+Vehicule: modele fictif
+Zone: pare-chocs avant
+Montant total TTC: 3450 EUR
+Date du devis: 2026-04-09

@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-735
+Vehicule: modele fictif
+Zone: pare-chocs arriere
+Montant total TTC: 2150 EUR
+Date du devis: 2026-10-11

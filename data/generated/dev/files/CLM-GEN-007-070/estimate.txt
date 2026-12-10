@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-640
+Vehicule: modele fictif
+Zone: aile arriere droite
+Montant total TTC: 5150 EUR
+Date du devis: 2026-10-31

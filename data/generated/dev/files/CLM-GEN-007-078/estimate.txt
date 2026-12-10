@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-797
+Damaged area: hood
+Labour: 4,720.00 EUR
+Total amount: 11,800.00 EUR
+Quote date: 22/11/2026
