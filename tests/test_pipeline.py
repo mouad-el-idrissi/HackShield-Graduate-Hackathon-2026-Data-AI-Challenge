@@ -16,6 +16,7 @@ EXPECTED = {e["claim_id"]: e for e in json.loads((config.SYNTHETIC_DIR / "expect
 
 
 def run(claim_id, base=config.SYNTHETIC_DIR, raw=None):
+    """Process an official claim (or a modified copy `raw`) with attachments relative to `base`."""
     return process_claim(raw or CLAIMS[claim_id], base)
 
 
@@ -59,6 +60,7 @@ def test_evidence_store_matches_official_schema(claim_id):
 
 def test_invented_citation_is_rejected():
     def lying_arbiter(store):
+        """Arbiter that adds citations which do not exist."""
         d = arbiter.decide(store)
         return d.model_copy(update={"citations": d.citations + ["ev-invented-proof", "C-99"]})
 
@@ -92,6 +94,7 @@ def test_arbiter_source_has_no_file_access():
 
 # ---------------------------------------------------------------- perturbations
 def _copy_case(tmp_path):
+    """Copy the sample-claim files to a temporary folder and return the claims folder to use."""
     shutil.copytree(config.DATA_DIR / "sample-claim", tmp_path / "sample-claim")
     (tmp_path / "synthetic-dataset").mkdir()
     return tmp_path / "synthetic-dataset"
