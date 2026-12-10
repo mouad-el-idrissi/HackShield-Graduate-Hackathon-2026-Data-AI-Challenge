@@ -18,6 +18,7 @@ is rejected.
 | Held-out test set (140 claims) | **92.1 %** correct decision and route |
 | Citations pointing to existing evidence | **100 %** |
 | Fraud detection | precision **100 %**, recall **77.8 %** |
+| Learned fraud model (logistic regression) | ranks frauds better than the rules: AUC **0.922** vs 0.869 (advisory) |
 | Speed and cost | about **7 ms** per claim, **0 EUR**, runs offline on a laptop |
 
 ---
@@ -82,9 +83,9 @@ python -m vericlaim synthetic
 
 | Tab | What you can do |
 |---|---|
-| **Process a claim** | Pick an official claim, a claim of the test set (its expected result is shown) or upload your own. Optionally apply a **perturbation** (remove the estimate, make it unreadable, corrupt the image, move the date, inflate the amount, remove the date). Then see the decision, the arbiter's reasoning step by step, every citation with the evidence behind it, the fraud signals, the full EvidenceStore, the trace with timings and the draft letter. |
+| **Process a claim** | Pick an official claim, a claim of the test set (its expected result is shown) or upload your own. Optionally apply a **perturbation** (remove the estimate, make it unreadable, corrupt the image, move the date, inflate the amount, remove the date). Then see the decision, the arbiter's reasoning step by step, every citation with the evidence behind it, the fraud signals, the probability of the learned fraud model with its top 3 factors, the full EvidenceStore, the trace with timings and the draft letter. |
 | **Human review queue** | The claims the system did not decide alone. For each one: reasons, citations, a note, and **Approve / Decline / Request documents**. Decisions are counted and listed at the top of the tab and saved in `reviews/review-decisions.json`. |
-| **Evaluation dashboard** | Metrics of the official, development and held-out test sets: accuracy, review rates, citation validity, fraud precision and recall, latency, routing confusion matrix, fraud score distribution, accuracy per scenario and the list of errors. |
+| **Evaluation dashboard** | Metrics of the official, development and held-out test sets: accuracy, review rates, citation validity, fraud precision and recall, rules vs learned model comparison, latency, routing confusion matrix, fraud score distribution, accuracy per scenario and the list of errors. |
 
 Details: [`app/README.md`](app/README.md).
 
@@ -97,6 +98,17 @@ Details: [`app/README.md`](app/README.md).
 | Official synthetic cases | 4 | **100 %** | 100 % | 100 / 100 / 100 % | 25 % | < 10 ms |
 | Development set (seed 7) | 86 | 93.0 % | 100 % | 100 / 82.4 / 90.3 % | 40.7 % | 8.7 ms |
 | **Held-out test set** (seed 2026, never used for tuning) | 140 | **92.1 %** | **100 %** | **100 / 77.8 / 87.5 %** | 40.7 % | 6.8 ms |
+
+**Learned fraud model vs rules** (claims with evidence, threshold 0.5)
+
+| Set | Rules AUC | Logistic regression AUC | Precision / recall at 0.5 (both) |
+|---|---:|---:|---|
+| Validation (dev, 84 claims) | 0.896 | **0.956** | 100 % / 82.4 % |
+| **Held-out test (136 claims)** | 0.869 | **0.922** | 100 % / 77.8 % |
+
+The model separates frauds from honest claims more finely (higher AUC) and catches the same
+frauds at 0.5. The 6 frauds both miss leave no trace in the documents. See
+[section 7](#7-decision-rules-and-fraud-score).
 
 | Official case | Expected | Obtained |
 |---|---|---|
@@ -131,6 +143,7 @@ Claim file
    |
    +--> 4. Contract reasoner ...... BM25 retrieval of clauses C-01..C-05, written back as evidence
    +--> 5. Consistency + fraud .... cross-checks between inputs, named and weighted signals
+   +--> 5b. Learned fraud model ... logistic regression on the evidence: probability + top factors (advisory)
    |
    v
 6. Blind arbiter ..... decides from a JSON copy of the EvidenceStore only, cites every step
@@ -170,20 +183,22 @@ Everything else was written by the team.
 │   ├── evidence_store.py     EvidenceStore and schema validation
 │   ├── contract_rag.py       clause retrieval (BM25)
 │   ├── consistency.py        cross-checks and fraud signals
+│   ├── ml_fraud.py           learned fraud model (logistic regression, advisory)
+│   ├── models/               trained weights of the fraud model (JSON)
 │   ├── arbiter.py            blind arbiter and citation validator
 │   ├── pipeline.py           orchestrator
 │   ├── letter.py             draft letter
 │   └── __main__.py           command line
 │
 ├── app/                      Streamlit demo (3 tabs)
-├── tests/                    28 automated tests
-├── evaluation/               test-case generator and metrics bench
+├── tests/                    32 automated tests
+├── evaluation/               test-case generator, model training and metrics bench
 │
 ├── data/
 │   ├── synthetic-dataset/    (starter) the 4 official claims, policies, contract, expected results
 │   ├── sample-claim/         (starter) demo claim with 3 images and an estimate
 │   ├── vehide/               (starter) download instructions for the VehiDE photos
-│   └── generated/            development set (86 claims) and held-out test set (140 claims)
+│   └── generated/            training set (420), development set (86) and held-out test set (140)
 │
 ├── results/                  outputs of the official claims, metrics and errors
 ├── docs/                     PDF report, its LaTeX source, original starter README
@@ -222,7 +237,8 @@ Each team folder has its own README:
 | Run one claim of a list | `python -m vericlaim run data/synthetic-dataset/claims.json --id CLM-SYN-003 -v` |
 | Run the organizers' demo claim | `python -m vericlaim run data/sample-claim/claim.json -v` |
 | Save a result to a file | `python -m vericlaim run <claim.json> --out result.json` |
-| Run the 28 tests | `python -m pytest -q` |
+| Run the 32 tests | `python -m pytest -q` |
+| Retrain the fraud model (needs scikit-learn) | `python evaluation/train_fraud_model.py` |
 | Regenerate the held-out test set | `python evaluation/generate_cases.py --seed 2026 --out data/generated/test` |
 | Evaluate the test set | `python evaluation/run_eval.py --set data/generated/test --out results/eval-test` |
 | Evaluate the official claims | `python evaluation/run_eval.py --official --out results/eval-official` |
@@ -256,6 +272,15 @@ Each team folder has its own README:
 | Declaration more than 30 days after the incident | 0.10 | context |
 | Declared amount above 8000 EUR | 0.05 | context |
 
+**Learned fraud model (advisory).** A logistic regression (`vericlaim/ml_fraud.py`) reads the same
+EvidenceStore and computes 13 features: the 8 signals above plus the size of the amount gap, the
+days between estimate and incident, the age of the policy, the declaration delay and the declared
+amount. It was trained on a separate set (seed 11, 420 claims), validated on the development set and
+scored once on the held-out test set. Its probability and its 3 strongest factors are shown with
+each decision, but **the decision stays with the rules**, so it remains reproducible and fully cited.
+During training the model first learned that "a complete file means fraud" (in the data, files with
+missing pieces are all honest); this shortcut was removed by excluding completeness from the features.
+
 Clause C-04 says a material contradiction requires a fraud review, so each material signal reaches
 the 0.50 threshold on its own; context signals alone cannot.
 
@@ -268,6 +293,7 @@ the 0.50 threshold on its own; context signals alone cannot.
 | The arbiter never reads raw files | It receives a JSON copy of the EvidenceStore. A test deletes every raw file and reruns it: same decision. Another test checks its code has no file access. |
 | Every citation exists | `validate_citations` checks the decision and every reasoning step. A test injects `ev-invented-proof` and `C-99`: the output is rejected, kept in `rejected_outputs`, regenerated and routed to a human. |
 | The EvidenceStore follows the official format | Validated against `contracts/evidence-store.schema.json` on every claim. |
+| The learned model never decides | A test removes the model and checks that every decision, route, citation and amount is unchanged. |
 | Failures never crash the pipeline | Each failure becomes an error state and the claim goes to a human. |
 
 | Error state | Raised when |
@@ -304,7 +330,7 @@ the 0.50 threshold on its own; context signals alone cannot.
 | Limitation | Next step |
 |---|---|
 | Real photos only get a quality check; damage is read from the SVG drawings' descriptions | Train a damage detector and segmenter on VehiDE |
-| No trained machine-learning model: rules, BM25 and classic image processing | Learn the fraud weights on labelled data; document question-answering for unseen estimate layouts |
+| The learned fraud model is trained on synthetic data and is advisory only | Retrain it on real labelled claims, then let it adjust the review threshold; document question-answering for unseen estimate layouts |
 | The area matcher does not know that a trunk is at the rear (1 missed fraud) | Map each car part to its position |
 | Frauds with fully consistent documents are not detected (5 misses) | Claim history and repairer data |
 | Weak context signals send some honest claims to a human (5 cases) | Calibrate the weights on real outcomes |
