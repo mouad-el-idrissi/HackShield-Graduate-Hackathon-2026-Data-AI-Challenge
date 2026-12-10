@@ -19,6 +19,7 @@ Route = Literal["automatic", "human_review", "fraud_review"]
 
 
 class Incident(BaseModel):
+    """Incident described in the claim form (date, type, description, location)."""
     date: date
     type: str = ""
     type_inferred: bool = False
@@ -40,12 +41,14 @@ class Claim(BaseModel):
     @field_validator("incident", mode="before")
     @classmethod
     def _incident_required(cls, v: Any) -> Any:
+        """Reject a claim whose incident block is missing or empty."""
         if not v:
             raise ValueError("incident block is missing")
         return v
 
 
 class Policy(BaseModel):
+    """Insurance policy: effective dates (optional), guarantees covered and deductible."""
     policy_id: str
     product: str
     effective_from: Optional[date] = None
@@ -55,6 +58,7 @@ class Policy(BaseModel):
 
 
 class Evidence(BaseModel):
+    """One verified finding: id (ev-...), source type, source reference, statement, confidence, attributes."""
     evidence_id: str = Field(pattern=r"^ev-[a-z0-9-]+$")
     source_type: Literal["form", "image", "pdf", "audio", "contract"]
     source_ref: str
@@ -64,6 +68,7 @@ class Evidence(BaseModel):
 
 
 class AgentError(BaseModel):
+    """Explicit error raised by an agent: agent name, error state, detail and source file."""
     agent: str
     state: ErrorState
     detail: str
@@ -71,6 +76,7 @@ class AgentError(BaseModel):
 
 
 class DecisionRecord(BaseModel):
+    """Final output of the arbiter: decision, route, fraud score, citations, reasoning and explanation."""
     claim_id: str
     decision: Decision
     route: Route
