@@ -22,6 +22,7 @@ DAMAGE_WORDS = ["dommage", "damage", "zone rouge", "red zone", "rayure", "scratc
 
 
 def _has_red_region(svg_text: str) -> bool:
+    """True if the SVG draws a red shape, i.e. a highlighted damaged area."""
     for hexcol in RED_FILL_RE.findall(svg_text):
         r, g, b = int(hexcol[0:2], 16), int(hexcol[2:4], 16), int(hexcol[4:6], 16)
         if r > 170 and g < 110 and b < 110:
@@ -30,6 +31,8 @@ def _has_red_region(svg_text: str) -> bool:
 
 
 def analyse_svg(path: Path, ref: str) -> tuple[list[Evidence], list[AgentError]]:
+    """Read a synthetic SVG image: damaged zone and severity from its title and description,
+    confirmed by the drawn red region. Returns (evidence list, error list)."""
     eid = f"ev-image-{slug(path.stem)}"
     raw = path.read_text(encoding="utf-8", errors="replace")
     try:
@@ -77,6 +80,8 @@ def analyse_svg(path: Path, ref: str) -> tuple[list[Evidence], list[AgentError]]
 
 
 def analyse_raster(path: Path, ref: str) -> tuple[list[Evidence], list[AgentError]]:
+    """Quality gate for a PNG/JPG photo: decodability, resolution, blur and brightness.
+    Returns (evidence list, error list); unusable photos give a low_quality error."""
     import cv2  # lazy import
     import numpy as np
 
@@ -115,6 +120,7 @@ def analyse_raster(path: Path, ref: str) -> tuple[list[Evidence], list[AgentErro
 
 
 def run(path: Path, ref: str) -> tuple[list[Evidence], list[AgentError]]:
+    """Analyse one image file (SVG or photo); any unexpected failure becomes extraction_failed."""
     try:
         if path.suffix.lower() == ".svg":
             return analyse_svg(path, ref)
