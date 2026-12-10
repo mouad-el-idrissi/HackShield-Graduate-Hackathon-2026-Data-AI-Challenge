@@ -11,3 +11,10 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+# VeriClaim
+*.pyc
+data/vehide/*
+!data/vehide/README.md
+
+# local reviewer decisions from the demo
+reviews/
