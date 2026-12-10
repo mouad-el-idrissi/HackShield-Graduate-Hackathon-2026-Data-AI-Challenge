@@ -16,6 +16,7 @@ from .pipeline import process_claim
 
 
 def _print(result: dict, verbose: bool) -> None:
+    """Print a readable summary of one result (and the trace and letter if verbose)."""
     d = result["decision"]
     print(f"\n=== {d['claim_id']} ===")
     print(f"decision : {d['decision']}  |  route: {d['route']}  |  confidence: {d['confidence']}")
@@ -37,11 +38,13 @@ def _print(result: dict, verbose: bool) -> None:
 
 
 def _load(path: Path) -> list[dict]:
+    """Read a claim file containing one claim or a list of claims."""
     data = json.loads(path.read_text(encoding="utf-8"))
     return data if isinstance(data, list) else [data]
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Command line entry point: 'synthetic' runs the official claims, 'run' runs a claim file."""
     ap = argparse.ArgumentParser(prog="vericlaim", description="VeriClaim claim triage prototype")
     sub = ap.add_subparsers(dest="cmd", required=True)
     s1 = sub.add_parser("synthetic", help="run the official synthetic cases")
