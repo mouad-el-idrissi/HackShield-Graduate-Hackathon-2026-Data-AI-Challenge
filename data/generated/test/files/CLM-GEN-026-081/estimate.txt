@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-663
+Damaged area: engine
+Labour: 1,760.00 EUR
+Total amount: 4,400.00 EUR
+Quote date: 09/09/2026

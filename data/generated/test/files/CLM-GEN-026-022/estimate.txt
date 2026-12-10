@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-483
+Vehicule: modele fictif
+Zone: portiere avant gauche
+Montant total TTC: 6000 EUR
+Date du devis: 2026-08-15

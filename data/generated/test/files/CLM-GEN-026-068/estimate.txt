@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-859
+Damaged area: rear right wing
+Labour: 2,280.00 EUR
+Total amount: 5,700.00 EUR
+Quote date: 14/09/2026

@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-336
+Damaged area: front left wing
+Labour: 1,540.00 EUR
+Total amount: 3,850.00 EUR
+Quote date: 17/06/2026
