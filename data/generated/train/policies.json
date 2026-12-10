@@ -1,0 +1,4564 @@
+[
+ {
+  "policy_id": "POL-GEN-011-001",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-002",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-003",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-004",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-005",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-006",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-007",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-008",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-009",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-010",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-011",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-012",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-013",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-014",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-015",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-016",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-017",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-018",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-019",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-020",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-021",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-022",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-023",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-024",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-025",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-026",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-027",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-028",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-029",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-030",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-031",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-032",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-033",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-034",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-035",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-036",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-037",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-038",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-039",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-040",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-041",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-042",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-043",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-044",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-045",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-046",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-047",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-048",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-049",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-050",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-051",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-052",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-053",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-054",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-055",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-056",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-057",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-058",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-059",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-060",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-061",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-062",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-063",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-064",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-065",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-066",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-067",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-068",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-069",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-070",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-071",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-072",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-073",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-074",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-075",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-076",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-077",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-078",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-079",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-080",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-081",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-082",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-083",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-084",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-085",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-086",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-087",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-088",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-089",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-090",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-091",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-092",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-093",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-094",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-095",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-096",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-097",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-098",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-099",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-100",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-101",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-102",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-103",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-104",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-105",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-106",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-107",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-108",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-109",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-110",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-111",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-112",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-113",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-114",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-115",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-116",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-117",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-118",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-119",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-120",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-121",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-122",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-123",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-124",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-125",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-126",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-127",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-128",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-129",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-130",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-131",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-132",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-133",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-134",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-135",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-136",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-137",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-138",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-139",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-140",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-141",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-142",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-143",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-144",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-145",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-146",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-147",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-148",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-149",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-150",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-151",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-152",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-153",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-154",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-155",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-156",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-157",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-158",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-159",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-160",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-161",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-162",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-163",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-164",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-165",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-166",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-167",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-168",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-169",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-170",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-171",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-172",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-173",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-174",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-175",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-176",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-177",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-178",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-179",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-180",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-181",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-182",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-183",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-184",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-185",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-186",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-187",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-188",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-189",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-190",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-191",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-192",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-193",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-194",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-195",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-196",
+  "product": "auto-standard",
+  "effective_from": "2026-06-22",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-197",
+  "product": "auto-standard",
+  "effective_from": "2026-03-31",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-198",
+  "product": "auto-basic",
+  "effective_from": "2026-09-18",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-199",
+  "product": "auto-basic",
+  "effective_from": "2026-08-21",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-200",
+  "product": "auto-standard",
+  "effective_from": "2026-05-22",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-201",
+  "product": "auto-basic",
+  "effective_from": "2026-09-30",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-202",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-05-14",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-203",
+  "product": "auto-premium",
+  "effective_from": "2026-11-16",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-204",
+  "product": "auto-standard",
+  "effective_from": "2026-09-06",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-205",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-08-20",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-206",
+  "product": "auto-basic",
+  "effective_from": "2026-08-16",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-207",
+  "product": "auto-standard",
+  "effective_from": "2026-10-11",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-208",
+  "product": "auto-premium",
+  "effective_from": "2026-05-17",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-209",
+  "product": "auto-standard",
+  "effective_from": "2026-06-10",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-210",
+  "product": "auto-basic",
+  "effective_from": "2026-10-17",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-211",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-03-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-212",
+  "product": "auto-premium",
+  "effective_from": "2026-04-06",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-213",
+  "product": "auto-premium",
+  "effective_from": "2026-04-12",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-214",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-07-18",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-215",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-03-09",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-216",
+  "product": "auto-standard",
+  "effective_from": "2026-10-10",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-217",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-09-13",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-218",
+  "product": "auto-premium",
+  "effective_from": "2026-07-27",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-219",
+  "product": "auto-standard",
+  "effective_from": "2026-11-10",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-220",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-221",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-222",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-223",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-224",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-225",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-226",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-227",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-228",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-229",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-230",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-231",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-232",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-233",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-234",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-235",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-236",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-237",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-238",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-239",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-240",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-241",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-242",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-243",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-244",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-245",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-246",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-247",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-248",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-249",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-250",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-251",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-252",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-253",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-254",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-255",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-256",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-257",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-258",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-259",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-260",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-261",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-262",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-263",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-264",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-265",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-266",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-267",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-268",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-269",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-270",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-271",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-272",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-273",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-274",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-275",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-276",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-277",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-278",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-279",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-280",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-281",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-282",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-283",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-284",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-285",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-286",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-287",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-288",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-289",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-290",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-291",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-292",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-293",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-294",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-295",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-296",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-297",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-298",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-299",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-300",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-301",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-302",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-303",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-304",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-305",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-306",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-307",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-308",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-309",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-310",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-311",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-312",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-313",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-314",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-315",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-316",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-317",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-318",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-319",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-320",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-321",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-322",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-323",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-324",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-325",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-326",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-327",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-328",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-329",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-330",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-331",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-332",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-333",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-334",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-335",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-336",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-337",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-338",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-339",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-340",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-341",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-342",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-343",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-344",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-345",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-346",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-347",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-348",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-349",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-350",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-351",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-352",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-353",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-354",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-355",
+  "product": "auto-standard",
+  "effective_from": "2026-05-21",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-356",
+  "product": "auto-basic",
+  "effective_from": "2026-08-13",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-357",
+  "product": "auto-premium",
+  "effective_from": "2026-03-16",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-358",
+  "product": "auto-basic",
+  "effective_from": "2026-09-26",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-359",
+  "product": "auto-standard",
+  "effective_from": "2026-03-15",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-360",
+  "product": "auto-premium",
+  "effective_from": "2026-04-03",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-361",
+  "product": "auto-basic",
+  "effective_from": "2026-04-21",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-362",
+  "product": "auto-standard",
+  "effective_from": "2026-05-23",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-363",
+  "product": "auto-standard",
+  "effective_from": "2026-09-23",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-364",
+  "product": "auto-premium",
+  "effective_from": "2026-07-16",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-365",
+  "product": "auto-premium",
+  "effective_from": "2026-06-06",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-366",
+  "product": "auto-standard",
+  "effective_from": "2026-04-11",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-367",
+  "product": "auto-basic",
+  "effective_from": "2026-06-23",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-368",
+  "product": "auto-basic",
+  "effective_from": "2026-08-06",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-369",
+  "product": "auto-standard",
+  "effective_from": "2026-07-04",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-370",
+  "product": "auto-premium",
+  "effective_from": "2026-05-31",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-371",
+  "product": "auto-premium",
+  "effective_from": "2026-10-09",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-372",
+  "product": "auto-premium",
+  "effective_from": "2026-07-14",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-373",
+  "product": "auto-standard",
+  "effective_from": "2026-03-04",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-374",
+  "product": "auto-premium",
+  "effective_from": "2026-05-07",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-375",
+  "product": "auto-basic",
+  "effective_from": "2026-04-16",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-376",
+  "product": "auto-premium",
+  "effective_from": "2026-06-17",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-377",
+  "product": "auto-basic",
+  "effective_from": "2026-04-12",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-378",
+  "product": "auto-standard",
+  "effective_from": "2026-03-08",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-379",
+  "product": "auto-basic",
+  "effective_from": "2026-03-21",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-380",
+  "product": "auto-premium",
+  "effective_from": "2026-10-17",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-381",
+  "product": "auto-premium",
+  "effective_from": "2026-06-09",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-382",
+  "product": "auto-basic",
+  "effective_from": "2026-03-04",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-383",
+  "product": "auto-premium",
+  "effective_from": "2026-03-09",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-384",
+  "product": "auto-standard",
+  "effective_from": "2026-10-05",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-385",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-386",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-387",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-388",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-389",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-390",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-391",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-392",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-393",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-394",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-395",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-396",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-397",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-398",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-399",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-400",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 300
+ },
+ {
+  "policy_id": "POL-GEN-011-401",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-402",
+  "product": "auto-standard",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 150
+ },
+ {
+  "policy_id": "POL-GEN-011-403",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-404",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-405",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 750
+ },
+ {
+  "policy_id": "POL-GEN-011-406",
+  "product": "auto-basic",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-407",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-408",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-409",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "glass"
+  ],
+  "deductible_eur": 500
+ },
+ {
+  "policy_id": "POL-GEN-011-410",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage"
+  ],
+  "deductible_eur": 0
+ },
+ {
+  "policy_id": "POL-GEN-011-411",
+  "product": "auto-premium",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "coverage": [
+   "collision_damage",
+   "theft",
+   "glass"
+  ],
+  "deductible_eur": 0
+ }
+]

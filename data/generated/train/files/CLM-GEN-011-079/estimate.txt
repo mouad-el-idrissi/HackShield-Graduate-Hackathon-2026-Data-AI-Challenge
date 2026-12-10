@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-669
+Damaged area: trunk
+Labour: 1,720.00 EUR
+Total amount: 4,300.00 EUR
+Quote date: 10/06/2026

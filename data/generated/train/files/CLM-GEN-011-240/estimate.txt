@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-932
+Damaged area: engine
+Labour: 1,360.00 EUR
+Total amount: 3,400.00 EUR
+Quote date: 19/04/2026

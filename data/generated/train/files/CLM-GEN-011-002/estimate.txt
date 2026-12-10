@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-631
+Vehicule: modele fictif
+Zone: capot
+Montant total TTC: 5800 EUR
+Date du devis: 2026-06-28

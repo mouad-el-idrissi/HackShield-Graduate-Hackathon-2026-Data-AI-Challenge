@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-377
+Vehicule: modele fictif
+Zone: capot
+Montant total TTC: 2350 EUR
+Date du devis: 2026-10-14

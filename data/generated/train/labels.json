@@ -1,0 +1,5450 @@
+[
+ {
+  "claim_id": "CLM-GEN-011-001",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1150.0,
+  "estimate_amount_eur": 1650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-002",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5050.0,
+  "estimate_amount_eur": 5800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-003",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2250.0,
+  "estimate_amount_eur": 2250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-004",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4300.0,
+  "estimate_amount_eur": 4800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-005",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2800.0,
+  "estimate_amount_eur": 3100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-006",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1300.0,
+  "estimate_amount_eur": 1800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-007",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 600.0,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-008",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4250.0,
+  "estimate_amount_eur": 4400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-009",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3000.0,
+  "estimate_amount_eur": 3150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-010",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1850.0,
+  "estimate_amount_eur": 2350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-011",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 300.0,
+  "estimate_amount_eur": 600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-012",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2550.0,
+  "estimate_amount_eur": 2700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-013",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 500.0,
+  "estimate_amount_eur": 1250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-014",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3650.0,
+  "estimate_amount_eur": 3650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-015",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2700.0,
+  "estimate_amount_eur": 3200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-016",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5350.0,
+  "estimate_amount_eur": 5850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-017",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3350.0,
+  "estimate_amount_eur": 4100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-018",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 150.0,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-019",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 800.0,
+  "estimate_amount_eur": 1550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-020",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2700.0,
+  "estimate_amount_eur": 3450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-021",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5450.0,
+  "estimate_amount_eur": 5450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-022",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2850.0,
+  "estimate_amount_eur": 3600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-023",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3200.0,
+  "estimate_amount_eur": 3950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-024",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3450.0,
+  "estimate_amount_eur": 3950.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-025",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4150.0,
+  "estimate_amount_eur": 4900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-026",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5000.0,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-027",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4500.0,
+  "estimate_amount_eur": 5250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-028",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2800.0,
+  "estimate_amount_eur": 3100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-029",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5350.0,
+  "estimate_amount_eur": 5350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-030",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2700.0,
+  "estimate_amount_eur": 3200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-031",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2350.0,
+  "estimate_amount_eur": 2500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-032",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5150.0,
+  "estimate_amount_eur": 5450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-033",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3800.0,
+  "estimate_amount_eur": 4100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-034",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1250.0,
+  "estimate_amount_eur": 1750.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-035",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 750.0,
+  "estimate_amount_eur": 750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-036",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3100.0,
+  "estimate_amount_eur": 3850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-037",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2500.0,
+  "estimate_amount_eur": 3000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-038",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4150.0,
+  "estimate_amount_eur": 4300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-039",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4350.0,
+  "estimate_amount_eur": 4850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-040",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4800.0,
+  "estimate_amount_eur": 5100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-041",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1450.0,
+  "estimate_amount_eur": 2200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-042",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5700.0,
+  "estimate_amount_eur": 5700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-043",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 250.0,
+  "estimate_amount_eur": 1000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-044",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2450.0,
+  "estimate_amount_eur": 2750.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-045",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2050.0,
+  "estimate_amount_eur": 2800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-046",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 500.0,
+  "estimate_amount_eur": 800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-047",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1150.0,
+  "estimate_amount_eur": 1150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-048",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4500.0,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-049",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1500.0,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-050",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1600.0,
+  "estimate_amount_eur": 1600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-051",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1200.0,
+  "estimate_amount_eur": 1950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-052",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5250.0,
+  "estimate_amount_eur": 6000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-053",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3800.0,
+  "estimate_amount_eur": 4300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-054",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1650.0,
+  "estimate_amount_eur": 1800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-055",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2350.0,
+  "estimate_amount_eur": 3100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-056",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4700.0,
+  "estimate_amount_eur": 4700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-057",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5250.0,
+  "estimate_amount_eur": 5400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-058",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1750.0,
+  "estimate_amount_eur": 2250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-059",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1400.0,
+  "estimate_amount_eur": 1900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-060",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3900.0,
+  "estimate_amount_eur": 4400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-061",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3250.0,
+  "estimate_amount_eur": 3750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-062",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 950.0,
+  "estimate_amount_eur": 1700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-063",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3600.0,
+  "estimate_amount_eur": 4100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-064",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 800.0,
+  "estimate_amount_eur": 950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-065",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2100.0,
+  "estimate_amount_eur": 2600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-066",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2400.0,
+  "estimate_amount_eur": 3150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-067",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3250.0,
+  "estimate_amount_eur": 3250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-068",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1850.0,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-069",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3400.0,
+  "estimate_amount_eur": 3400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-070",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3100.0,
+  "estimate_amount_eur": 3600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-071",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 950.0,
+  "estimate_amount_eur": 1700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-072",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4750.0,
+  "estimate_amount_eur": 4900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-073",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 900.0,
+  "estimate_amount_eur": 1050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-074",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1850.0,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-075",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2700.0,
+  "estimate_amount_eur": 2850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-076",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1950.0,
+  "estimate_amount_eur": 2100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-077",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4850.0,
+  "estimate_amount_eur": 5600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-078",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2850.0,
+  "estimate_amount_eur": 3600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-079",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4300.0,
+  "estimate_amount_eur": 4300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-080",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5100.0,
+  "estimate_amount_eur": 5100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-081",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1850.0,
+  "estimate_amount_eur": 2600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-082",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2950.0,
+  "estimate_amount_eur": 3450.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-083",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4950.0,
+  "estimate_amount_eur": 5250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-084",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5650.0,
+  "estimate_amount_eur": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-085",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 850.0,
+  "estimate_amount_eur": 1350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-086",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1800.0,
+  "estimate_amount_eur": 1800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-087",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5500.0,
+  "estimate_amount_eur": 5650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-088",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4500.0,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-089",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3950.0,
+  "estimate_amount_eur": 4250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-090",
+  "scenario": "clean_collision",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 0.0,
+  "estimate_amount_eur": 600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-091",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-092",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-093",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-094",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-095",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-096",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-097",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-098",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-099",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-100",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-101",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-102",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-103",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-104",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-105",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-106",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-107",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-108",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-109",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-110",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-111",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-112",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-113",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-114",
+  "scenario": "missing_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-115",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-116",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4450.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-117",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-118",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-119",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-120",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-121",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-122",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-123",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-124",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-125",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-126",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-127",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-128",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-129",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-130",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-131",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-132",
+  "scenario": "missing_image",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-133",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-134",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-135",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-136",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-137",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-138",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-139",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-140",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-141",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-142",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-143",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-144",
+  "scenario": "no_attachments",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-145",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-146",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-147",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-148",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-149",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-150",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-151",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-152",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-153",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-154",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-155",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-156",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-157",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-158",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-159",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-160",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-161",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-162",
+  "scenario": "unreadable_estimate",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-163",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-164",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-165",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 6050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-166",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-167",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-168",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-169",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-170",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-171",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-172",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-173",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 6000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-174",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-175",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-176",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-177",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-178",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-179",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-180",
+  "scenario": "blurry_photo_only",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-181",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-182",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-183",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-184",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-185",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-186",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-187",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-188",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 6000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-189",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-190",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-191",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1300.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-192",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-193",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-194",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-195",
+  "scenario": "missing_file",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [
+   "C-03"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2050.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-196",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-197",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-198",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-199",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-200",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-201",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-202",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-203",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3050.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-204",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-205",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-206",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-207",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-208",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3150.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-209",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-210",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-211",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-212",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-213",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-214",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-215",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-216",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-217",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-218",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-219",
+  "scenario": "outside_period",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-220",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3450.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-221",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-222",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-223",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-224",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-225",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-226",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-227",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-228",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-229",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-230",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-231",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-232",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-233",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-234",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-235",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-236",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-237",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-238",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-239",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-240",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-241",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1550.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-242",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-243",
+  "scenario": "mechanical_exclusion",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-02"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-244",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-245",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-246",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-247",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-248",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-249",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-250",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-251",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-252",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-253",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-254",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-255",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-256",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-257",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-258",
+  "scenario": "theft_not_covered",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-259",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-260",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-261",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-262",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-263",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-264",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-265",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-266",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-267",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-268",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-269",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-270",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-271",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-272",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-273",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-274",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-275",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-276",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5300.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-277",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-278",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-279",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-280",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-281",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1550.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-282",
+  "scenario": "backdated_estimate",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-283",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-284",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-285",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5750.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-286",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-287",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-288",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-289",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-290",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-291",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-292",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-293",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-294",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-295",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-296",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-297",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-298",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-299",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-300",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-301",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-302",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-303",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-304",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-305",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3950.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-306",
+  "scenario": "inflated_amount",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-307",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-308",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-309",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-310",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-311",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-312",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-313",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-314",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-315",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-316",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-317",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-318",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-319",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-320",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-321",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-322",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-323",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-324",
+  "scenario": "zone_mismatch",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-325",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-326",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-327",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-328",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-329",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-330",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-331",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-332",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-333",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-334",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3450.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-335",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-336",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-337",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-338",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-339",
+  "scenario": "moderate_amount_gap",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-340",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-341",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-342",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-343",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-344",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-345",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-346",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-347",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-348",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-349",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-350",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-351",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-352",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-353",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-354",
+  "scenario": "severity_mismatch",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-355",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1750.0,
+  "estimate_amount_eur": 2500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-356",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 850.0,
+  "estimate_amount_eur": 1350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-357",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2950.0,
+  "estimate_amount_eur": 3250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-358",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1000.0,
+  "estimate_amount_eur": 1300.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-359",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5600.0,
+  "estimate_amount_eur": 5600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-360",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5000.0,
+  "estimate_amount_eur": 5500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-361",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 4850.0,
+  "estimate_amount_eur": 5000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-362",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1900.0,
+  "estimate_amount_eur": 2050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-363",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 3400.0,
+  "estimate_amount_eur": 3400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-364",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 950.0,
+  "estimate_amount_eur": 1250.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-365",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 2550.0,
+  "estimate_amount_eur": 3050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-366",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 1550.0,
+  "estimate_amount_eur": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-367",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5700.0,
+  "estimate_amount_eur": 6000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-368",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 5300.0,
+  "estimate_amount_eur": 5800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-369",
+  "scenario": "new_policy_clean",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 0.0,
+  "estimate_amount_eur": 500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-370",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 8400.0,
+  "estimate_amount_eur": 8900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-371",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 9300.0,
+  "estimate_amount_eur": 9800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-372",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 8650.0,
+  "estimate_amount_eur": 9400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-373",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 8800.0,
+  "estimate_amount_eur": 9100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-374",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 10150.0,
+  "estimate_amount_eur": 10300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-375",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 11350.0,
+  "estimate_amount_eur": 11500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-376",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 9150.0,
+  "estimate_amount_eur": 9900.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-377",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 8500.0,
+  "estimate_amount_eur": 8500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-378",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 10000.0,
+  "estimate_amount_eur": 10300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-379",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 9800.0,
+  "estimate_amount_eur": 10100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-380",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 9850.0,
+  "estimate_amount_eur": 10000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-381",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 9000.0,
+  "estimate_amount_eur": 9000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-382",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 11300.0,
+  "estimate_amount_eur": 11300.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-383",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 10100.0,
+  "estimate_amount_eur": 10400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-384",
+  "scenario": "legit_weak_signals",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud": false,
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "eligible_amount_eur": 9100.0,
+  "estimate_amount_eur": 9100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-385",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-386",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-387",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-388",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-389",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-390",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-391",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-392",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-393",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-394",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-395",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-396",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-397",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-398",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-399",
+  "scenario": "staged_consistent",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud": true,
+  "required_clauses": [
+   "C-04"
+  ],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-400",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-401",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-402",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-403",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-404",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-405",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-406",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-407",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-408",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-409",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-410",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-411",
+  "scenario": "invalid_input",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-412",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-413",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-414",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 3350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-415",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 5400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-416",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 1800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-417",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-418",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 4900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-011-419",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2150.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-011-420",
+  "scenario": "unknown_policy",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud": false,
+  "required_clauses": [],
+  "eligible_amount_eur": null,
+  "estimate_amount_eur": 2100.0,
+  "attachment_format": "txt"
+ }
+]

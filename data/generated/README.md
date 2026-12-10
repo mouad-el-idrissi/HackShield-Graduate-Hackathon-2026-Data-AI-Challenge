@@ -8,7 +8,8 @@ values are randomised.
 
 | Folder | Seed | Claims | Use |
 |---|---:|---:|---|
-| `dev/` | 7 | 86 | Development: used while building the rules. |
+| `train/` | 11 | 420 | Training set of the learned fraud model. |
+| `dev/` | 7 | 86 | Development: used while building the rules, and to validate the model. |
 | `test/` | 2026 | 140 | Held-out test set: generated after the rules were frozen, evaluated once, never used for tuning. |
 
 Each folder contains `claims.json`, `policies.json`, `labels.json` (expected decision, route, fraud

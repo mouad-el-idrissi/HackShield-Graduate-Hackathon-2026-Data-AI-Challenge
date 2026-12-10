@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-810
+Vehicule: modele fictif
+Zone: capot
+Montant total TTC: 4700 EUR
+Date du devis: 2026-06-08

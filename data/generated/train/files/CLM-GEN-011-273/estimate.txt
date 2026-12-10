@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-587
+Vehicule: modele fictif
+Zone: capot
+Montant total TTC: 5000 EUR
+Date du devis: 2026-03-14

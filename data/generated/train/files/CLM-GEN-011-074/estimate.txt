@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-868
+Damaged area: rear bumper
+Labour: 800.00 EUR
+Total amount: 2,000.00 EUR
+Quote date: 26/06/2026

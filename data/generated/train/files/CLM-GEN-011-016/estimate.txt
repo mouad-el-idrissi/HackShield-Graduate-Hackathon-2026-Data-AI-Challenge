@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-384
+Vehicule: modele fictif
+Zone: pare-chocs arriere
+Montant total TTC: 5850 EUR
+Date du devis: 2026-10-06

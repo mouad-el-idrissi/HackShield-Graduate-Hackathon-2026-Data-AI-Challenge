@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-738
+Damaged area: engine
+Labour: 2,320.00 EUR
+Total amount: 5,800.00 EUR
+Quote date: 29/03/2026

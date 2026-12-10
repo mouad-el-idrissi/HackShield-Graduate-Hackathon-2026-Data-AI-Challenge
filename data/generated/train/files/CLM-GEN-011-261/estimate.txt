@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-443
+Vehicule: modele fictif
+Zone: aile avant gauche
+Montant total TTC: 1750 EUR
+Date du devis: 2026-03-25

@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-714
+Damaged area: trunk
+Labour: 1,040.00 EUR
+Total amount: 2,600.00 EUR
+Quote date: 19/03/2026

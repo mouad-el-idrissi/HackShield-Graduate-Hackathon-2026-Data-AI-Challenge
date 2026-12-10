@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-365
+Vehicule: modele fictif
+Zone: portiere avant gauche
+Montant total TTC: 2100 EUR
+Date du devis: 2026-09-27

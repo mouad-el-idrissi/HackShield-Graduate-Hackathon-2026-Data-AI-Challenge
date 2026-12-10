@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-854
+Damaged area: front left door
+Labour: 240.00 EUR
+Total amount: 600.00 EUR
+Quote date: 28/10/2026

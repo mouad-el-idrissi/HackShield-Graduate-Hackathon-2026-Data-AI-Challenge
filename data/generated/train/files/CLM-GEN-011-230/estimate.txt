@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-798
+Vehicule: modele fictif
+Zone: moteur
+Montant total TTC: 5900 EUR
+Date du devis: 2026-09-22

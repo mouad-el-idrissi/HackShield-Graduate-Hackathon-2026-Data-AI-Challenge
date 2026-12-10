@@ -1,0 +1,6 @@
+REPAIR ESTIMATE (synthetic)
+Ref: DEV-142
+Damaged area: rear bumper
+Labour: 2,320.00 EUR
+Total amount: 5,800.00 EUR
+Quote date: 04/10/2026

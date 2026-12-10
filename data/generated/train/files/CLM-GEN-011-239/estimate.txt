@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-907
+Vehicule: modele fictif
+Zone: moteur
+Montant total TTC: 3150 EUR
+Date du devis: 2026-10-06
