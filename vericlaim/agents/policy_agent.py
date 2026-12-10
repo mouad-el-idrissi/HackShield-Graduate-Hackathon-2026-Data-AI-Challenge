@@ -8,6 +8,8 @@ from ..schemas import Evidence, Policy
 
 
 def run(policy: Policy) -> list[Evidence]:
+    """Write the policy period, coverage and deductible as evidence (ids ev-policy-*),
+    so that the arbiter never needs the policy file."""
     ref = f"policies.json#{policy.policy_id}"
     known = policy.effective_from is not None and policy.effective_to is not None
     return [
