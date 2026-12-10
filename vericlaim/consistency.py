@@ -22,6 +22,7 @@ RELEVANT_CATEGORIES = {
 
 
 def _d(s: str | None) -> date | None:
+    """Parse an ISO date string, or return None."""
     return date.fromisoformat(s) if s else None
 
 
@@ -66,6 +67,7 @@ def audit(evs: list[Evidence]) -> dict[str, Any]:
     inc_date = g["incident_date"]
 
     def sig(key: str, text: str, refs: list[str]):
+        """Record one fraud signal with its weight, explanation and evidence ids."""
         signals.append({"signal": key, "weight": config.FRAUD_WEIGHTS[key],
                         "explanation": text, "evidence_ids": refs})
         if key in config.INCONSISTENCY_SIGNALS:
@@ -148,10 +150,12 @@ def audit(evs: list[Evidence]) -> dict[str, Any]:
 
 
 def fraud_score(signals: list[dict[str, Any]]) -> float:
+    """Fraud score: sum of the weights of the triggered signals, capped at 1."""
     return round(min(1.0, sum(s["weight"] for s in signals)), 3)
 
 
 def risk_level(score: float, evidence_missing: bool) -> str:
+    """Risk label: high (>= 0.5), unknown (evidence missing), medium (>= 0.25) or low."""
     if score >= config.FRAUD_HIGH_THRESHOLD:
         return "high"
     if evidence_missing:
