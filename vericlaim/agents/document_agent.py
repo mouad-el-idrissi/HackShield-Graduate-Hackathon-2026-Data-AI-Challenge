@@ -23,6 +23,7 @@ REF_RE = re.compile(r"^(?:reference|ref)\s*:\s*(\S+)", re.IGNORECASE | re.MULTIL
 
 
 def read_text(path: Path) -> str:
+    """Return the text of a PDF (pypdf) or of a text file."""
     if path.suffix.lower() == ".pdf":
         from pypdf import PdfReader  # imported lazily
         reader = PdfReader(str(path))
@@ -31,6 +32,7 @@ def read_text(path: Path) -> str:
 
 
 def _parse_amount(raw: str) -> Optional[float]:
+    """Parse an amount written as 1850, 1,850.00, 1.850,00 or 1 850,00; None if impossible."""
     s = raw.replace(" ", "").replace("\u202f", "").replace("\xa0", "")
     last_dot, last_comma = s.rfind("."), s.rfind(",")
     dec = "." if last_dot > last_comma else ","
@@ -50,6 +52,7 @@ def _parse_amount(raw: str) -> Optional[float]:
 
 
 def _parse_date(raw: str) -> Optional[date]:
+    """Parse a date written as YYYY-MM-DD or DD/MM/YYYY; None if impossible."""
     m = ISO_DATE_RE.search(raw)
     try:
         if m:
@@ -63,6 +66,7 @@ def _parse_date(raw: str) -> Optional[date]:
 
 
 def _readable(text: str) -> bool:
+    """False if the text is too short or mostly non-printable (corrupted or binary file)."""
     if len(text.strip()) < 20:
         return False
     printable = sum(1 for c in text if c.isprintable() or c in "\n\r\t")
@@ -71,6 +75,10 @@ def _readable(text: str) -> bool:
 
 
 def run(path: Path, ref: str) -> tuple[list[Evidence], list[AgentError]]:
+    """Extract document type, total amount, date and damaged area from a repair estimate.
+
+    Returns (evidence list, error list). Unreadable files give low_quality,
+    fields that cannot be found give extraction_failed."""
     base = f"ev-pdf-{slug(path.stem)}"
     try:
         text = read_text(path)
