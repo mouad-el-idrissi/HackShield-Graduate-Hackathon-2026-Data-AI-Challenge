@@ -1,0 +1,12 @@
+pydantic>=2.5
+jsonschema>=4.20
+rank-bm25>=0.2.2
+pypdf>=4.0
+numpy>=1.24
+opencv-python-headless>=4.8
+reportlab>=4.0
+pandas>=2.0
+streamlit>=1.45
+pytest>=7.4
+# optional: LLM rewriting of the letter (set LLM_MODEL / LLM_API_KEY in .env)
+# litellm>=1.40
