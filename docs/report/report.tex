@@ -1,0 +1,507 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\setlist{nosep, leftmargin=*}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\title{VeriClaim\\[4pt]
+\large Explainable and traceable triage of automobile insurance claims\\[2pt]
+\normalsize HackShield Graduate Hackathon E2 -- Data \& AI Challenge -- Team M\&Ms}
+\date{December 10, 2026}
+\author{}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\section{Team}
+
+\begin{tabularx}{\textwidth}{@{}lllL@{}}
+\toprule
+\textbf{Team name} & \textbf{Member} & \textbf{GitHub} & \textbf{Email} \\
+\midrule
+\multirow{2}{*}{M\&Ms} & Mouad El Idrissi & mouad-el-idrissi & mouadelidrissi425@gmail.com \\
+ & Moncef Alami & moncefalami & moncefalami72@gmail.com \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+Repository: \url{https://github.com/mouad-el-idrissi/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge},
+branch \texttt{BRANCH\_M\&Ms}.
+
+\section{Project description}
+
+Processing an automobile claim requires a handler to cross-check a declaration form, damage
+photos, a repair estimate and the insurance contract, and to spot possible fraud. VeriClaim is a
+prototype that automates this triage while keeping every conclusion verifiable.
+
+For each claim the system:
+\begin{enumerate}
+  \item validates the incoming file and its attachments;
+  \item analyses three types of information: the claim form (JSON), the damage images (SVG
+        illustrations and raster photos) and the repair estimate (TXT or PDF);
+  \item writes every finding into a typed \textbf{EvidenceStore}, each with an identifier,
+        a source reference and a confidence;
+  \item retrieves the applicable contract clauses (C-01 to C-05);
+  \item computes an explainable fraud-risk score made of named signals;
+  \item lets a \textbf{blind arbiter}, which only reads the EvidenceStore, decide
+        \texttt{covered}, \texttt{not\_covered}, or send the claim to human review or fraud review;
+  \item rejects any decision that cites an evidence identifier that does not exist;
+  \item drafts a letter to the policyholder.
+\end{enumerate}
+
+We targeted the \emph{intermediate} level of the brief (two or more modalities, EvidenceStore,
+contract retrieval with citations, fraud score, human review) and added several \emph{advanced}
+elements: parallel orchestration, a blind arbiter tested without the raw files, a review queue and
+an evaluation dashboard.
+
+\section{Architecture and workflow}
+
+\noindent\begin{minipage}{\textwidth}
+{\small
+\begin{verbatim}
+Claim file -> Intake (Pydantic validation, policy lookup, file types, type routing)
+                 |     deterministic orchestrator: specialists in parallel, 1 retry each
+      +----------+-------------+-----------------+
+      v          v             v                 v
+  Form agent  Policy agent  Image agent       Document agent
+      +----------+-------------+-----------------+
+                 v
+          EvidenceStore  (checked against contracts/evidence-store.schema.json)
+          +------+-----------------------+
+          v                              v
+  Contract reasoner (BM25)      Consistency auditor + fraud aggregator
+          +------+-----------------------+
+                 v
+   Blind arbiter (receives only a JSON copy of the EvidenceStore)
+                 v
+   Citation validator -> rejected and regenerated if a cited id does not exist
+                 v
+   Decision JSON + draft letter
+\end{verbatim}
+}
+\end{minipage}
+
+\subsection{Components}
+
+\begin{tabularx}{\textwidth}{@{}p{3.6cm}L@{}}
+\toprule
+\textbf{Component} & \textbf{Role} \\
+\midrule
+Intake & Validates the claim with Pydantic, resolves attachments, flags unknown policies and
+unsupported files (\texttt{invalid\_input}), missing files (\texttt{extraction\_failed}). Infers the
+incident type from the description when the form omits it (keyword routing). \\
+Form agent & Turns the form into evidence: incident date, type, description (with the damaged
+zone and declared severity), declared amount, attachment list. \\
+Policy agent & Writes the policy period, coverage and deductible into the EvidenceStore, so the
+arbiter never opens the policy file. \\
+Image agent & SVG: reads the accessible title and description and checks that a red damage
+region is actually drawn. Photos: decodability, resolution, blur (variance of the Laplacian) and
+exposure; failures give \texttt{low\_quality}. \\
+Document agent & Reads TXT and PDF estimates (pypdf): total amount (French and English number
+formats), date (ISO or dd/mm/yyyy), damaged area and repair category (bodywork or mechanical).
+Unreadable documents give \texttt{low\_quality}; missing fields give \texttt{extraction\_failed}. \\
+Contract reasoner & Splits the contract on its clause headings (one chunk per clause) and runs
+BM25 queries built from the evidence (coverage, exclusion, evidence requirement, fraud review,
+deductible). Retrieved clauses are written back as evidence \texttt{ev-contract-c-XX}. \\
+Consistency auditor and fraud aggregator & Cross-check the modalities (dates, amounts, damaged
+zones, severity) and produce named signals, each citing the evidence it relies on. \\
+Blind arbiter & Rule-based decision that reads only the serialised EvidenceStore. Each reasoning
+step cites evidence identifiers or clause identifiers. \\
+Citation validator & Checks that every citation exists in the EvidenceStore. Otherwise the output
+is rejected, kept in \texttt{rejected\_outputs}, regenerated once, and the claim is routed to a
+human (\texttt{citation\_invalid}). \\
+Letter writer & Template letter; optional rewording by an LLM through LiteLLM, which cannot change
+facts, amounts or clauses. \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Decision rules of the arbiter}
+
+The rules are applied in this order:
+\begin{enumerate}
+  \item invalid form or unknown policy: human review;
+  \item incident outside the policy period: \texttt{not\_covered} (C-01);
+  \item excluded event (mechanical failure): \texttt{not\_covered} (C-02); guarantee not in the
+        policy: \texttt{not\_covered};
+  \item fraud score $\geq 0.5$: fraud review (C-04), with the explicit statement that a signal is
+        not proof of fraud;
+  \item missing or unusable evidence (no relevant estimate, no image showing damage, unreadable
+        file): human review (C-03). Missing evidence never increases the fraud score;
+  \item fraud score $\geq 0.25$ or unresolved inconsistency: human review;
+  \item otherwise \texttt{covered}: eligible amount = estimate $-$ deductible (C-01, C-05);
+        if the confidence of the cited evidence is below 0.70, human review.
+\end{enumerate}
+
+\subsection{Fraud score}
+
+The score is the capped sum of the weights of the triggered signals. Following clause C-04, each
+\emph{material} contradiction reaches the fraud-review threshold on its own; minor inconsistencies
+and context signals only add up.
+
+\begin{tabularx}{\textwidth}{@{}Lrl@{}}
+\toprule
+\textbf{Signal} & \textbf{Weight} & \textbf{Type} \\
+\midrule
+Repair estimate dated before the incident & 0.50 & material \\
+Declared amount and estimate differ by a factor $\geq 3$ & 0.50 & material \\
+Damaged zone differs between declaration, estimate and images & 0.50 & material \\
+Declared amount and estimate differ by a factor between 1.5 and 3 & 0.15 & minor \\
+Major damage declared, moderate damage in the estimate or images & 0.15 & minor \\
+Policy started less than 30 days before the incident & 0.10 & context \\
+Declaration more than 30 days after the incident & 0.10 & context \\
+Declared amount above 8\,000 EUR & 0.05 & context \\
+\bottomrule
+\end{tabularx}
+
+An estimate that does not concern the declared event (for example a bodywork estimate attached
+to an engine failure) is reported as an inconsistency but is not used in the cross-checks.
+
+\section{Datasets and sources}
+
+\begin{tabularx}{\textwidth}{@{}p{4.3cm}L@{}}
+\toprule
+\textbf{Dataset} & \textbf{Use} \\
+\midrule
+Starter synthetic dataset (\nolinkurl{data/synthetic-dataset}) & The 4 official cases, 4 policies,
+the 5-clause contract and the expected results. Development and final check. \\
+Starter sample claim (\nolinkurl{data/sample-claim}) & 3 SVG images, a repair estimate, a form and
+an example EvidenceStore. Development and demo. \\
+Generated development set (seed 7, 86 claims) & Produced by our generator, used during
+development. \\
+Generated held-out test set (seed 2026, 140 claims) & Produced by our generator with another seed,
+evaluated once and never used for tuning. Committed in \nolinkurl{data/generated/test}. \\
+VehiDE (Kaggle, Apache 2.0) & Recommended for real damage photos. Not used for training in this
+phase (see limitations); the image agent exposes the extension point. \\
+\bottomrule
+\end{tabularx}
+
+All data is synthetic. No personal data, real customer data or external dataset is committed.
+
+\subsection{Perturbation generator}
+
+\texttt{evaluation/generate\_cases.py} creates, for each claim, its own policy, images and
+estimate from 20 scenario templates. Labels come from the scenario and the contract clauses, not
+from the pipeline. Wording (French or English), estimate layout (3 formats), number formats
+(\texttt{1850}, \texttt{1,850.00}, \texttt{1 850,00}), date formats, file format (35\,\% PDF,
+65\,\% TXT), amounts, dates, damaged zones and extra undamaged views are drawn at random.
+
+Scenarios: clean collision (30), missing estimate (8), missing image (6), no attachments (4),
+unreadable estimate (6), blurry or dark photo only (6), referenced file missing (5), incident outside
+the policy period (8), mechanical exclusion (8), theft not covered (5), backdated estimate (8),
+inflated amount (8), zone mismatch (6), moderate amount gap (5), severity mismatch (5), new policy
+with clean claim (5), honest claim with several weak signals (5), staged but consistent fraud (5),
+invalid input (4), unknown policy (3).
+
+The last two difficult families were added on purpose: honest claims with several weak context
+signals (to measure false alarms) and staged frauds whose documents are fully consistent (to
+measure what the system cannot see).
+
+\section{Models, algorithms and technologies}
+
+\begin{tabularx}{\textwidth}{@{}p{4.2cm}L@{}}
+\toprule
+\textbf{Element} & \textbf{Choice} \\
+\midrule
+Language and schemas & Python 3.10+, Pydantic 2, JSON Schema (official EvidenceStore schema) \\
+Orchestration & Deterministic Python orchestrator, \texttt{ThreadPoolExecutor} for parallel
+specialists, one retry per specialist \\
+Document understanding & pypdf text extraction, regular expressions for amount, date, zone and
+reference \\
+Image analysis & SVG semantic parsing (title, description, drawn regions); OpenCV quality gate
+for photos (Laplacian variance, brightness, resolution) \\
+Contract retrieval & Section-aware chunking and BM25 (\texttt{rank\_bm25}) with light stemming \\
+Fraud scoring & Weighted, named rule signals with evidence references \\
+Decision & Rule-based blind arbiter and citation validator \\
+Letter & Template; optional LiteLLM rewording (disabled by default) \\
+Demo & Streamlit: claim processing, live perturbations, review queue, evaluation dashboard \\
+Tests & pytest (28 tests) \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Deterministic and probabilistic parts.} The whole decision path is deterministic: the same
+input always gives the same decision, amount and citations. The confidence values come from the
+reliability of each extraction. No language model takes part in the decision. This choice makes
+the system reproducible, auditable and free to run.
+
+\section{Modifications to the starter project}
+
+\begin{itemize}
+  \item Added the package \texttt{vericlaim/} (intake, agents, EvidenceStore, contract reasoner,
+        consistency and fraud, arbiter, orchestrator, letter, command line).
+  \item Added \texttt{evaluation/} (perturbation generator and metrics bench), \texttt{tests/},
+        \texttt{app/} (Streamlit demo), \texttt{results/}, \texttt{data/generated/},
+        \texttt{requirements.txt}, \texttt{pytest.ini}.
+  \item Replaced the README with installation and run instructions; the starter README is kept in
+        \texttt{docs/STARTER\_README.md}. Extended \texttt{.gitignore}.
+  \item The starter brief, contract, schema and synthetic data are unchanged.
+\end{itemize}
+
+\section{Test cases and experimental protocol}
+
+\begin{enumerate}
+  \item \textbf{Official cases.} The 4 cases of \nolinkurl{data/synthetic-dataset} compared with
+        \nolinkurl{expected-results.json} (decision, route, fraud risk, required clauses).
+  \item \textbf{Automated tests} (\texttt{python -m pytest}): the 4 official cases; the
+        1550~EUR amount of case 001; no accusation in case 003; existence of every citation;
+        schema validity of every EvidenceStore; an arbiter that invents citations (must be
+        rejected); the arbiter run after deleting all raw files (same decision); a static check that
+        the arbiter code has no file access; and 9 perturbations (missing file, unreadable document,
+        corrupted image, date moved after the estimate, date outside the policy, invalid input,
+        unknown policy, unsupported file type, estimate supplied as a real PDF).
+  \item \textbf{Development set} (seed 7, 86 claims) used while building.
+  \item \textbf{Held-out test set} (seed 2026, 140 claims) generated after the system was frozen
+        and evaluated once. The thresholds and rules were not changed afterwards. One measurement
+        bug was corrected in the evaluation script (claims without a processed estimate were counted
+        as extraction failures); the claims themselves were checked to be byte-identical.
+\end{enumerate}
+
+A claim counts as correct only if both the decision and the route match the label.
+
+\section{Results and evaluation metrics}
+
+\begin{tabularx}{\textwidth}{@{}Lrrr@{}}
+\toprule
+\textbf{Metric} & \textbf{Official (4)} & \textbf{Dev (86)} & \textbf{Test (140)} \\
+\midrule
+Decision and route accuracy & 100\,\% & 93.0\,\% & \textbf{92.1\,\%} \\
+Citations that exist in the EvidenceStore & 100\,\% & 100\,\% & \textbf{100\,\%} \\
+Decisions without a valid citation & 0\,\% & 0\,\% & \textbf{0\,\%} \\
+Required clauses cited & 100\,\% & 93.0\,\% & 92.1\,\% \\
+Fraud precision & 100\,\% & 100\,\% & 100\,\% \\
+Fraud recall & 100\,\% & 82.4\,\% & 77.8\,\% \\
+Fraud F1 & 100\,\% & 90.3\,\% & 87.5\,\% \\
+Eligible amount exact (covered claims) & 100\,\% & -- & 100\,\% \\
+Estimate amount extracted exactly & 100\,\% & -- & 100\,\% (113 estimates) \\
+EvidenceStore schema errors & 0 & 0 & 0 \\
+\bottomrule
+\end{tabularx}
+
+\subsection*{Official cases}
+
+\begin{tabularx}{\textwidth}{@{}lLL@{}}
+\toprule
+\textbf{Case} & \textbf{Expected} & \textbf{Obtained} \\
+\midrule
+CLM-SYN-001 & covered, automatic, low risk, C-01, C-05 & covered, automatic, fraud 0.00,
+1550~EUR (1850 $-$ 300), cites C-01, C-05 \\
+CLM-SYN-002 & human review, C-03 & human review: estimate missing and the image shows no damage;
+cites C-03; fraud risk unknown \\
+CLM-SYN-003 & fraud review, high risk, C-01, C-04 & fraud review, score 1.00: estimate dated 7 days
+before the incident, amount 5.3 times higher, major damage declared but moderate observed, high
+amount; cites C-04, C-01; ``not proof of fraud'' \\
+CLM-SYN-004 & not covered, low risk, C-02 & not covered, fraud 0.00, cites C-02; the bodywork
+estimate is flagged as unrelated to an engine failure \\
+\bottomrule
+\end{tabularx}
+
+\subsection*{Accuracy per scenario on the test set}
+
+\begin{tabularx}{\textwidth}{@{}Lr|Lr@{}}
+\toprule
+\textbf{Scenario} & \textbf{Correct} & \textbf{Scenario} & \textbf{Correct} \\
+\midrule
+Clean collision & 30/30 & Backdated estimate & 8/8 \\
+Missing estimate & 8/8 & Inflated amount & 8/8 \\
+Missing image & 6/6 & Zone mismatch & 5/6 \\
+No attachments & 4/4 & Moderate amount gap & 5/5 \\
+Unreadable estimate & 6/6 & Severity mismatch & 5/5 \\
+Blurry or dark photo only & 6/6 & New policy, clean claim & 5/5 \\
+Referenced file missing & 5/5 & Honest claim, weak signals & 0/5 \\
+Outside policy period & 8/8 & Staged consistent fraud & 0/5 \\
+Mechanical exclusion & 8/8 & Invalid input & 4/4 \\
+Theft not covered & 5/5 & Unknown policy & 3/3 \\
+\bottomrule
+\end{tabularx}
+
+\section{Examples}
+
+\subsection*{Correct predictions}
+\begin{itemize}
+  \item \textbf{CLM-SYN-001}: the arbiter cites the incident date and type, the policy period and
+        coverage, the estimate amount (\nolinkurl{ev-pdf-repair-estimate-amount}), the damage image
+        (\nolinkurl{ev-image-damage-left-side}), the deductible, C-01 and C-05, and computes 1550~EUR.
+  \item \textbf{CLM-SYN-003}: four signals, each pointing to evidence (for example
+        \nolinkurl{ev-pdf-repair-estimate-date} and \nolinkurl{ev-form-incident-date} for the date
+        contradiction); the claim goes to fraud review without any accusation.
+  \item \textbf{Robustness}: removing the estimate, corrupting the image or making the estimate
+        unreadable sends case 001 to human review with an explicit error state
+        (\texttt{extraction\_failed} or \texttt{low\_quality}) and clause C-03.
+\end{itemize}
+
+\subsection*{Errors}
+\begin{itemize}
+  \item \textbf{Missed zone mismatch (CLM-GEN-026-106)}: the estimate concerns the
+        \emph{coffre} (trunk) and the image shows the front-left wing. The zone matcher only compares
+        explicit sides and positions; it does not know that a trunk is at the rear, so no
+        contradiction was found and the claim was accepted automatically.
+  \item \textbf{Staged consistent fraud (5 claims)}: the documents agree with each other, so no
+        signal fires and the claims are accepted. Detecting them needs data we do not have (claim
+        history, repairer network, photo forensics).
+\end{itemize}
+
+\subsection*{False positives}
+\begin{itemize}
+  \item \textbf{Honest claims with weak signals (5 claims)}: policy started 10 to 21 days before
+        the incident, declaration 42 to 64 days late, amount above 8\,000~EUR. The three context
+        signals add up to 0.25 and send the claim to \emph{human review} instead of automatic
+        acceptance. These are review false positives, not fraud accusations: no honest claim was sent
+        to fraud review (0 fraud false positives).
+\end{itemize}
+
+\section{Fraud-detection performance}
+
+A claim is predicted as fraud when it is routed to fraud review. On the held-out test set
+(27 fraud claims, 113 non-fraud):
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \textbf{Predicted fraud} & \textbf{Predicted not fraud} \\
+\midrule
+\textbf{Actual fraud} & 21 (TP) & 6 (FN) \\
+\textbf{Actual not fraud} & 0 (FP) & 113 (TN) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Precision 100\,\%, recall 77.8\,\%, F1 87.5\,\%. Every detected fraud scenario that leaves a
+contradiction in the documents (backdated estimate, inflated amount) was caught (16/16). The
+6 misses are the 5 staged consistent claims and the trunk case above.
+
+Score distribution: 99 claims in [0, 0.1), 13 in [0.1, 0.2), 7 in [0.2, 0.3), 21 in [0.5, 0.6].
+The gap between 0.3 and 0.5 shows a clear separation between context signals and material
+contradictions. Review thresholds: 0.25 (human review) and 0.50 (fraud review).
+
+\section{Decision accuracy and human-review rate}
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Expected / predicted} & \textbf{automatic} & \textbf{human review} & \textbf{fraud review} &
+\textbf{Recall} \\
+\midrule
+automatic (61) & 56 & 5 & 0 & 91.8\,\% \\
+human review (52) & 0 & 52 & 0 & 100\,\% \\
+fraud review (27) & 6 & 0 & 21 & 77.8\,\% \\
+\midrule
+Precision & 90.3\,\% & 91.2\,\% & 100\,\% & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+  \item Decision accuracy: 92.1\,\%; routing accuracy: 92.1\,\%.
+  \item Routes on the test set: automatic 44.3\,\%, human review 40.7\,\%, fraud review 15.0\,\%.
+        The high review share follows from the test design (more than half of the scenarios are
+        perturbations); on the official cases the human-review rate is 25\,\%.
+  \item Every ambiguous case (missing, unreadable or invalid evidence) was sent to a human
+        (human-review recall 100\,\%), and no automatic decision was made on incomplete evidence.
+\end{itemize}
+
+\section{Processing time, cost and limitations}
+
+\subsection*{Processing time}
+Measured on the held-out set (2-core cloud CPU, no GPU):
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Step} & \textbf{Mean (ms)} & \textbf{p95 (ms)} \\
+\midrule
+Intake & 0.12 & 0.19 \\
+Form agent & 0.12 & 0.16 \\
+Specialists in parallel (images, documents) & 2.85 & 4.71 \\
+Contract retrieval & 0.32 & 0.44 \\
+Consistency and fraud & 0.03 & 0.05 \\
+Blind arbiter & 0.10 & 0.15 \\
+Letter & 0.01 & 0.02 \\
+\midrule
+\textbf{Total per claim} & \textbf{4.5} & \textbf{6.8} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first PDF of a run takes about 140~ms because the PDF library is loaded once.
+
+\subsection*{Cost}
+0~EUR per claim: no paid API, no GPU, runs offline on a laptop. If the optional LLM rewording of
+the letter is enabled, an illustrative cost is about 600 tokens per letter, i.e. well below
+0.001~EUR per claim with a small hosted model.
+
+\subsection*{Limitations}
+\begin{itemize}
+  \item \textbf{Real photos}: only a quality gate is implemented. Damage localisation on real
+        photos is not trained; a photo without readable content sends the claim to a human.
+  \item \textbf{Zone reasoning}: implicit positions of parts (trunk at the rear, hood at the front)
+        are not modelled.
+  \item \textbf{Rule-based extraction}: the document agent depends on the layout of the estimate;
+        an estimate with an unusual layout gives \texttt{extraction\_failed} and a human review rather
+        than a wrong amount.
+  \item \textbf{Fraud}: only document inconsistencies are detected; no history, no network analysis,
+        no image forensics. Weights were set from the contract, not learned from labelled data.
+  \item \textbf{Evaluation}: the test set comes from our own generator. It is randomised and was
+        never used for tuning, but it reflects our understanding of the problem; real claims will be
+        more varied.
+  \item \textbf{Scope}: no audio modality, no persistence (Supabase) and no tracing service
+        (Langfuse); the contract has 5 short clauses, far from real contracts with endorsements and
+        cross-references.
+\end{itemize}
+
+\section{Challenges and future improvements}
+
+\subsection*{Challenges}
+\begin{itemize}
+  \item \textbf{Conflicting traps in the official cases}: in CLM-SYN-002 the image also contradicts
+        the declaration, but the expected route is human review, not fraud; in CLM-SYN-004 the
+        attached estimate is dated before the incident, but the expected risk is low. We solved them
+        with two explicit rules: missing evidence routes to a human before any fraud logic, and an
+        estimate that does not concern the declared event is excluded from cross-checks.
+  \item \textbf{Measuring without ground truth}: we built a scenario generator with randomised
+        formats and kept a separate held-out seed.
+  \item \textbf{Keeping the arbiter blind}: all policy and contract information had to be written
+        into the EvidenceStore first; we test this by deleting every raw file before running the
+        arbiter.
+\end{itemize}
+
+\subsection*{Future improvements}
+\begin{enumerate}
+  \item Train a damage detector and segmenter on VehiDE (for example YOLO with segmentation) to
+        localise damage and estimate severity on real photos, evaluated with mAP on a held-out split.
+  \item Add a part-to-position map and a severity model to strengthen cross-modal checks.
+  \item Replace the regex extractor with a document question-answering model for unseen layouts,
+        keeping the citation validator in front of it.
+  \item Learn the fraud weights on a labelled public dataset (for example the CC0 Vehicle Insurance
+        Claim Fraud Detection dataset) and add claim history signals.
+  \item Hybrid retrieval (dense embeddings + BM25 + reranker) for long real contracts with
+        endorsements.
+  \item Persist claims and reviewer decisions (Supabase) and trace each run (Langfuse); feed reviewer
+        decisions back into the evaluation.
+  \item Audio declarations (Whisper transcription) as a fourth modality.
+\end{enumerate}
+
+\appendix
+\section{How to run}
+
+{\small
+\begin{verbatim}
+pip install -r requirements.txt
+python -m vericlaim synthetic                 # 4 official cases -> results/synthetic/
+python -m pytest -q                           # 28 automated tests
+python evaluation/run_eval.py --set data/generated/test --out results/eval-test
+streamlit run app/streamlit_app.py            # demo, review queue, dashboard
+\end{verbatim}
+}
+
+\end{document}
