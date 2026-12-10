@@ -2,6 +2,9 @@
 
 **Team M&Ms** - HackShield Graduate Hackathon E2, Data & AI Challenge - branch `BRANCH_M&Ms`
 
+> **Project report (PDF): [VeriClaim_Report_MandMs.pdf](VeriClaim_Report_MandMs.pdf)**
+> (also in [`docs/`](docs/VeriClaim_Report_MandMs.pdf); LaTeX source in [`docs/report/`](docs/report/report.tex))
+
 VeriClaim receives an automobile insurance claim (declaration form, damage images, repair estimate),
 turns every finding into a cited piece of evidence, retrieves the applicable contract clauses,
 computes an explainable fraud-risk score, and lets a **blind arbiter** decide:
@@ -153,6 +156,7 @@ Everything else was written by the team.
 ```text
 .
 ├── README.md                 this guide
+├── VeriClaim_Report_MandMs.pdf   project report (PDF)
 ├── requirements.txt          Python libraries
 ├── pytest.ini                test configuration
 ├── .gitignore
