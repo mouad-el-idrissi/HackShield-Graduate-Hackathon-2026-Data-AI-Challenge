@@ -103,6 +103,13 @@ def show_result(res: dict) -> None:
                      "evidence": e["claim"] if e else "NOT FOUND", "confidence": e["confidence"] if e else None})
     st.dataframe(pd.DataFrame(rows), width="stretch", hide_index=True)
 
+    ml = store["fraud"].get("ml_model")
+    if ml:
+        st.subheader("Learned fraud model (advisory, does not change the decision)")
+        c1, c2 = st.columns([1, 3])
+        c1.metric("ML fraud probability", f"{ml['probability']:.2f}")
+        c2.dataframe(pd.DataFrame(ml["top_factors"]), width="stretch", hide_index=True)
+
     if store["fraud"].get("signal_details"):
         st.subheader("Fraud signals (a signal is not proof of fraud)")
         st.dataframe(pd.DataFrame([{"signal": s["signal"], "weight": s["weight"], "explanation": s["explanation"],
@@ -295,6 +302,16 @@ with tab_eval:
         c[1].metric("Fraud recall", f"{f['recall_pct']}%")
         c[2].metric("Fraud F1", f"{f['f1_pct']}%")
         c[3].metric("Cost per claim", f"{m['estimated_cost_eur_per_claim']} EUR")
+        cmp_ = m.get("fraud_rules_vs_ml")
+        if cmp_:
+            st.subheader("Fraud detection: rules vs learned model (logistic regression)")
+            st.dataframe(pd.DataFrame([
+                {"method": "Rules (decides)", **{k: cmp_["rules"][k] for k in
+                 ("auc", "precision_pct", "recall_pct", "f1_pct", "tp", "fp", "fn")}},
+                {"method": "Logistic regression (advisory)", **{k: cmp_["ml_logistic_regression"][k] for k in
+                 ("auc", "precision_pct", "recall_pct", "f1_pct", "tp", "fp", "fn")}}]),
+                width="stretch", hide_index=True)
+            st.caption(f"{cmp_['claims_scored']} claims with evidence; threshold 0.5. " + cmp_["note"])
         st.subheader("Routing confusion matrix (rows = expected, columns = predicted)")
         st.dataframe(pd.DataFrame(m["routing_confusion_matrix"]).T, width="stretch")
         st.subheader("Fraud score distribution")

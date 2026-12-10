@@ -26,6 +26,7 @@ Open <http://localhost:8501>. Stop with `Ctrl+C`.
    - the arbiter's reasoning, step by step, with the citations of each step;
    - the citations table: each id, whether it exists, its source, statement and confidence;
    - the fraud signals with their weight and evidence;
+   - the probability of the learned fraud model and its 3 strongest factors (advisory);
    - expandable: full EvidenceStore (downloadable), trace and timings, draft letter.
 
 Suggested demo: `CLM-SYN-001` (covered, 1550 EUR), `CLM-SYN-003` (fraud review),
@@ -43,5 +44,5 @@ then `CLM-SYN-001` with *Remove the repair estimate* (human review, clause C-03)
 ## Tab 3 - Evaluation dashboard
 
 Choose `eval-test` (held-out), `eval-official` or `eval-dev` to see accuracy, review rates, citation
-validity, fraud precision / recall / F1, latency, cost, the routing confusion matrix, the fraud score
+validity, fraud precision / recall / F1, the rules vs learned model comparison, latency, cost, the routing confusion matrix, the fraud score
 distribution, accuracy per scenario and the list of errors. The numbers are read from `results/`.
