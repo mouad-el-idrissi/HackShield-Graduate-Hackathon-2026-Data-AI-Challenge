@@ -1,0 +1,74 @@
+{
+  "n_claims": 4,
+  "decision_accuracy_pct": 100.0,
+  "routing_accuracy_pct": 100.0,
+  "decision_and_route_accuracy_pct": 100.0,
+  "routing_per_class": {
+    "automatic": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "support": 2
+    },
+    "human_review": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "support": 1
+    },
+    "fraud_review": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "support": 1
+    }
+  },
+  "routing_confusion_matrix": {
+    "automatic": {
+      "automatic": 2,
+      "human_review": 0,
+      "fraud_review": 0
+    },
+    "human_review": {
+      "automatic": 0,
+      "human_review": 1,
+      "fraud_review": 0
+    },
+    "fraud_review": {
+      "automatic": 0,
+      "human_review": 0,
+      "fraud_review": 1
+    }
+  },
+  "automatic_rate_pct": 50.0,
+  "human_review_rate_pct": 25.0,
+  "fraud_review_rate_pct": 25.0,
+  "decisions_without_valid_citation_pct": 0.0,
+  "citation_existence_rate_pct": 100.0,
+  "required_clause_recall_pct": 100.0,
+  "eligible_amount_exact_pct": 100.0,
+  "estimate_amount_extraction_exact_pct": 0.0,
+  "fraud": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0,
+    "f1_pct": 100.0
+  },
+  "fraud_score_histogram": {
+    "0.0-0.1": 3,
+    "0.9-1.0": 1
+  },
+  "latency_ms": {
+    "mean": 3.67,
+    "p50": 3.43,
+    "p95": 6.54,
+    "max": 6.54
+  },
+  "agent_error_counts": {},
+  "error_state_counts": {},
+  "schema_errors": 0,
+  "accuracy_per_scenario": {
+    "official": "4/4"
+  },
+  "estimated_cost_eur_per_claim": 0.0
+}

@@ -1,0 +1,191 @@
+[
+ {
+  "claim_id": "CLM-SYN-001",
+  "scenario": "official",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-repair-estimate-amount",
+   "ev-image-damage-left-side",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1550.0,
+  "pred_amount": 1550.0,
+  "error_states": [],
+  "latency_ms": 6.54,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 1.65,
+   "specialists_parallel": 2.22,
+   "contract_rag": 0.81,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.38,
+   "letter": 0.02,
+   "total": 6.54
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1850 EUR - deductible 300 EUR = 1550 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": 1850.0,
+  "attachment_format": null
+ },
+ {
+  "claim_id": "CLM-SYN-002",
+  "scenario": "official",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage-front-bumper"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.27,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.85,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.02,
+   "total": 2.27
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": null
+ },
+ {
+  "claim_id": "CLM-SYN-003",
+  "scenario": "official",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 1.0,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-01",
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-form-description",
+   "ev-form-incident-date",
+   "ev-image-damage-left-side",
+   "ev-pdf-repair-estimate-amount",
+   "ev-pdf-repair-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 8,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.43,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.44,
+   "contract_rag": 0.38,
+   "consistency_fraud": 0.06,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 3.43
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-11-18, before the declared incident (2026-11-25). Declared amount (9800 EUR) and estimate (1850 EUR) differ by a factor 5.3. Major damage is declared but the estimate/images show moderate damage. High declared amount (9800 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": 1850.0,
+  "attachment_format": null
+ },
+ {
+  "claim_id": "CLM-SYN-004",
+  "scenario": "official",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.43,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.12,
+   "specialists_parallel": 0.63,
+   "contract_rag": 0.41,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 2.43
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": 1850.0,
+  "attachment_format": null
+ }
+]
