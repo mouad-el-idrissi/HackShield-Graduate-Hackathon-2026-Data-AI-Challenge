@@ -1,6 +1,6 @@
 # `tests/` - automated tests
 
-`test_pipeline.py` contains 28 tests (pytest). Run them from the project root:
+`test_pipeline.py` contains 32 tests (pytest). Run them from the project root:
 
 ```bash
 python -m pytest -q
@@ -26,6 +26,15 @@ The saved output of the last run is in [`results/pytest-output.txt`](../results/
 | `test_arbiter_is_blind_to_raw_files` | raw files deleted, arbiter rerun: same decision |
 | `test_arbiter_source_has_no_file_access` | the arbiter code contains no file-reading call |
 | `test_decision_record_type` | the arbiter returns a typed decision |
+
+## Learned fraud model
+
+| Test | Checks |
+|---|---|
+| `test_ml_model_is_trained_and_loads` | the weights load and the validation AUC is above 0.9 |
+| `test_ml_probability_ranks_suspicious_claim_higher` | CLM-SYN-001 below 0.5, CLM-SYN-003 above 0.5 |
+| `test_ml_is_advisory_and_does_not_change_decisions` | without the model, every decision, route, citation and amount is identical |
+| `test_ml_reads_only_the_evidence` | the model code reads no claim file |
 
 ## Robustness (perturbations)
 

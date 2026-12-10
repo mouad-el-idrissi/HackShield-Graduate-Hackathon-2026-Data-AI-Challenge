@@ -186,3 +186,39 @@ def test_sample_demo_claim_runs():
 
 def test_decision_record_type():
     assert isinstance(arbiter.decide(run("CLM-SYN-004")["evidence_store"]), DecisionRecord)
+
+
+# ---------------------------------------------------------------- advisory ML fraud model
+def test_ml_model_is_trained_and_loads():
+    from vericlaim import ml_fraud
+    model = ml_fraud.load_model()
+    assert model is not None and len(model["coef"]) == len(ml_fraud.FEATURES)
+    assert model["validation_metrics"]["auc"] > 0.9
+
+
+def test_ml_probability_ranks_suspicious_claim_higher():
+    p_normal = run("CLM-SYN-001")["decision"]["ml_fraud_probability"]
+    p_suspect = run("CLM-SYN-003")["decision"]["ml_fraud_probability"]
+    assert 0 <= p_normal < 0.5 < p_suspect <= 1
+
+
+def test_ml_is_advisory_and_does_not_change_decisions(monkeypatch):
+    """Without the model, every official decision, route and citation stays the same."""
+    from vericlaim import ml_fraud
+    with_ml = {c: run(c)["decision"] for c in CLAIMS}
+    monkeypatch.setattr(ml_fraud, "predict", lambda features, model=None: None)
+    for c in CLAIMS:
+        d = run(c)["decision"]
+        assert d["ml_fraud_probability"] is None
+        for k in ("decision", "route", "citations", "fraud_score", "eligible_amount_eur"):
+            assert d[k] == with_ml[c][k]
+
+
+def test_ml_reads_only_the_evidence():
+    import ast as _ast
+    from vericlaim import ml_fraud
+    tree = _ast.parse(Path(ml_fraud.__file__).read_text())
+    calls = {n.func.attr if isinstance(n.func, _ast.Attribute) else getattr(n.func, "id", "")
+             for n in _ast.walk(tree) if isinstance(n, _ast.Call)}
+    # the only file it may read is its own weights file
+    assert "read_bytes" not in calls and "open" not in calls
