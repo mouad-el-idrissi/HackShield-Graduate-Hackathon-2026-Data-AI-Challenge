@@ -1,0 +1,6552 @@
+[
+ {
+  "claim_id": "CLM-GEN-026-001",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 4450.0,
+  "pred_amount": 4450.0,
+  "error_states": [],
+  "latency_ms": 5.89,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 1.39,
+   "specialists_parallel": 2.07,
+   "contract_rag": 0.75,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.15,
+   "letter": 0.02,
+   "total": 5.89
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 4450 EUR - deductible 0 EUR = 4450 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4450.0,
+  "estimate_amount_pred": 4450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-002",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3150.0,
+  "pred_amount": 3150.0,
+  "error_states": [],
+  "latency_ms": 3.36,
+  "timings": {
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.6,
+   "contract_rag": 0.33,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.15,
+   "letter": 0.01,
+   "total": 3.36
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3650 EUR - deductible 500 EUR = 3150 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3650.0,
+  "estimate_amount_pred": 3650.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-003",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 2100.0,
+  "pred_amount": 2100.0,
+  "error_states": [],
+  "latency_ms": 2.67,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.01,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 2.67
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 2850 EUR - deductible 750 EUR = 2100 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2850.0,
+  "estimate_amount_pred": 2850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-004",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3200.0,
+  "pred_amount": 3200.0,
+  "error_states": [],
+  "latency_ms": 2.53,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 0.96,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.05,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.53
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3700 EUR - deductible 500 EUR = 3200 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3700.0,
+  "estimate_amount_pred": 3700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-005",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3450.0,
+  "pred_amount": 3450.0,
+  "error_states": [],
+  "latency_ms": 2.53,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.09,
+   "specialists_parallel": 0.82,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 2.53
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3950 EUR - deductible 500 EUR = 3450 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3950.0,
+  "estimate_amount_pred": 3950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-006",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3450.0,
+  "pred_amount": 3450.0,
+  "error_states": [],
+  "latency_ms": 3.04,
+  "timings": {
+   "intake": 0.13,
+   "form_agent": 0.18,
+   "specialists_parallel": 1.32,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.04
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3450 EUR - deductible 0 EUR = 3450 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3450.0,
+  "estimate_amount_pred": 3450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-007",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3250.0,
+  "pred_amount": 3250.0,
+  "error_states": [],
+  "latency_ms": 2.85,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.22,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.85
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3750 EUR - deductible 500 EUR = 3250 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3750.0,
+  "estimate_amount_pred": 3750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-008",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 5800.0,
+  "pred_amount": 5800.0,
+  "error_states": [],
+  "latency_ms": 2.95,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 1.17,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.28,
+   "letter": 0.01,
+   "total": 2.95
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5800 EUR - deductible 0 EUR = 5800 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5800.0,
+  "estimate_amount_pred": 5800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-009",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 2850.0,
+  "pred_amount": 2850.0,
+  "error_states": [],
+  "latency_ms": 2.9,
+  "timings": {
+   "intake": 0.16,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.21,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.9
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3600 EUR - deductible 750 EUR = 2850 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3600.0,
+  "estimate_amount_pred": 3600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-010",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1100.0,
+  "pred_amount": 1100.0,
+  "error_states": [],
+  "latency_ms": 3.23,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.54,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.12,
+   "letter": 0.01,
+   "total": 3.23
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1400 EUR - deductible 300 EUR = 1100 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1400.0,
+  "estimate_amount_pred": 1400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-011",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3100.0,
+  "pred_amount": 3100.0,
+  "error_states": [],
+  "latency_ms": 2.59,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.98,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.59
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3400 EUR - deductible 300 EUR = 3100 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3400.0,
+  "estimate_amount_pred": 3400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-012",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 850.0,
+  "pred_amount": 850.0,
+  "error_states": [],
+  "latency_ms": 2.89,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.36,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.89
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 850 EUR - deductible 0 EUR = 850 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 850.0,
+  "estimate_amount_pred": 850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-013",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 5500.0,
+  "pred_amount": 5500.0,
+  "error_states": [],
+  "latency_ms": 3.01,
+  "timings": {
+   "intake": 0.16,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.6,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.01
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 6000 EUR - deductible 500 EUR = 5500 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 6000.0,
+  "estimate_amount_pred": 6000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-014",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 5150.0,
+  "pred_amount": 5150.0,
+  "error_states": [],
+  "latency_ms": 2.52,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.96,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.52
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5900 EUR - deductible 750 EUR = 5150 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5900.0,
+  "estimate_amount_pred": 5900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-015",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1550.0,
+  "pred_amount": 1550.0,
+  "error_states": [],
+  "latency_ms": 3.32,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.57,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.32
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1850 EUR - deductible 300 EUR = 1550 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1850.0,
+  "estimate_amount_pred": 1850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-016",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 2400.0,
+  "pred_amount": 2400.0,
+  "error_states": [],
+  "latency_ms": 81.58,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.09,
+   "specialists_parallel": 79.64,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.05,
+   "arbiter": 0.13,
+   "letter": 0.02,
+   "total": 81.58
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 2550 EUR - deductible 150 EUR = 2400 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2550.0,
+  "estimate_amount_pred": 2550.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-017",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 4050.0,
+  "pred_amount": 4050.0,
+  "error_states": [],
+  "latency_ms": 7.89,
+  "timings": {
+   "intake": 0.2,
+   "form_agent": 0.12,
+   "specialists_parallel": 3.22,
+   "contract_rag": 0.41,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 7.89
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 4050 EUR - deductible 0 EUR = 4050 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4050.0,
+  "estimate_amount_pred": 4050.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-018",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 2400.0,
+  "pred_amount": 2400.0,
+  "error_states": [],
+  "latency_ms": 3.42,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.59,
+   "contract_rag": 0.4,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 3.42
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 2700 EUR - deductible 300 EUR = 2400 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2700.0,
+  "estimate_amount_pred": 2700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-019",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 750.0,
+  "pred_amount": 750.0,
+  "error_states": [],
+  "latency_ms": 2.89,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.31,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.89
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1500 EUR - deductible 750 EUR = 750 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1500.0,
+  "estimate_amount_pred": 1500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-020",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 5250.0,
+  "pred_amount": 5250.0,
+  "error_states": [],
+  "latency_ms": 2.86,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.16,
+   "contract_rag": 0.38,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 2.86
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5400 EUR - deductible 150 EUR = 5250 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5400.0,
+  "estimate_amount_pred": 5400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-021",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 4000.0,
+  "pred_amount": 4000.0,
+  "error_states": [],
+  "latency_ms": 4.79,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.14,
+   "specialists_parallel": 2.65,
+   "contract_rag": 0.41,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.17,
+   "letter": 0.02,
+   "total": 4.79
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 4500 EUR - deductible 500 EUR = 4000 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4500.0,
+  "estimate_amount_pred": 4500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-022",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 6000.0,
+  "pred_amount": 6000.0,
+  "error_states": [],
+  "latency_ms": 3.27,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.14,
+   "specialists_parallel": 1.22,
+   "contract_rag": 0.41,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.14,
+   "letter": 0.02,
+   "total": 3.27
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 6000 EUR - deductible 0 EUR = 6000 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 6000.0,
+  "estimate_amount_pred": 6000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-023",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 4100.0,
+  "pred_amount": 4100.0,
+  "error_states": [],
+  "latency_ms": 3.27,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.21,
+   "specialists_parallel": 1.42,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 3.27
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 4850 EUR - deductible 750 EUR = 4100 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4850.0,
+  "estimate_amount_pred": 4850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-024",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1000.0,
+  "pred_amount": 1000.0,
+  "error_states": [],
+  "latency_ms": 3.32,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.67,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 3.32
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1300 EUR - deductible 300 EUR = 1000 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1300.0,
+  "estimate_amount_pred": 1300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-025",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1300.0,
+  "pred_amount": 1300.0,
+  "error_states": [],
+  "latency_ms": 5.8,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.13,
+   "specialists_parallel": 3.49,
+   "contract_rag": 0.41,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.14,
+   "letter": 0.03,
+   "total": 5.8
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1450 EUR - deductible 150 EUR = 1300 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1450.0,
+  "estimate_amount_pred": 1450.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-026",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 5800.0,
+  "pred_amount": 5800.0,
+  "error_states": [],
+  "latency_ms": 4.77,
+  "timings": {
+   "intake": 0.19,
+   "form_agent": 0.15,
+   "specialists_parallel": 2.27,
+   "contract_rag": 0.51,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.14,
+   "letter": 0.02,
+   "total": 4.77
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5950 EUR - deductible 150 EUR = 5800 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5950.0,
+  "estimate_amount_pred": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-027",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 2400.0,
+  "pred_amount": 2400.0,
+  "error_states": [],
+  "latency_ms": 6.66,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.15,
+   "specialists_parallel": 4.21,
+   "contract_rag": 0.43,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.17,
+   "letter": 0.02,
+   "total": 6.66
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 2400 EUR - deductible 0 EUR = 2400 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2400.0,
+  "estimate_amount_pred": 2400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-028",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3300.0,
+  "pred_amount": 3300.0,
+  "error_states": [],
+  "latency_ms": 5.34,
+  "timings": {
+   "intake": 0.16,
+   "form_agent": 0.16,
+   "specialists_parallel": 3.05,
+   "contract_rag": 0.46,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.14,
+   "letter": 0.02,
+   "total": 5.34
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3800 EUR - deductible 500 EUR = 3300 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3800.0,
+  "estimate_amount_pred": 3800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-029",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3900.0,
+  "pred_amount": 3900.0,
+  "error_states": [],
+  "latency_ms": 3.44,
+  "timings": {
+   "intake": 0.21,
+   "form_agent": 0.15,
+   "specialists_parallel": 1.68,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.44
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 4050 EUR - deductible 150 EUR = 3900 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4050.0,
+  "estimate_amount_pred": 4050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-030",
+  "scenario": "clean_collision",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 4450.0,
+  "pred_amount": 4450.0,
+  "error_states": [],
+  "latency_ms": 6.54,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 3.48,
+   "contract_rag": 0.43,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.13,
+   "letter": 0.02,
+   "total": 6.54
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5200 EUR - deductible 750 EUR = 4450 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5200.0,
+  "estimate_amount_pred": 5200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-031",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 18.82,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.16,
+   "specialists_parallel": 17.15,
+   "contract_rag": 0.42,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 18.82
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-032",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-view-other",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.28,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.44,
+   "contract_rag": 0.44,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 3.28
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-033",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.43,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.12,
+   "specialists_parallel": 0.77,
+   "contract_rag": 0.39,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.02,
+   "total": 2.43
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-034",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.32,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.66,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.32
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-035",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.39,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.12,
+   "specialists_parallel": 0.71,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.39
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-036",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.47,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.76,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.47
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-037",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.18,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.12,
+   "specialists_parallel": 0.68,
+   "contract_rag": 0.36,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.18
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-038",
+  "scenario": "missing_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.04,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 0.66,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.04
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-039",
+  "scenario": "missing_image",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.19,
+  "timings": {
+   "intake": 0.08,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.72,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.19
+  },
+  "explanation": "Human review: missing an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3700.0,
+  "estimate_amount_pred": 3700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-040",
+  "scenario": "missing_image",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.42,
+  "timings": {
+   "intake": 0.08,
+   "form_agent": 0.09,
+   "specialists_parallel": 0.74,
+   "contract_rag": 0.34,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.42
+  },
+  "explanation": "Human review: missing an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1400.0,
+  "estimate_amount_pred": 1400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-041",
+  "scenario": "missing_image",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.53,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.15,
+   "specialists_parallel": 0.74,
+   "contract_rag": 0.37,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.53
+  },
+  "explanation": "Human review: missing an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2700.0,
+  "estimate_amount_pred": 2700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-042",
+  "scenario": "missing_image",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.47,
+  "timings": {
+   "intake": 0.09,
+   "form_agent": 0.12,
+   "specialists_parallel": 0.68,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.47
+  },
+  "explanation": "Human review: missing an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2400.0,
+  "estimate_amount_pred": 2400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-043",
+  "scenario": "missing_image",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.35,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.12,
+   "specialists_parallel": 2.35,
+   "contract_rag": 0.39,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 4.35
+  },
+  "explanation": "Human review: missing an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1150.0,
+  "estimate_amount_pred": 1150.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-044",
+  "scenario": "missing_image",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.39,
+  "timings": {
+   "intake": 0.09,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.67,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.39
+  },
+  "explanation": "Human review: missing an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2000.0,
+  "estimate_amount_pred": 2000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-045",
+  "scenario": "no_attachments",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 1.24,
+  "timings": {
+   "intake": 0.02,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.06,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 1.24
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-046",
+  "scenario": "no_attachments",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 1.2,
+  "timings": {
+   "intake": 0.02,
+   "form_agent": 0.11,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 1.2
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-047",
+  "scenario": "no_attachments",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 1.09,
+  "timings": {
+   "intake": 0.02,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.05,
+   "letter": 0.01,
+   "total": 1.09
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-048",
+  "scenario": "no_attachments",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 1.16,
+  "timings": {
+   "intake": 0.01,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.05,
+   "letter": 0.01,
+   "total": 1.16
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event and an image showing the declared damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-049",
+  "scenario": "unreadable_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 2.69,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.26,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.69
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-049/estimate.pdf (Could not read document: PdfStreamError).",
+  "agent_errors": [
+   [
+    "document_agent",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-050",
+  "scenario": "unreadable_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 2.5,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.95,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.5
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-050/estimate.txt (Document is empty or unreadable).",
+  "agent_errors": [
+   [
+    "document_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-051",
+  "scenario": "unreadable_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-view-other",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 2.89,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.54,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.89
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-051/estimate.txt (Document is empty or unreadable).",
+  "agent_errors": [
+   [
+    "document_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-052",
+  "scenario": "unreadable_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 2.41,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.0,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.41
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-052/estimate.pdf (Could not read document: PdfStreamError).",
+  "agent_errors": [
+   [
+    "document_agent",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-053",
+  "scenario": "unreadable_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-view-other",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 3.18,
+  "timings": {
+   "intake": 0.19,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.66,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.18
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-053/estimate.pdf (Could not read document: PdfStreamError).",
+  "agent_errors": [
+   [
+    "document_agent",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-054",
+  "scenario": "unreadable_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 2.49,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.96,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.49
+  },
+  "explanation": "Human review: missing a repair estimate documenting the declared event; unusable attachment(s): files/CLM-GEN-026-054/estimate.pdf (Could not read document: EmptyFileError).",
+  "agent_errors": [
+   [
+    "document_agent",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-055",
+  "scenario": "blurry_photo_only",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-photo"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 46.6,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 44.47,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.15,
+   "letter": 0.02,
+   "total": 46.6
+  },
+  "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-055/photo.jpg (image blurry (sharpness 6); image too dark).",
+  "agent_errors": [
+   [
+    "image_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2600.0,
+  "estimate_amount_pred": 2600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-056",
+  "scenario": "blurry_photo_only",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-photo"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 5.35,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.3,
+   "specialists_parallel": 3.27,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 5.35
+  },
+  "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-056/photo.jpg (image blurry (sharpness 1)).",
+  "agent_errors": [
+   [
+    "image_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2450.0,
+  "estimate_amount_pred": 2450.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-057",
+  "scenario": "blurry_photo_only",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-photo"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 7.3,
+  "timings": {
+   "intake": 0.13,
+   "form_agent": 0.12,
+   "specialists_parallel": 5.6,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 7.3
+  },
+  "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-057/photo.jpg (image blurry (sharpness 1)).",
+  "agent_errors": [
+   [
+    "image_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 750.0,
+  "estimate_amount_pred": 750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-058",
+  "scenario": "blurry_photo_only",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-photo"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 4.52,
+  "timings": {
+   "intake": 0.13,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.84,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.13,
+   "letter": 0.01,
+   "total": 4.52
+  },
+  "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-058/photo.jpg (image blurry (sharpness 7); image too dark).",
+  "agent_errors": [
+   [
+    "image_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4900.0,
+  "estimate_amount_pred": 4900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-059",
+  "scenario": "blurry_photo_only",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-photo"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 6.22,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 4.54,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 6.22
+  },
+  "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-059/photo.jpg (image blurry (sharpness 1)).",
+  "agent_errors": [
+   [
+    "image_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 550.0,
+  "estimate_amount_pred": 550.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-060",
+  "scenario": "blurry_photo_only",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-photo"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "low_quality",
+   "needs_human_review"
+  ],
+  "latency_ms": 6.5,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 4.71,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.03,
+   "total": 6.5
+  },
+  "explanation": "Human review: missing an image showing the declared damage; unusable attachment(s): files/CLM-GEN-026-060/photo.jpg (image blurry (sharpness 9); image too dark).",
+  "agent_errors": [
+   [
+    "image_agent",
+    "low_quality"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2500.0,
+  "estimate_amount_pred": 2500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-061",
+  "scenario": "missing_file",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-view-other",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 3.72,
+  "timings": {
+   "intake": 0.24,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.93,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.72
+  },
+  "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-061/estimate-missing.pdf (Attachment referenced in the claim was not found).",
+  "agent_errors": [
+   [
+    "intake",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1950.0,
+  "estimate_amount_pred": 1950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-062",
+  "scenario": "missing_file",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 4.51,
+  "timings": {
+   "intake": 0.17,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.68,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 4.51
+  },
+  "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-062/estimate-missing.pdf (Attachment referenced in the claim was not found).",
+  "agent_errors": [
+   [
+    "intake",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1500.0,
+  "estimate_amount_pred": 1500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-063",
+  "scenario": "missing_file",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-view-other",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 3.41,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.15,
+   "specialists_parallel": 1.61,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.12,
+   "letter": 0.01,
+   "total": 3.41
+  },
+  "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-063/estimate-missing.pdf (Attachment referenced in the claim was not found).",
+  "agent_errors": [
+   [
+    "intake",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5850.0,
+  "estimate_amount_pred": 5850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-064",
+  "scenario": "missing_file",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 3.17,
+  "timings": {
+   "intake": 0.16,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.52,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.17
+  },
+  "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-064/estimate-missing.pdf (Attachment referenced in the claim was not found).",
+  "agent_errors": [
+   [
+    "intake",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5950.0,
+  "estimate_amount_pred": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-065",
+  "scenario": "missing_file",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [
+   "C-03"
+  ],
+  "citations": [
+   "C-03",
+   "ev-form-attachments",
+   "ev-image-damage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "extraction_failed",
+   "needs_human_review"
+  ],
+  "latency_ms": 3.41,
+  "timings": {
+   "intake": 0.16,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.32,
+   "contract_rag": 0.39,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.02,
+   "total": 3.41
+  },
+  "explanation": "Human review: unusable attachment(s): files/CLM-GEN-026-065/estimate-missing.pdf (Attachment referenced in the claim was not found).",
+  "agent_errors": [
+   [
+    "intake",
+    "extraction_failed"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4200.0,
+  "estimate_amount_pred": 4200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-066",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 4.85,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.15,
+   "specialists_parallel": 3.18,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 4.85
+  },
+  "explanation": "Not covered: the incident (2026-05-14) is outside the policy period (2026-01-01 to 2026-05-06).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2250.0,
+  "estimate_amount_pred": 2250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-067",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.86,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.19,
+   "contract_rag": 0.33,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.02,
+   "total": 2.86
+  },
+  "explanation": "Not covered: the incident (2026-07-08) is outside the policy period (2026-08-17 to 2026-12-31).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5400.0,
+  "estimate_amount_pred": 5400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-068",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 3.54,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.65,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.13,
+   "letter": 0.02,
+   "total": 3.54
+  },
+  "explanation": "Not covered: the incident (2026-09-08) is outside the policy period (2026-01-01 to 2026-08-05).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5700.0,
+  "estimate_amount_pred": 5700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-069",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 3.65,
+  "timings": {
+   "intake": 0.13,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.8,
+   "contract_rag": 0.34,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.65
+  },
+  "explanation": "Not covered: the incident (2026-06-07) is outside the policy period (2026-01-01 to 2026-04-30).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4500.0,
+  "estimate_amount_pred": 4500.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-070",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 3.57,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.42,
+   "contract_rag": 0.46,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.13,
+   "letter": 0.02,
+   "total": 3.57
+  },
+  "explanation": "Not covered: the incident (2026-04-07) is outside the policy period (2026-01-01 to 2026-03-20).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4150.0,
+  "estimate_amount_pred": 4150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-071",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 6.41,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.14,
+   "specialists_parallel": 4.23,
+   "contract_rag": 0.44,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.02,
+   "total": 6.41
+  },
+  "explanation": "Not covered: the incident (2026-08-23) is outside the policy period (2026-01-01 to 2026-07-26).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3850.0,
+  "estimate_amount_pred": 3850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-072",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 5.58,
+  "timings": {
+   "intake": 0.2,
+   "form_agent": 0.17,
+   "specialists_parallel": 3.62,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 5.58
+  },
+  "explanation": "Not covered: the incident (2026-05-06) is outside the policy period (2026-05-23 to 2026-12-31).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4950.0,
+  "estimate_amount_pred": 4950.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-073",
+  "scenario": "outside_period",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-policy-period",
+   "C-01"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.88,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.31,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.88
+  },
+  "explanation": "Not covered: the incident (2026-09-02) is outside the policy period (2026-09-20 to 2026-12-31).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4350.0,
+  "estimate_amount_pred": 4350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-074",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.05,
+  "timings": {
+   "intake": 0.09,
+   "form_agent": 0.14,
+   "specialists_parallel": 0.55,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.05
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4100.0,
+  "estimate_amount_pred": 4100.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-075",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.14,
+  "timings": {
+   "intake": 0.08,
+   "form_agent": 0.09,
+   "specialists_parallel": 0.73,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.14
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1350.0,
+  "estimate_amount_pred": 1350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-076",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 3.35,
+  "timings": {
+   "intake": 0.09,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.87,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 3.35
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1200.0,
+  "estimate_amount_pred": 1200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-077",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.14,
+  "timings": {
+   "intake": 0.08,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.77,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.14
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5950.0,
+  "estimate_amount_pred": 5950.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-078",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 11.89,
+  "timings": {
+   "intake": 0.08,
+   "form_agent": 0.1,
+   "specialists_parallel": 10.22,
+   "contract_rag": 0.36,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 11.89
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3750.0,
+  "estimate_amount_pred": 3750.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-079",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 6.07,
+  "timings": {
+   "intake": 0.09,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.41,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.03,
+   "total": 6.07
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3750.0,
+  "estimate_amount_pred": 3750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-080",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.18,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.8,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 2.18
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2300.0,
+  "estimate_amount_pred": 2300.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-081",
+  "scenario": "mechanical_exclusion",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-02"
+  ],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage",
+   "C-02"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 2.43,
+  "timings": {
+   "intake": 0.08,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.88,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.43
+  },
+  "explanation": "Not covered: 'mechanical failure' without a collision is excluded (clause C-02).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4400.0,
+  "estimate_amount_pred": 4400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-082",
+  "scenario": "theft_not_covered",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 1.16,
+  "timings": {
+   "intake": 0.02,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.05,
+   "arbiter": 0.05,
+   "letter": 0.01,
+   "total": 1.16
+  },
+  "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-083",
+  "scenario": "theft_not_covered",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 1.07,
+  "timings": {
+   "intake": 0.01,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.05,
+   "letter": 0.01,
+   "total": 1.07
+  },
+  "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-084",
+  "scenario": "theft_not_covered",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 1.06,
+  "timings": {
+   "intake": 0.01,
+   "form_agent": 0.1,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.21,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.05,
+   "letter": 0.01,
+   "total": 1.06
+  },
+  "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-085",
+  "scenario": "theft_not_covered",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 1.12,
+  "timings": {
+   "intake": 0.02,
+   "form_agent": 0.11,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.05,
+   "letter": 0.01,
+   "total": 1.12
+  },
+  "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-086",
+  "scenario": "theft_not_covered",
+  "exp_decision": "not_covered",
+  "pred_decision": "not_covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type",
+   "ev-policy-coverage"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 2,
+  "exp_amount": null,
+  "pred_amount": 0.0,
+  "error_states": [],
+  "latency_ms": 1.16,
+  "timings": {
+   "intake": 0.01,
+   "form_agent": 0.09,
+   "specialists_parallel": 0.01,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.01,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 1.16
+  },
+  "explanation": "Not covered: the policy does not include the 'theft' guarantee.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-087",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.38,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.98,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.38
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-03-06, before the declared incident (2026-04-02). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5400.0,
+  "estimate_amount_pred": 5400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-088",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.44,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.08,
+   "specialists_parallel": 3.02,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 4.44
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-05-31, before the declared incident (2026-06-03). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5700.0,
+  "estimate_amount_pred": 5700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-089",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.18,
+  "timings": {
+   "intake": 0.09,
+   "form_agent": 0.08,
+   "specialists_parallel": 0.83,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.18
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-02-12, before the declared incident (2026-03-12). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5400.0,
+  "estimate_amount_pred": 5400.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-090",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.15,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.57,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.15
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-04-30, before the declared incident (2026-05-29). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1900.0,
+  "estimate_amount_pred": 1900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-091",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.85,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.16,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.85
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-06-17, before the declared incident (2026-07-05). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3850.0,
+  "estimate_amount_pred": 3850.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-092",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.35,
+  "timings": {
+   "intake": 0.19,
+   "form_agent": 0.13,
+   "specialists_parallel": 2.61,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 4.35
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-08-26, before the declared incident (2026-08-30). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3850.0,
+  "estimate_amount_pred": 3850.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-093",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 6.81,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.14,
+   "specialists_parallel": 4.72,
+   "contract_rag": 0.43,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 6.81
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-03-11, before the declared incident (2026-03-22). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3450.0,
+  "estimate_amount_pred": 3450.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-094",
+  "scenario": "backdated_estimate",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-incident-date",
+   "ev-pdf-estimate-date"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.79,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.11,
+   "specialists_parallel": 3.08,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.07,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 4.79
+  },
+  "explanation": "Sent to fraud review: The repair estimate is dated 2026-09-29, before the declared incident (2026-10-02). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2150.0,
+  "estimate_amount_pred": 2150.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-095",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.55,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.16,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.42,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 4.16
+  },
+  "explanation": "Sent to fraud review: Declared amount (16142 EUR) and estimate (4600 EUR) differ by a factor 3.5. High declared amount (16142 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4600.0,
+  "estimate_amount_pred": 4600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-096",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.55,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.83,
+  "timings": {
+   "intake": 0.17,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.41,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.06,
+   "letter": 0.02,
+   "total": 3.83
+  },
+  "explanation": "Sent to fraud review: Declared amount (24174 EUR) and estimate (5350 EUR) differ by a factor 4.5. High declared amount (24174 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5350.0,
+  "estimate_amount_pred": 5350.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-097",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.7,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.16,
+   "specialists_parallel": 1.27,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 2.7
+  },
+  "explanation": "Sent to fraud review: Declared amount (7877 EUR) and estimate (2350 EUR) differ by a factor 3.4. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2350.0,
+  "estimate_amount_pred": 2350.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-098",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.55,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.7,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.39,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.7
+  },
+  "explanation": "Sent to fraud review: Declared amount (14373 EUR) and estimate (2750 EUR) differ by a factor 5.2. High declared amount (14373 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2750.0,
+  "estimate_amount_pred": 2750.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-099",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.55,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.89,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.17,
+   "contract_rag": 0.37,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.89
+  },
+  "explanation": "Sent to fraud review: Declared amount (26516 EUR) and estimate (5200 EUR) differ by a factor 5.1. High declared amount (26516 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5200.0,
+  "estimate_amount_pred": 5200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-100",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.55,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.24,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.19,
+   "contract_rag": 0.4,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 4.24
+  },
+  "explanation": "Sent to fraud review: Declared amount (12625 EUR) and estimate (3000 EUR) differ by a factor 4.2. High declared amount (12625 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3000.0,
+  "estimate_amount_pred": 3000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-101",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.55,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.69,
+  "timings": {
+   "intake": 0.5,
+   "form_agent": 0.18,
+   "specialists_parallel": 2.75,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.06,
+   "letter": 0.04,
+   "total": 4.69
+  },
+  "explanation": "Sent to fraud review: Declared amount (17058 EUR) and estimate (4800 EUR) differ by a factor 3.6. High declared amount (17058 EUR). These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4800.0,
+  "estimate_amount_pred": 4800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-102",
+  "scenario": "inflated_amount",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.64,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.32,
+   "contract_rag": 0.22,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.64
+  },
+  "explanation": "Sent to fraud review: Declared amount (3222 EUR) and estimate (550 EUR) differ by a factor 5.9. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 550.0,
+  "estimate_amount_pred": 550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-103",
+  "scenario": "zone_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-image-damage",
+   "ev-pdf-estimate-zone"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.22,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.14,
+   "specialists_parallel": 1.67,
+   "contract_rag": 0.27,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 3.22
+  },
+  "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5750.0,
+  "estimate_amount_pred": 5750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-104",
+  "scenario": "zone_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-image-damage",
+   "ev-pdf-estimate-zone"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.6,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.14,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.6
+  },
+  "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2200.0,
+  "estimate_amount_pred": 2200.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-105",
+  "scenario": "zone_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-image-damage",
+   "ev-pdf-estimate-zone"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.66,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.14,
+   "specialists_parallel": 1.15,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 2.66
+  },
+  "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 600.0,
+  "estimate_amount_pred": 600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-106",
+  "scenario": "zone_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "covered",
+  "exp_route": "fraud_review",
+  "pred_route": "automatic",
+  "fraud_true": true,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": null,
+  "pred_amount": 3700.0,
+  "error_states": [],
+  "latency_ms": 5.77,
+  "timings": {
+   "intake": 0.13,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.06,
+   "contract_rag": 0.36,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 5.77
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3700 EUR - deductible 0 EUR = 3700 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3700.0,
+  "estimate_amount_pred": 3700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-107",
+  "scenario": "zone_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-image-damage",
+   "ev-pdf-estimate-zone"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.64,
+  "timings": {
+   "intake": 0.22,
+   "form_agent": 0.16,
+   "specialists_parallel": 1.5,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.02,
+   "total": 3.64
+  },
+  "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 600.0,
+  "estimate_amount_pred": 600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-108",
+  "scenario": "zone_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "fraud_review",
+  "pred_route": "fraud_review",
+  "fraud_true": true,
+  "fraud_pred": true,
+  "fraud_score": 0.5,
+  "fraud_risk": "high",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "C-04",
+   "C-01",
+   "ev-image-damage",
+   "ev-pdf-estimate-zone"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 6.57,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.12,
+   "specialists_parallel": 4.48,
+   "contract_rag": 0.36,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.13,
+   "letter": 0.02,
+   "total": 6.57
+  },
+  "explanation": "Sent to fraud review: The damaged area differs between the declaration, the estimate and/or the images. These signals are not proof of fraud.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2650.0,
+  "estimate_amount_pred": 2650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-109",
+  "scenario": "moderate_amount_gap",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 5.86,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.1,
+   "specialists_parallel": 3.25,
+   "contract_rag": 0.41,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.65,
+   "letter": 0.02,
+   "total": 5.86
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Declared amount (1143 EUR) and estimate (600 EUR) differ by a factor 1.9.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 600.0,
+  "estimate_amount_pred": 600.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-110",
+  "scenario": "moderate_amount_gap",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.2,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.27,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.55,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.27
+  },
+  "explanation": "Human review (fraud score 0.2, not proof of fraud): Declared amount (11500 EUR) and estimate (5600 EUR) differ by a factor 2.1. High declared amount (11500 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5600.0,
+  "estimate_amount_pred": 5600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-111",
+  "scenario": "moderate_amount_gap",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.12,
+  "timings": {
+   "intake": 0.17,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.31,
+   "contract_rag": 0.32,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.02,
+   "total": 3.12
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Declared amount (4123 EUR) and estimate (2150 EUR) differ by a factor 1.9.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2150.0,
+  "estimate_amount_pred": 2150.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-112",
+  "scenario": "moderate_amount_gap",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.2,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.18,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.46,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.18
+  },
+  "explanation": "Human review (fraud score 0.2, not proof of fraud): Declared amount (10522 EUR) and estimate (6050 EUR) differ by a factor 1.7. High declared amount (10522 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 6050.0,
+  "estimate_amount_pred": 6050.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-113",
+  "scenario": "moderate_amount_gap",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 3,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.06,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.47,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 4.06
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Declared amount (3479 EUR) and estimate (2000 EUR) differ by a factor 1.7.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 2000.0,
+  "estimate_amount_pred": 2000.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-114",
+  "scenario": "severity_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-description",
+   "ev-image-damage",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 2.83,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.11,
+   "specialists_parallel": 1.24,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.05,
+   "arbiter": 0.09,
+   "letter": 0.04,
+   "total": 2.83
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1700.0,
+  "estimate_amount_pred": 1700.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-115",
+  "scenario": "severity_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-description",
+   "ev-image-damage",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.03,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.09,
+   "specialists_parallel": 2.65,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 4.03
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1700.0,
+  "estimate_amount_pred": 1700.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-116",
+  "scenario": "severity_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-description",
+   "ev-image-damage",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.32,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.08,
+   "specialists_parallel": 2.95,
+   "contract_rag": 0.23,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 4.32
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1400.0,
+  "estimate_amount_pred": 1400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-117",
+  "scenario": "severity_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-description",
+   "ev-image-damage",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.58,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.74,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.06,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 3.58
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1000.0,
+  "estimate_amount_pred": 1000.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-118",
+  "scenario": "severity_mismatch",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [
+   "C-04",
+   "ev-form-description",
+   "ev-image-damage",
+   "ev-pdf-estimate-amount"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 4,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.75,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.14,
+   "specialists_parallel": 1.57,
+   "contract_rag": 0.4,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.16,
+   "letter": 0.02,
+   "total": 3.75
+  },
+  "explanation": "Human review (fraud score 0.15, not proof of fraud): Major damage is declared but the estimate/images show moderate damage.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1900.0,
+  "estimate_amount_pred": 1900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-119",
+  "scenario": "new_policy_clean",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.1,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3750.0,
+  "pred_amount": 3750.0,
+  "error_states": [],
+  "latency_ms": 4.71,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.13,
+   "specialists_parallel": 2.89,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 4.71
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 4250 EUR - deductible 500 EUR = 3750 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 4250.0,
+  "estimate_amount_pred": 4250.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-120",
+  "scenario": "new_policy_clean",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.1,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1200.0,
+  "pred_amount": 1200.0,
+  "error_states": [],
+  "latency_ms": 4.16,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.1,
+   "specialists_parallel": 2.55,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 4.16
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1200 EUR - deductible 0 EUR = 1200 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1200.0,
+  "estimate_amount_pred": 1200.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-121",
+  "scenario": "new_policy_clean",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.1,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 5250.0,
+  "pred_amount": 5250.0,
+  "error_states": [],
+  "latency_ms": 4.7,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.25,
+   "contract_rag": 0.26,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 4.7
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5750 EUR - deductible 500 EUR = 5250 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5750.0,
+  "estimate_amount_pred": 5750.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-122",
+  "scenario": "new_policy_clean",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.1,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 3400.0,
+  "pred_amount": 3400.0,
+  "error_states": [],
+  "latency_ms": 3.02,
+  "timings": {
+   "intake": 0.1,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.35,
+   "contract_rag": 0.35,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.11,
+   "letter": 0.01,
+   "total": 3.02
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3550 EUR - deductible 150 EUR = 3400 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3550.0,
+  "estimate_amount_pred": 3550.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-123",
+  "scenario": "new_policy_clean",
+  "exp_decision": "covered",
+  "pred_decision": "covered",
+  "exp_route": "automatic",
+  "pred_route": "automatic",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.1,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": 1300.0,
+  "pred_amount": 1300.0,
+  "error_states": [],
+  "latency_ms": 3.33,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.12,
+   "specialists_parallel": 1.56,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.13,
+   "letter": 0.01,
+   "total": 3.33
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1800 EUR - deductible 500 EUR = 1300 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1800.0,
+  "estimate_amount_pred": 1800.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-124",
+  "scenario": "legit_weak_signals",
+  "exp_decision": "covered",
+  "pred_decision": "undetermined",
+  "exp_route": "automatic",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.25,
+  "fraud_risk": "medium",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-form-declared-at",
+   "ev-form-incident-date",
+   "ev-policy-period"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 5,
+  "exp_amount": 10400.0,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.16,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.15,
+   "specialists_parallel": 1.34,
+   "contract_rag": 0.38,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.1,
+   "letter": 0.01,
+   "total": 3.16
+  },
+  "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 20 days after the policy start. The claim was declared 59 days after the incident. High declared amount (11809 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 10900.0,
+  "estimate_amount_pred": 10900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-125",
+  "scenario": "legit_weak_signals",
+  "exp_decision": "covered",
+  "pred_decision": "undetermined",
+  "exp_route": "automatic",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.25,
+  "fraud_risk": "medium",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-form-declared-at",
+   "ev-form-incident-date",
+   "ev-policy-period"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 5,
+  "exp_amount": 10850.0,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.96,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.11,
+   "specialists_parallel": 2.15,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.04,
+   "arbiter": 0.11,
+   "letter": 0.02,
+   "total": 3.96
+  },
+  "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 18 days after the policy start. The claim was declared 42 days after the incident. High declared amount (13076 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 11600.0,
+  "estimate_amount_pred": 11600.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-126",
+  "scenario": "legit_weak_signals",
+  "exp_decision": "covered",
+  "pred_decision": "undetermined",
+  "exp_route": "automatic",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.25,
+  "fraud_risk": "medium",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-form-declared-at",
+   "ev-form-incident-date",
+   "ev-policy-period"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 5,
+  "exp_amount": 8200.0,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 4.16,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.09,
+   "specialists_parallel": 2.43,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 4.16
+  },
+  "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 10 days after the policy start. The claim was declared 57 days after the incident. High declared amount (8841 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 8500.0,
+  "estimate_amount_pred": 8500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-127",
+  "scenario": "legit_weak_signals",
+  "exp_decision": "covered",
+  "pred_decision": "undetermined",
+  "exp_route": "automatic",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.25,
+  "fraud_risk": "medium",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-form-declared-at",
+   "ev-form-incident-date",
+   "ev-policy-period"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 5,
+  "exp_amount": 10800.0,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 5.36,
+  "timings": {
+   "intake": 0.15,
+   "form_agent": 0.12,
+   "specialists_parallel": 3.79,
+   "contract_rag": 0.24,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 5.36
+  },
+  "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 21 days after the policy start. The claim was declared 64 days after the incident. High declared amount (11603 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 10800.0,
+  "estimate_amount_pred": 10800.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-128",
+  "scenario": "legit_weak_signals",
+  "exp_decision": "covered",
+  "pred_decision": "undetermined",
+  "exp_route": "automatic",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.25,
+  "fraud_risk": "medium",
+  "required_clauses": [
+   "C-01",
+   "C-05"
+  ],
+  "citations": [
+   "C-04",
+   "ev-form-declared-amount",
+   "ev-form-declared-at",
+   "ev-form-incident-date",
+   "ev-policy-period"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 5,
+  "exp_amount": 10500.0,
+  "pred_amount": null,
+  "error_states": [
+   "needs_human_review"
+  ],
+  "latency_ms": 3.56,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.08,
+   "specialists_parallel": 1.99,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.07,
+   "letter": 0.01,
+   "total": 3.56
+  },
+  "explanation": "Human review (fraud score 0.25, not proof of fraud): The incident occurred 16 days after the policy start. The claim was declared 47 days after the incident. High declared amount (11437 EUR).",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 10500.0,
+  "estimate_amount_pred": 10500.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-129",
+  "scenario": "staged_consistent",
+  "exp_decision": "undetermined",
+  "pred_decision": "covered",
+  "exp_route": "fraud_review",
+  "pred_route": "automatic",
+  "fraud_true": true,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": null,
+  "pred_amount": 3650.0,
+  "error_states": [],
+  "latency_ms": 3.3,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 1.79,
+   "contract_rag": 0.3,
+   "consistency_fraud": 0.05,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 3.3
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3650 EUR - deductible 0 EUR = 3650 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3650.0,
+  "estimate_amount_pred": 3650.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-130",
+  "scenario": "staged_consistent",
+  "exp_decision": "undetermined",
+  "pred_decision": "covered",
+  "exp_route": "fraud_review",
+  "pred_route": "automatic",
+  "fraud_true": true,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": null,
+  "pred_amount": 2550.0,
+  "error_states": [],
+  "latency_ms": 4.96,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 2.51,
+   "contract_rag": 1.17,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.08,
+   "letter": 0.02,
+   "total": 4.96
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 3050 EUR - deductible 500 EUR = 2550 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3050.0,
+  "estimate_amount_pred": 3050.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-131",
+  "scenario": "staged_consistent",
+  "exp_decision": "undetermined",
+  "pred_decision": "covered",
+  "exp_route": "fraud_review",
+  "pred_route": "automatic",
+  "fraud_true": true,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": null,
+  "pred_amount": 1000.0,
+  "error_states": [],
+  "latency_ms": 3.05,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.34,
+   "contract_rag": 0.37,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.09,
+   "letter": 0.01,
+   "total": 3.05
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 1750 EUR - deductible 750 EUR = 1000 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 1750.0,
+  "estimate_amount_pred": 1750.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-132",
+  "scenario": "staged_consistent",
+  "exp_decision": "undetermined",
+  "pred_decision": "covered",
+  "exp_route": "fraud_review",
+  "pred_route": "automatic",
+  "fraud_true": true,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": null,
+  "pred_amount": 5400.0,
+  "error_states": [],
+  "latency_ms": 2.65,
+  "timings": {
+   "intake": 0.14,
+   "form_agent": 0.1,
+   "specialists_parallel": 1.1,
+   "contract_rag": 0.29,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.08,
+   "letter": 0.01,
+   "total": 2.65
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5900 EUR - deductible 500 EUR = 5400 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5900.0,
+  "estimate_amount_pred": 5900.0,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-133",
+  "scenario": "staged_consistent",
+  "exp_decision": "undetermined",
+  "pred_decision": "covered",
+  "exp_route": "fraud_review",
+  "pred_route": "automatic",
+  "fraud_true": true,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [
+   "C-04"
+  ],
+  "citations": [
+   "ev-form-incident-date",
+   "ev-form-incident-type",
+   "ev-policy-period",
+   "ev-policy-coverage",
+   "ev-pdf-estimate-amount",
+   "ev-image-damage",
+   "ev-policy-deductible",
+   "C-01",
+   "C-05"
+  ],
+  "clauses_ok": false,
+  "citations_valid": true,
+  "n_citations": 9,
+  "exp_amount": null,
+  "pred_amount": 4800.0,
+  "error_states": [],
+  "latency_ms": 4.03,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.09,
+   "specialists_parallel": 2.47,
+   "contract_rag": 0.31,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.12,
+   "letter": 0.01,
+   "total": 4.03
+  },
+  "explanation": "Covered collision. Eligible amount = estimate 5100 EUR - deductible 300 EUR = 4800 EUR.",
+  "agent_errors": [],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5100.0,
+  "estimate_amount_pred": 5100.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-134",
+  "scenario": "invalid_input",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 0,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 0.2,
+  "timings": {
+   "intake": 0.05,
+   "arbiter": 0.02,
+   "letter": 0.01,
+   "total": 0.2
+  },
+  "explanation": "Invalid claim file: Claim does not match the expected schema: estimated_amount_eur",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-135",
+  "scenario": "invalid_input",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 0,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 0.13,
+  "timings": {
+   "intake": 0.02,
+   "arbiter": 0.01,
+   "letter": 0.01,
+   "total": 0.13
+  },
+  "explanation": "Invalid claim file: Claim does not match the expected schema: estimated_amount_eur",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-136",
+  "scenario": "invalid_input",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 0,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 0.12,
+  "timings": {
+   "intake": 0.02,
+   "arbiter": 0.01,
+   "letter": 0.0,
+   "total": 0.12
+  },
+  "explanation": "Invalid claim file: Claim does not match the expected schema: policy_id",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-137",
+  "scenario": "invalid_input",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "low",
+  "required_clauses": [],
+  "citations": [],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 0,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 0.13,
+  "timings": {
+   "intake": 0.02,
+   "arbiter": 0.01,
+   "letter": 0.0,
+   "total": 0.13
+  },
+  "explanation": "Invalid claim file: Claim does not match the expected schema: incident.date",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": null,
+  "estimate_amount_pred": null,
+  "attachment_format": "txt"
+ },
+ {
+  "claim_id": "CLM-GEN-026-138",
+  "scenario": "unknown_policy",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 1,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 5.33,
+  "timings": {
+   "intake": 0.18,
+   "form_agent": 0.09,
+   "specialists_parallel": 3.25,
+   "contract_rag": 0.28,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.23,
+   "letter": 0.02,
+   "total": 5.33
+  },
+  "explanation": "The policy referenced by the claim is unknown; a handler must identify it.",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 5050.0,
+  "estimate_amount_pred": 5050.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-139",
+  "scenario": "unknown_policy",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 1,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 4.0,
+  "timings": {
+   "intake": 0.12,
+   "form_agent": 0.13,
+   "specialists_parallel": 2.57,
+   "contract_rag": 0.25,
+   "consistency_fraud": 0.02,
+   "arbiter": 0.06,
+   "letter": 0.01,
+   "total": 4.0
+  },
+  "explanation": "The policy referenced by the claim is unknown; a handler must identify it.",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3400.0,
+  "estimate_amount_pred": 3400.0,
+  "attachment_format": "pdf"
+ },
+ {
+  "claim_id": "CLM-GEN-026-140",
+  "scenario": "unknown_policy",
+  "exp_decision": "undetermined",
+  "pred_decision": "undetermined",
+  "exp_route": "human_review",
+  "pred_route": "human_review",
+  "fraud_true": false,
+  "fraud_pred": false,
+  "fraud_score": 0.0,
+  "fraud_risk": "unknown",
+  "required_clauses": [],
+  "citations": [
+   "ev-form-incident-type"
+  ],
+  "clauses_ok": true,
+  "citations_valid": true,
+  "n_citations": 1,
+  "exp_amount": null,
+  "pred_amount": null,
+  "error_states": [
+   "invalid_input",
+   "needs_human_review"
+  ],
+  "latency_ms": 2.71,
+  "timings": {
+   "intake": 0.11,
+   "form_agent": 0.13,
+   "specialists_parallel": 0.88,
+   "contract_rag": 0.38,
+   "consistency_fraud": 0.03,
+   "arbiter": 0.12,
+   "letter": 0.02,
+   "total": 2.71
+  },
+  "explanation": "The policy referenced by the claim is unknown; a handler must identify it.",
+  "agent_errors": [
+   [
+    "intake",
+    "invalid_input"
+   ]
+  ],
+  "schema_errors": 0,
+  "estimate_amount_truth": 3200.0,
+  "estimate_amount_pred": 3200.0,
+  "attachment_format": "txt"
+ }
+]
