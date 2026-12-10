@@ -1,0 +1,103 @@
+{
+  "n_claims": 86,
+  "decision_accuracy_pct": 93.0,
+  "routing_accuracy_pct": 93.0,
+  "decision_and_route_accuracy_pct": 93.0,
+  "routing_per_class": {
+    "automatic": {
+      "precision": 91.9,
+      "recall": 91.9,
+      "support": 37
+    },
+    "human_review": {
+      "precision": 91.4,
+      "recall": 100.0,
+      "support": 32
+    },
+    "fraud_review": {
+      "precision": 100.0,
+      "recall": 82.4,
+      "support": 17
+    }
+  },
+  "routing_confusion_matrix": {
+    "automatic": {
+      "automatic": 34,
+      "human_review": 3,
+      "fraud_review": 0
+    },
+    "human_review": {
+      "automatic": 0,
+      "human_review": 32,
+      "fraud_review": 0
+    },
+    "fraud_review": {
+      "automatic": 3,
+      "human_review": 0,
+      "fraud_review": 14
+    }
+  },
+  "automatic_rate_pct": 43.0,
+  "human_review_rate_pct": 40.7,
+  "fraud_review_rate_pct": 16.3,
+  "decisions_without_valid_citation_pct": 0.0,
+  "citation_existence_rate_pct": 100.0,
+  "required_clause_recall_pct": 93.0,
+  "eligible_amount_exact_pct": 100.0,
+  "estimate_amount_extraction_exact_pct": 100.0,
+  "fraud": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 3,
+    "tn": 69,
+    "precision_pct": 100.0,
+    "recall_pct": 82.4,
+    "f1_pct": 90.3
+  },
+  "fraud_score_histogram": {
+    "0.0-0.1": 60,
+    "0.1-0.2": 7,
+    "0.2-0.3": 5,
+    "0.5-0.6": 14
+  },
+  "latency_ms": {
+    "mean": 5.11,
+    "p50": 3.35,
+    "p95": 8.65,
+    "max": 87.36
+  },
+  "agent_error_counts": {
+    "document_agent": 4,
+    "image_agent": 4,
+    "intake": 7
+  },
+  "error_state_counts": {
+    "extraction_failed": 6,
+    "low_quality": 5,
+    "invalid_input": 4
+  },
+  "schema_errors": 0,
+  "accuracy_per_scenario": {
+    "clean_collision": "18/18",
+    "missing_estimate": "5/5",
+    "missing_image": "4/4",
+    "no_attachments": "2/2",
+    "unreadable_estimate": "4/4",
+    "blurry_photo_only": "4/4",
+    "missing_file": "3/3",
+    "outside_period": "5/5",
+    "mechanical_exclusion": "5/5",
+    "theft_not_covered": "3/3",
+    "backdated_estimate": "5/5",
+    "inflated_amount": "5/5",
+    "zone_mismatch": "4/4",
+    "moderate_amount_gap": "3/3",
+    "severity_mismatch": "3/3",
+    "new_policy_clean": "3/3",
+    "legit_weak_signals": "0/3",
+    "staged_consistent": "0/3",
+    "invalid_input": "2/2",
+    "unknown_policy": "2/2"
+  },
+  "estimated_cost_eur_per_claim": 0.0
+}
