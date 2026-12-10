@@ -26,12 +26,14 @@ STOPWORDS = {"the", "a", "an", "is", "are", "of", "and", "or", "to", "in", "on",
 
 @dataclass(frozen=True)
 class Clause:
+    """One contract clause: id (C-0X), title and text."""
     clause_id: str
     title: str
     text: str
 
 
 def tokenize(text: str) -> list[str]:
+    """Normalise, remove stop words and lightly stem a text for BM25."""
     toks = re.findall(r"[a-z0-9_]+", normalise(text).replace("_", " "))
     out = []
     for t in toks:
@@ -47,6 +49,7 @@ def tokenize(text: str) -> list[str]:
 
 
 def parse_clauses(path: Path = config.CONTRACT_PATH) -> list[Clause]:
+    """Split the contract on its '## Clause C-0X - Title' headings: one chunk per clause."""
     text = Path(path).read_text(encoding="utf-8")
     heads = list(CLAUSE_RE.finditer(text))
     clauses = []
@@ -58,11 +61,14 @@ def parse_clauses(path: Path = config.CONTRACT_PATH) -> list[Clause]:
 
 
 class ClauseIndex:
+    """BM25 index over the contract clauses."""
     def __init__(self, clauses: list[Clause]):
+        """Build the BM25 index (the title is counted twice to weigh it more)."""
         self.clauses = clauses
         self.bm25 = BM25Okapi([tokenize(f"{c.title} {c.title} {c.text}") for c in clauses])
 
     def search(self, query: str, k: int = 1) -> list[tuple[Clause, float]]:
+        """Return the k best clauses for a query with their BM25 score (only positive scores)."""
         scores = self.bm25.get_scores(tokenize(query))
         ranked = sorted(zip(self.clauses, scores), key=lambda x: -x[1])
         return [(c, float(s)) for c, s in ranked[:k] if s > 0]
@@ -70,6 +76,7 @@ class ClauseIndex:
 
 @lru_cache(maxsize=1)
 def default_index() -> ClauseIndex:
+    """Index of the default synthetic contract, built once and cached."""
     return ClauseIndex(parse_clauses())
 
 
@@ -84,6 +91,8 @@ TOPIC_QUERIES = {
 
 
 def build_queries(evidence_by_id: dict[str, Evidence]) -> dict[str, str]:
+    """Build the five topic queries (coverage, exclusion, evidence, fraud, deductible)
+    from the incident type found in the evidence."""
     inc = evidence_by_id.get("ev-form-incident-type")
     itype = (inc.attributes.get("incident_type") if inc else "") or ""
     itype = itype.replace("_", " ")
