@@ -23,6 +23,9 @@ def _print(result: dict, verbose: bool) -> None:
     print(f"fraud    : score {d['fraud_score']} ({d['fraud_risk']})")
     for s in d["fraud_signals"]:
         print(f"           - {s}")
+    if d.get("ml_fraud_probability") is not None:
+        factors = ", ".join(f"{f['factor']} ({f['effect']})" for f in d["ml_top_factors"])
+        print(f"ml model : fraud probability {d['ml_fraud_probability']} (advisory) - {factors}")
     if d["eligible_amount_eur"] is not None:
         print(f"amount   : {d['eligible_amount_eur']:.0f} EUR")
     print(f"citations: {', '.join(d['citations']) or '-'}")

@@ -54,6 +54,7 @@ def decide(store: dict[str, Any]) -> DecisionRecord:
 
     fraud = store["fraud"]
     score = float(fraud["score"])
+    ml = fraud.get("ml_model") or {}   # advisory only: reported, never used to decide
     signals = fraud.get("signal_details", [])
     signal_refs = sorted({r for s in signals for r in s.get("evidence_ids", [])})
     error_states = sorted({e["state"] for e in errors})
@@ -71,7 +72,8 @@ def decide(store: dict[str, Any]) -> DecisionRecord:
             fraud_signals=fraud["signals"], eligible_amount_eur=eligible,
             citations=list(dict.fromkeys(citations)), confidence=confidence,
             needs_human_review=route != "automatic", error_states=states,
-            explanation=explanation, reasoning=reasoning)
+            explanation=explanation, reasoning=reasoning,
+            ml_fraud_probability=ml.get("probability"), ml_top_factors=ml.get("top_factors", []))
 
     # 0. invalid input: the form could not be read
     if "ev-form-incident-date" not in by_id:

@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Callable, Optional
 
-from . import arbiter, contract_rag, letter
+from . import arbiter, contract_rag, letter, ml_fraud
 from .agents import document_agent, form_agent, image_agent, policy_agent
 from .consistency import audit, fraud_score
 from .evidence_store import EvidenceStore, validate_store
@@ -94,6 +94,13 @@ def process_claim(raw: dict[str, Any], base_dir: Path, policies: Optional[dict] 
                        "signals": [s["explanation"] for s in audit_res["signals"]],
                        "signal_details": audit_res["signals"]}
         trace.append(f"fraud: score={store.fraud['score']} consistency={store.consistency['status']}")
+
+        # advisory learned model: reads the evidence only, does not change the decision
+        ml = _timed(timings, "ml_fraud", ml_fraud.predict, ml_fraud.extract_features(
+            store.evidences, [s["signal"] for s in audit_res["signals"]]))
+        if ml:
+            store.fraud["ml_model"] = ml
+            trace.append(f"ml_fraud: probability={ml['probability']} (advisory)")
 
     store_dict = store.to_dict()
     schema_errors = validate_store(store_dict)

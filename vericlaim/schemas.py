@@ -90,3 +90,5 @@ class DecisionRecord(BaseModel):
     error_states: list[str]
     explanation: str
     reasoning: list[dict[str, Any]] = Field(default_factory=list)
+    ml_fraud_probability: Optional[float] = None
+    ml_top_factors: list[dict[str, Any]] = Field(default_factory=list)
