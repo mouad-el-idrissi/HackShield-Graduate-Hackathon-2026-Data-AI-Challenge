@@ -74,8 +74,47 @@ def evaluate(claims, labels, policies, base_dir) -> tuple[dict, list[dict]]:
             "estimate_amount_pred": next((e["attributes"]["amount_eur"] for e in store["evidences"]
                                           if e["source_type"] == "pdf" and e["evidence_id"].endswith("-amount")), None),
             "attachment_format": lab.get("attachment_format"),
+            "ml_probability": d.get("ml_fraud_probability"),
         })
     return metrics(rows), rows
+
+
+def auc(labels: list[bool], scores: list[float]) -> float | None:
+    """Area under the ROC curve (probability that a fraud scores higher than a non-fraud)."""
+    pos = [s for l, s in zip(labels, scores) if l]
+    neg = [s for l, s in zip(labels, scores) if not l]
+    if not pos or not neg:
+        return None
+    wins = sum((p > n) + 0.5 * (p == n) for p in pos for n in neg)
+    return round(wins / (len(pos) * len(neg)), 3)
+
+
+def fraud_table(truth: list[bool], pred: list[bool]) -> dict:
+    """Confusion counts, precision, recall and F1 of a fraud prediction."""
+    tp = sum(t and p for t, p in zip(truth, pred))
+    fp = sum(p and not t for t, p in zip(truth, pred))
+    fn = sum(t and not p for t, p in zip(truth, pred))
+    prec = tp / (tp + fp) if tp + fp else 0.0
+    rec = tp / (tp + fn) if tp + fn else 0.0
+    f1 = 2 * prec * rec / (prec + rec) if prec + rec else 0.0
+    return {"tp": tp, "fp": fp, "fn": fn, "tn": len(truth) - tp - fp - fn,
+            "precision_pct": pct(prec), "recall_pct": pct(rec), "f1_pct": pct(f1)}
+
+
+def ml_comparison(rows: list[dict]) -> dict:
+    """Compare the rule-based fraud score with the advisory ML probability (claims with evidence)."""
+    scored = [r for r in rows if r.get("ml_probability") is not None]
+    if not scored:
+        return {}
+    truth = [r["fraud_true"] for r in scored]
+    return {
+        "claims_scored": len(scored),
+        "rules": {"auc": auc(truth, [r["fraud_score"] for r in scored]),
+                  **fraud_table(truth, [r["fraud_score"] >= 0.5 for r in scored])},
+        "ml_logistic_regression": {"auc": auc(truth, [r["ml_probability"] for r in scored]),
+                                   **fraud_table(truth, [r["ml_probability"] >= 0.5 for r in scored])},
+        "note": "threshold 0.5 for both; the ML model is advisory and does not change routing",
+    }
 
 
 def metrics(rows: list[dict]) -> dict:
@@ -140,6 +179,7 @@ def metrics(rows: list[dict]) -> dict:
         "schema_errors": sum(r["schema_errors"] for r in rows),
         "accuracy_per_scenario": {k: f"{v[0]}/{v[1]}" for k, v in scen.items()},
         "estimated_cost_eur_per_claim": 0.0,
+        "fraud_rules_vs_ml": ml_comparison(rows),
     }
 
 
@@ -168,4 +208,4 @@ if __name__ == "__main__":
     write(Path(a.out), m, rows)
     print(json.dumps({k: m[k] for k in ["n_claims", "decision_and_route_accuracy_pct", "human_review_rate_pct",
                                         "citation_existence_rate_pct", "required_clause_recall_pct", "fraud",
-                                        "latency_ms", "accuracy_per_scenario"]}, indent=1))
+                                        "latency_ms", "accuracy_per_scenario", "fraud_rules_vs_ml"]}, indent=1))
