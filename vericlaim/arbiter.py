@@ -20,6 +20,7 @@ EXCLUDED_TYPES = {"mechanical_failure": "C-02"}
 
 
 def _clause_ids(store: dict[str, Any]) -> set[str]:
+    """Clause ids (C-0X) present in the EvidenceStore."""
     return {e["attributes"]["clause_id"] for e in store["evidences"]
             if e["source_type"] == "contract" and "clause_id" in e.get("attributes", {})}
 
@@ -35,6 +36,11 @@ def validate_citations(decision: dict[str, Any], store: dict[str, Any]) -> list[
 
 
 def decide(store: dict[str, Any]) -> DecisionRecord:
+    """Blind arbiter: decide from the serialised EvidenceStore only.
+
+    Applies the rules in a fixed order (invalid input, policy, dates, exclusions,
+    fraud review, missing evidence, inconsistencies, covered), records every reasoning
+    step with its citations and returns a DecisionRecord."""
     evs = [Evidence(**e) for e in store["evidences"]]
     errors = store.get("processing_errors", [])
     g = collect(evs)
@@ -43,6 +49,7 @@ def decide(store: dict[str, Any]) -> DecisionRecord:
     reasoning: list[dict[str, Any]] = []
 
     def step(text: str, cites: list[str]):
+        """Add one reasoning statement with the evidence and clause ids it relies on."""
         reasoning.append({"statement": text, "cites": [c for c in cites if c]})
 
     fraud = store["fraud"]
@@ -52,6 +59,7 @@ def decide(store: dict[str, Any]) -> DecisionRecord:
     error_states = sorted({e["state"] for e in errors})
 
     def record(decision, route, citations, explanation, eligible=None, missing=False, conf=None):
+        """Build the DecisionRecord; confidence is the lowest confidence among cited evidence."""
         cited_conf = [by_id[c].confidence for c in citations if c in by_id]
         confidence = conf if conf is not None else (round(min(cited_conf), 3) if cited_conf else 0.0)
         states = list(error_states)
