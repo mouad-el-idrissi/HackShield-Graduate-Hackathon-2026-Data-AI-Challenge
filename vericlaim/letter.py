@@ -24,6 +24,7 @@ TEMPLATES = {
 
 
 def template_letter(d: DecisionRecord) -> str:
+    """French letter for the outcome of the decision, listing the cited clauses."""
     key = d.decision if d.route == "automatic" else d.route
     body = TEMPLATES.get(key, TEMPLATES["human_review"]).format(
         claim_id=d.claim_id, amount=f"{d.eligible_amount_eur or 0:.0f}", explanation=d.explanation)
@@ -33,6 +34,8 @@ def template_letter(d: DecisionRecord) -> str:
 
 
 def draft_letter(d: DecisionRecord) -> dict[str, Any]:
+    """Draft letter: the template, optionally reworded by an LLM if LLM_MODEL is set.
+    Any LLM failure falls back to the template."""
     letter = template_letter(d)
     model = os.getenv("LLM_MODEL")
     if not model:
