@@ -10,3 +10,4 @@ streamlit>=1.45
 pytest>=7.4
 # optional: LLM rewriting of the letter (set LLM_MODEL / LLM_API_KEY in .env)
 # litellm>=1.40
+scikit-learn>=1.3  # only to retrain the fraud model (evaluation/train_fraud_model.py)
