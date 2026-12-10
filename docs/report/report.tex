@@ -178,8 +178,10 @@ Starter synthetic dataset (\nolinkurl{data/synthetic-dataset}) & The 4 official 
 the 5-clause contract and the expected results. Development and final check. \\
 Starter sample claim (\nolinkurl{data/sample-claim}) & 3 SVG images, a repair estimate, a form and
 an example EvidenceStore. Development and demo. \\
+Generated training set (seed 11, 420 claims) & Produced by our generator; used only to train
+the learned fraud model. Committed in \nolinkurl{data/generated/train}. \\
 Generated development set (seed 7, 86 claims) & Produced by our generator, used during
-development. \\
+development and to validate the learned fraud model. \\
 Generated held-out test set (seed 2026, 140 claims) & Produced by our generator with another seed,
 evaluated once and never used for tuning. Committed in \nolinkurl{data/generated/test}. \\
 VehiDE (Kaggle, Apache 2.0) & Recommended for real damage photos. Not used for training in this
@@ -222,18 +224,33 @@ reference \\
 Image analysis & SVG semantic parsing (title, description, drawn regions); OpenCV quality gate
 for photos (Laplacian variance, brightness, resolution) \\
 Contract retrieval & Section-aware chunking and BM25 (\texttt{rank\_bm25}) with light stemming \\
-Fraud scoring & Weighted, named rule signals with evidence references \\
+Fraud scoring & Weighted, named rule signals with evidence references (decides) \\
+Learned fraud model & Logistic regression (scikit-learn for training, pure Python inference),
+13 features from the EvidenceStore, probability and top 3 factors (advisory) \\
 Decision & Rule-based blind arbiter and citation validator \\
 Letter & Template; optional LiteLLM rewording (disabled by default) \\
 Demo & Streamlit: claim processing, live perturbations, review queue, evaluation dashboard \\
-Tests & pytest (28 tests) \\
+Tests & pytest (32 tests) \\
 \bottomrule
 \end{tabularx}
 
 \textbf{Deterministic and probabilistic parts.} The whole decision path is deterministic: the same
 input always gives the same decision, amount and citations. The confidence values come from the
 reliability of each extraction. No language model takes part in the decision. This choice makes
-the system reproducible, auditable and free to run.
+the system reproducible, auditable and free to run. The learned fraud model is the only statistical
+component: it is trained once, its weights are fixed, and its output is reported next to the decision
+without changing it.
+
+\textbf{Learned fraud model.} A logistic regression reads the same EvidenceStore as the arbiter and
+computes 13 features: the 8 rule signals, the size of the amount gap (absolute log ratio), the days
+between estimate and incident, the age of the policy, the declaration delay and the declared amount
+(log). Features are standardised, classes are balanced, C = 1. It was trained on the training set
+(seed 11), validated on the development set (AUC 0.956) and scored once on the held-out test set.
+A first version used ``a relevant estimate is present'' and ``an image shows the damage'' as
+features and learned that a complete file means fraud, because every file with missing pieces in the
+data is honest. This spurious shortcut was removed: completeness is handled by the rules. The model's
+strongest weights are now the estimate dated before the incident, the size of the amount gap and the
+damaged-area mismatch.
 
 \section{Modifications to the starter project}
 
@@ -259,7 +276,12 @@ the system reproducible, auditable and free to run.
         rejected); the arbiter run after deleting all raw files (same decision); a static check that
         the arbiter code has no file access; and 9 perturbations (missing file, unreadable document,
         corrupted image, date moved after the estimate, date outside the policy, invalid input,
-        unknown policy, unsupported file type, estimate supplied as a real PDF).
+        unknown policy, unsupported file type, estimate supplied as a real PDF); and 4 tests of the
+        learned model (weights load, it ranks case 003 above case 001, removing it changes no
+        decision, it reads no claim file).
+  \item \textbf{Learned model protocol.} Trained on the training set (seed 11), validated on the
+        development set, scored once on the held-out test set; compared with the rule score by AUC
+        and by precision, recall and F1 at the 0.5 threshold.
   \item \textbf{Development set} (seed 7, 86 claims) used while building.
   \item \textbf{Held-out test set} (seed 2026, 140 claims) generated after the system was frozen
         and evaluated once. The thresholds and rules were not changed afterwards. One measurement
@@ -380,6 +402,25 @@ Precision 100\,\%, recall 77.8\,\%, F1 87.5\,\%. Every detected fraud scenario t
 contradiction in the documents (backdated estimate, inflated amount) was caught (16/16). The
 6 misses are the 5 staged consistent claims and the trunk case above.
 
+\subsection*{Rules versus learned model}
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Held-out test set (136 claims with evidence)} & \textbf{AUC} & \textbf{Precision} &
+\textbf{Recall} \\
+\midrule
+Rule-based score (decides) & 0.869 & 100\,\% & 77.8\,\% \\
+Logistic regression (advisory) & \textbf{0.922} & 100\,\% & 77.8\,\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+On the development set the AUCs are 0.896 (rules) and 0.956 (model). The learned model separates
+frauds from honest claims more finely, but at the 0.5 threshold both catch the same 21 frauds with
+no false alarm: the 6 missed frauds leave no trace in the documents, so neither method can see them.
+This is why the model stays advisory: it brings a better ranking, not new detections.
+
 Score distribution: 99 claims in [0, 0.1), 13 in [0.1, 0.2), 7 in [0.2, 0.3), 21 in [0.5, 0.6].
 The gap between 0.3 and 0.5 shows a clear separation between context signals and material
 contradictions. Review thresholds: 0.25 (human review) and 0.50 (fraud review).
@@ -450,7 +491,8 @@ the letter is enabled, an illustrative cost is about 600 tokens per letter, i.e.
         an estimate with an unusual layout gives \texttt{extraction\_failed} and a human review rather
         than a wrong amount.
   \item \textbf{Fraud}: only document inconsistencies are detected; no history, no network analysis,
-        no image forensics. Weights were set from the contract, not learned from labelled data.
+        no image forensics. The rule weights were set from the contract; the learned model is trained on
+        synthetic data and stays advisory.
   \item \textbf{Evaluation}: the test set comes from our own generator. It is randomised and was
         never used for tuning, but it reflects our understanding of the problem; real claims will be
         more varied.
@@ -482,8 +524,9 @@ the letter is enabled, an illustrative cost is about 600 tokens per letter, i.e.
   \item Add a part-to-position map and a severity model to strengthen cross-modal checks.
   \item Replace the regex extractor with a document question-answering model for unseen layouts,
         keeping the citation validator in front of it.
-  \item Learn the fraud weights on a labelled public dataset (for example the CC0 Vehicle Insurance
-        Claim Fraud Detection dataset) and add claim history signals.
+  \item Retrain the fraud model on real labelled claims (for example the CC0 Vehicle Insurance
+        Claim Fraud Detection dataset), add claim history signals, and then let it set the review
+        threshold instead of only advising.
   \item Hybrid retrieval (dense embeddings + BM25 + reranker) for long real contracts with
         endorsements.
   \item Persist claims and reviewer decisions (Supabase) and trace each run (Langfuse); feed reviewer
@@ -498,7 +541,7 @@ the letter is enabled, an illustrative cost is about 600 tokens per letter, i.e.
 \begin{verbatim}
 pip install -r requirements.txt
 python -m vericlaim synthetic                 # 4 official cases -> results/synthetic/
-python -m pytest -q                           # 28 automated tests
+python -m pytest -q                           # 32 automated tests
 python evaluation/run_eval.py --set data/generated/test --out results/eval-test
 streamlit run app/streamlit_app.py            # demo, review queue, dashboard
 \end{verbatim}
